@@ -1,5 +1,9 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grego Ático</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: coluna única de 760px. Cabeçalho com marca e abas; lista de quizzes; tela de pergunta com cartão central. */
@@ -136,8 +140,12 @@ td.g { font-family: var(--greek); font-size: 1.25rem; }
   .card { padding: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+html { color-scheme: light; }
+body { margin: 0; }
 </style>
 
+</head>
+<body>
 <div class="shell">
   <header class="top">
     <div class="brand">
@@ -544,3 +552,5 @@ td.g { font-family: var(--greek); font-size: 1.25rem; }
   route();
 })();
 </script>
+</body>
+</html>
