@@ -8,7 +8,15 @@ Por enquanto cobre a **Seção 1A–B** ("A fraude do seguro"):
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos) e compreensão do texto.
 - **Vocabulário 1A–B**: as 20 palavras do vocabulário de resumo, nos dois sentidos.
 
-Há também uma aba de referência com as tabelas do artigo e de καλός.
+Além dos quizzes, o app tem:
+
+- **Vocabulário**: lista acumulada por seção do livro, com pronúncia, busca e filtro. Cresce a cada seção nova.
+- **Pronúncia**: guia do alfabeto, ditongos, espíritos e acentos (pronúncia reconstruída do grego ático, como no livro).
+- **Referência**: tabelas do artigo e de καλός.
+
+## Como acrescentar uma seção
+
+No `index.html`, adicione um objeto à lista `SECTIONS` com `id`, `title` e `words` (cada palavra com `g`, `pr`, `pt`, `cls`; use `extra: true` para palavras fora do vocabulário de resumo). O quiz de vocabulário e a aba Vocabulário passam a incluí-la automaticamente.
 
 ## Como usar
 

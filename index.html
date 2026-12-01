@@ -133,6 +133,30 @@ td.g { font-family: var(--greek); font-size: 1.25rem; }
 .ref .note { color: var(--muted); font-size: 0.9rem; margin: 6px 0 0; max-width: 62ch; }
 .vocab td:first-child { font-family: var(--greek); font-size: 1.25rem; white-space: nowrap; }
 
+.tabs { flex-wrap: wrap; }
+.tabs a { padding: 8px 12px; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 0 0 12px; }
+.tools input[type="search"] { flex: 1 1 220px; min-width: 0; font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.tools label { display: flex; gap: 8px; align-items: center; font-size: 0.92rem; color: var(--muted); }
+.legend { background: var(--accent-soft); border-radius: 10px; padding: 12px 14px; font-size: 0.9rem; margin: 0 0 16px; max-width: none; color: var(--ink); }
+details.sec { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+details.sec > summary { cursor: pointer; padding: 14px 16px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+details.sec > summary::-webkit-details-marker { display: none; }
+details.sec > summary .n { color: var(--muted); font-weight: 400; font-size: 0.88rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.words { border-top: 1px solid var(--line); }
+.wrow { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.3fr); gap: 4px 16px; padding: 12px 16px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.wrow:last-child { border-bottom: 0; }
+.wrow .w { font-family: var(--greek); font-size: 1.4rem; line-height: 1.3; overflow-wrap: anywhere; }
+.wrow .pr { font-weight: 500; color: var(--accent); overflow-wrap: anywhere; }
+.wrow .m { min-width: 0; }
+.nopr .wrow { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+.nopr .pr { display: none; }
+.chip { display: inline-block; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; margin-left: 8px; vertical-align: middle; white-space: nowrap; }
+.chip.extra { color: var(--accent); border-color: var(--accent); }
+.pron td:nth-child(3) { min-width: 180px; }
+.pron td.k { font-weight: 600; }
+@media (max-width: 520px) { .wrow, .nopr .wrow { grid-template-columns: 1fr; } }
+
 @media (max-width: 520px) {
   .qcard { grid-template-columns: 1fr; }
   .qcard .mark { padding: 10px; }
@@ -154,6 +178,8 @@ body { margin: 0; }
     </div>
     <nav class="tabs" aria-label="Navegação">
       <a href="#quizzes" id="nav-quizzes">Quizzes</a>
+      <a href="#palavras" id="nav-voc">Vocabulário</a>
+      <a href="#pronuncia" id="nav-pron">Pronúncia</a>
       <a href="#referencia" id="nav-ref">Referência</a>
     </nav>
   </header>
@@ -223,28 +249,45 @@ body { margin: 0; }
   ];
 
   /* ---------- dados: vocabulário resumido da seção 1A–B ---------- */
-  var VOC = [
-    { g: 'ἡ ἀκρόπολις', pt: 'a acrópole', w: 'ἀκρόπολις', art: 'ἡ' },
-    { g: 'ἆρα', pt: 'indica uma pergunta', grp: 'q' },
-    { g: 'βαίνω', pt: 'eu vou, venho, ando' },
-    { g: 'ἡ γῆ', pt: 'a terra', w: 'γῆ', art: 'ἡ' },
-    { g: 'δέ', pt: 'e, mas', grp: 'conj' },
-    { g: 'δεῦρο', pt: 'para cá, aqui' },
-    { g: 'ἐγώ', pt: 'eu (às vezes enfático)' },
-    { g: 'ἔπειτα', pt: 'então, em seguida' },
-    { g: 'καί', pt: 'e, também', grp: 'conj' },
-    { g: 'καλός -ή -όν', pt: 'belo, bonito; bom' },
-    { g: 'ὁ ναύτης', pt: 'o marinheiro', w: 'ναύτης', art: 'ὁ' },
-    { g: 'τὸ νεώριον', pt: 'o estaleiro', w: 'νεώριον', art: 'τό' },
-    { g: 'ὁ ἡ τό', pt: 'o, a (artigo definido)' },
-    { g: 'ὁ Παρθενών', pt: 'o Partenon', w: 'Παρθενών', art: 'ὁ' },
-    { g: 'τὸ πλοῖον', pt: 'o navio, a embarcação', w: 'πλοῖον', art: 'τό' },
-    { g: 'ὁ ῥαψῳδός', pt: 'o rapsodo', w: 'ῥαψῳδός', art: 'ὁ' },
-    { g: 'σύ', pt: 'tu, você (singular)' },
-    { g: 'τε … καί …', pt: 'e … e; tanto … quanto', grp: 'conj' },
-    { g: 'τίς;', pt: 'o quê? quem?', grp: 'q' },
-    { g: 'ὦ', pt: 'ó (ao dirigir-se a alguém)' }
+  var SECTIONS = [
+    {
+      id: '1A-B', title: 'Seção 1A–B · A fraude do seguro',
+      words: [
+        { g: 'ἡ ἀκρόπολις', pr: 'hé a-KRO-po-lis', pt: 'a acrópole', cls: 'subst. f.', w: 'ἀκρόπολις', art: 'ἡ' },
+        { g: 'ἆρα', pr: 'AA-ra', pt: 'indica uma pergunta', cls: 'partícula', grp: 'q' },
+        { g: 'βαίνω', pr: 'BAI-nó', pt: 'eu vou, venho, ando', cls: 'verbo' },
+        { g: 'ἡ γῆ', pr: 'hé GÉ', pt: 'a terra', cls: 'subst. f.', w: 'γῆ', art: 'ἡ' },
+        { g: 'δέ', pr: 'DE', pt: 'e, mas', cls: 'conjunção', grp: 'conj' },
+        { g: 'δεῦρο', pr: 'DEU-ro', pt: 'para cá, aqui', cls: 'advérbio' },
+        { g: 'ἐγώ', pr: 'e-GÓ', pt: 'eu (às vezes enfático)', cls: 'pronome' },
+        { g: 'ἔπειτα', pr: 'E-pê-ta', pt: 'então, em seguida', cls: 'advérbio' },
+        { g: 'καί', pr: 'KAI', pt: 'e, também', cls: 'conjunção', grp: 'conj' },
+        { g: 'καλός -ή -όν', pr: 'ka-LOS, ka-LÉ, ka-LON', pt: 'belo, bonito; bom', cls: 'adjetivo' },
+        { g: 'ὁ ναύτης', pr: 'ho NAU-tés', pt: 'o marinheiro', cls: 'subst. m.', w: 'ναύτης', art: 'ὁ' },
+        { g: 'τὸ νεώριον', pr: 'to ne-Ó-ri-on', pt: 'o estaleiro', cls: 'subst. n.', w: 'νεώριον', art: 'τό' },
+        { g: 'ὁ ἡ τό', pr: 'ho hé TO', pt: 'o, a (artigo definido)', cls: 'artigo' },
+        { g: 'ὁ Παρθενών', pr: 'ho par-the-NÓN', pt: 'o Partenon', cls: 'subst. m.', w: 'Παρθενών', art: 'ὁ' },
+        { g: 'τὸ πλοῖον', pr: 'to PLOI-on', pt: 'o navio, a embarcação', cls: 'subst. n.', w: 'πλοῖον', art: 'τό' },
+        { g: 'ὁ ῥαψῳδός', pr: 'ho rha-psó-DOS', pt: 'o rapsodo', cls: 'subst. m.', w: 'ῥαψῳδός', art: 'ὁ' },
+        { g: 'σύ', pr: 'SÜ', pt: 'tu, você (singular)', cls: 'pronome' },
+        { g: 'τε … καί …', pr: 'te … KAI', pt: 'e … e; tanto … quanto', cls: 'conjunção', grp: 'conj' },
+        { g: 'τίς;', pr: 'TIS', pt: 'o quê? quem?', cls: 'pronome', grp: 'q' },
+        { g: 'ὦ', pr: 'Ó', pt: 'ó (ao dirigir-se a alguém)', cls: 'interjeição' },
+        { g: 'ὁ κυβερνήτης', pr: 'ho kü-ber-NÉ-tés', pt: 'o capitão, o timoneiro', cls: 'subst. m.', extra: true },
+        { g: 'ὁ ψόφος', pr: 'ho PSO-phos', pt: 'o ruído', cls: 'subst. m.', extra: true },
+        { g: 'ἐστί(ν)', pr: 'es-TI(n)', pt: 'é, está', cls: 'verbo', extra: true },
+        { g: 'βαίνει', pr: 'BAI-nê', pt: 'ele/ela vai', cls: 'verbo', extra: true },
+        { g: 'ὁρῶσι(ν)', pr: 'ho-RÓ-si(n)', pt: '(eles) veem', cls: 'verbo', extra: true },
+        { g: 'ἐν', pr: 'en', pt: 'em (+ dativo)', cls: 'preposição', extra: true },
+        { g: 'πρός', pr: 'PROS', pt: 'em direção a (+ acusativo)', cls: 'preposição', extra: true },
+        { g: 'ποῦ;', pr: 'PU', pt: 'onde?', cls: 'advérbio', extra: true },
+        { g: 'μή', pr: 'MÉ', pt: 'não (com imperativo)', cls: 'partícula', extra: true },
+        { g: 'οὐ', pr: 'U', pt: 'não (com afirmações)', cls: 'partícula', extra: true }
+      ]
+    }
   ];
+  var VOC = [];
+  SECTIONS.forEach(function (s) { s.words.forEach(function (w) { if (!w.extra) VOC.push(w); }); });
   var ART_GENDER = { 'ὁ': 'masculino', 'ἡ': 'feminino', 'τό': 'neutro' };
 
   /* ---------- bancos de perguntas ---------- */
@@ -363,8 +406,8 @@ body { margin: 0; }
     var out = [];
     VOC.forEach(function (w) {
       var others = VOC.filter(function (x) { return x !== w && !(w.grp && x.grp === w.grp); });
-      out.push({ kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' = ' + w.pt + '.' });
-      out.push({ kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' = ' + w.pt + '.' });
+      out.push({ kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
+      out.push({ kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
       if (w.w) {
         out.push({ kind: 'article', tag: 'Gênero do substantivo', prompt: 'Qual artigo acompanha este substantivo no nominativo singular?', greek: w.w, correct: w.art, wrong: ['ὁ', 'ἡ', 'τό'].filter(function (a) { return a !== w.art; }), greekOpts: true, explain: w.g + ' (' + ART_GENDER[w.art] + ').' });
       }
@@ -375,7 +418,7 @@ body { margin: 0; }
   var QUIZZES = [
     { id: 'artigos', title: 'Artigos definidos', mark: 'ὁ · ἡ · τό', blurb: 'Formas, casos e concordância do artigo ὁ ἡ τό (gramática 1A–B, §8).', n: 15, mix: { produce: 5, identify: 5, fill: 5 }, bank: bankArtigos },
     { id: 'secao-1ab', title: 'Seção 1A–B: gramática e texto', mark: '1A–B', blurb: 'Casos, concordância, καλός, preposições, verbos e o texto “A fraude do seguro”.', n: 15, mix: { grammar: 4, complete: 3, translate: 3, identify: 2, text: 3 }, bank: bankSecao },
-    { id: 'vocabulario', title: 'Vocabulário 1A–B', mark: 'λέξεις', blurb: 'As 20 palavras do vocabulário de resumo da seção 1A–B, nos dois sentidos.', n: 20, mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: bankVocab }
+    { id: 'vocabulario', title: 'Vocabulário', mark: 'λέξεις', blurb: 'Palavras do vocabulário de resumo de cada seção estudada (agora, até a 1A–B), do grego para o português e ao contrário. Cresce junto com a aba Vocabulário.', n: 20, mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: bankVocab }
   ];
   var BY_ID = {}; QUIZZES.forEach(function (q) { BY_ID[q.id] = q; });
   QUIZZES.forEach(function (q) { q.total = q.n; });
@@ -399,8 +442,12 @@ body { margin: 0; }
   var run = null;
 
   function setNav(h) {
-    document.getElementById('nav-quizzes').setAttribute('aria-current', h === 'referencia' ? 'false' : 'page');
-    document.getElementById('nav-ref').setAttribute('aria-current', h === 'referencia' ? 'page' : 'false');
+    var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref' };
+    var cur = map[h] || 'nav-quizzes';
+    ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-ref'].forEach(function (id) {
+      var a = document.getElementById(id);
+      if (id === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
   }
 
   function renderHome() {
@@ -526,12 +573,93 @@ body { margin: 0; }
       }).join('');
       return '<h3>' + title + '</h3><div class="scroll-x"><table><thead><tr><th></th><th>m.</th><th>f.</th><th>n.</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
     }
-    var vocab = VOC.map(function (w) { return '<tr><td>' + esc(w.g) + '</td><td>' + esc(w.pt) + '</td></tr>'; }).join('');
     app.innerHTML = '<div class="ref"><h2 class="section">Referência</h2><p class="lede">Tabelas da gramática da seção 1A–B para consultar antes ou depois dos quizzes.</p>' +
       artTable('sg', 'Artigo definido · singular') + artTable('pl', 'Artigo definido · plural') +
       '<p class="note">O vocativo de καλός é καλέ (masculino singular). Nos demais casos o vocativo coincide com o nominativo.</p>' +
       kalTable('sg', 'καλός, καλή, καλόν · singular') + kalTable('pl', 'καλός, καλή, καλόν · plural') +
-      '<h3>Vocabulário de resumo da seção 1A–B</h3><div class="scroll-x vocab"><table><thead><tr><th>Grego</th><th>Português</th></tr></thead><tbody>' + vocab + '</tbody></table></div></div>';
+      '<p class="note">O vocabulário completo, com pronúncia, está na aba <a href="#palavras">Vocabulário</a>.</p></div>';
+  }
+
+  function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+
+  function renderVocab() {
+    var total = 0; SECTIONS.forEach(function (s) { total += s.words.length; });
+    app.innerHTML = '<h2 class="section">Vocabulário</h2>' +
+      '<p class="lede">Lista acumulada, por seção do livro, com pronúncia. Cada seção nova entra aqui conforme você avança. Até agora: <b>' + total + '</b> palavras.</p>' +
+      '<div class="tools"><input type="search" id="vq" placeholder="Buscar em grego ou em português" aria-label="Buscar palavra">' +
+      '<label for="vpr"><input type="checkbox" id="vpr"' + (store.get('showPr') === false ? '' : ' checked') + '> Mostrar pronúncia</label></div>' +
+      '<p class="legend"><b>Como ler a pronúncia:</b> MAIÚSCULAS marcam a sílaba do acento. <b>é</b> e <b>ó</b> são η e ω (longos); <b>ü</b> é υ; <b>ê</b> é ει; <b>u</b> é ου; <b>th, ph, kh</b> são θ, φ, χ com sopro de ar. Guia completo na aba <a href="#pronuncia">Pronúncia</a>. As palavras marcadas <span class="chip extra" style="margin:0">do texto</span> aparecem na seção, mas fora do vocabulário de resumo, e não entram no quiz.</p>' +
+      '<div id="vlist"></div>';
+    var vq = document.getElementById('vq'), vpr = document.getElementById('vpr'), vlist = document.getElementById('vlist');
+    function row(w) {
+      return '<div class="wrow"><div class="w">' + esc(w.g) + '</div><div class="pr">' + esc(w.pr) + '</div><div class="m">' + esc(w.pt) +
+        '<span class="chip">' + esc(w.cls) + '</span>' + (w.extra ? '<span class="chip extra">do texto</span>' : '') + '</div></div>';
+    }
+    function paint() {
+      var q = norm(vq.value.trim()), html = '';
+      SECTIONS.forEach(function (sec, si) {
+        var ws = sec.words.filter(function (w) { return !q || norm(w.g).indexOf(q) >= 0 || norm(w.pt).indexOf(q) >= 0 || norm(w.pr).indexOf(q) >= 0; });
+        if (!ws.length) return;
+        html += '<details class="sec"' + ((q || si === SECTIONS.length - 1) ? ' open' : '') + '><summary><span>' + esc(sec.title) + '</span><span class="n">' + ws.length + ' palavras</span></summary><div class="words">' + ws.map(row).join('') + '</div></details>';
+      });
+      vlist.className = vpr.checked ? '' : 'nopr';
+      vlist.innerHTML = html || '<p class="lede">Nenhuma palavra encontrada.</p>';
+    }
+    vq.addEventListener('input', paint);
+    vpr.addEventListener('change', function () { store.set('showPr', vpr.checked); paint(); });
+    paint();
+  }
+
+  function renderPron() {
+    var L = [
+      ['Α α', 'alfa', 'a, curto ou longo (como em “pá”)'],
+      ['Β β', 'beta', 'b'],
+      ['Γ γ', 'gama', 'g de “gato”; antes de κ, γ, χ, ξ soa como “n” (ἄγγελος = “angelos”)'],
+      ['Δ δ', 'delta', 'd'],
+      ['Ε ε', 'épsilon', 'e curto (como em “pé”)'],
+      ['Ζ ζ', 'dzeta', '“zd”, como em “wisdom” do inglês'],
+      ['Η η', 'eta', 'e longo e aberto (um “é” alongado)'],
+      ['Θ θ', 'teta', 't com sopro de ar, “th”'],
+      ['Ι ι', 'iota', 'i, curto ou longo'],
+      ['Κ κ', 'capa', 'k seco, sem sopro (como em “casa”)'],
+      ['Λ λ', 'lambda', 'l'],
+      ['Μ μ', 'mi', 'm'],
+      ['Ν ν', 'ni', 'n'],
+      ['Ξ ξ', 'csi', '“ks” (como em “táxi”)'],
+      ['Ο ο', 'ômicron', 'o curto (como em “pó”)'],
+      ['Π π', 'pi', 'p seco, sem sopro (como em “pato”)'],
+      ['Ρ ρ', 'rô', 'r vibrante, bem rolado'],
+      ['Σ σ ς', 'sigma', 's sempre surdo (como em “sapo”); o ς só aparece no fim da palavra'],
+      ['Τ τ', 'tau', 't seco, sem sopro (como em “tapa”)'],
+      ['Υ υ', 'ípsilon', 'ü, como o “u” do francês “lune” ou do alemão “Müller”'],
+      ['Φ φ', 'fi', 'p com sopro, “ph” (não é “f”)'],
+      ['Χ χ', 'qui', 'k com sopro, “kh” (não é “x” nem “ch”)'],
+      ['Ψ ψ', 'psi', '“ps” (como em “lapso”)'],
+      ['Ω ω', 'ômega', 'o longo e aberto (um “ó” alongado)']
+    ];
+    var D = [
+      ['αι', 'ai', 'como em “pai”'],
+      ['αυ', 'au', 'como em “causa”'],
+      ['οι', 'oi', 'como em “boi”'],
+      ['ευ', 'e-u', 'e + u pronunciados juntos, cada elemento audível'],
+      ['ει', 'ê', 'um som só: e longo e fechado (como em “fiancé”)'],
+      ['ου', 'u', 'um som só: u longo (como em “tu”)']
+    ];
+    var lt = L.map(function (r) { return '<tr><td class="g">' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>'; }).join('');
+    var dt = D.map(function (r) { return '<tr><td class="g">' + r[0] + '</td><td class="k">' + r[1] + '</td><td>' + r[2] + '</td></tr>'; }).join('');
+    app.innerHTML = '<div class="ref pron"><h2 class="section">Guia de pronúncia</h2>' +
+      '<p class="lede">Pronúncia reconstruída do grego ático clássico, a mesma que o <i>Reading Greek</i> ensina. Ela soa bem diferente do grego moderno.</p>' +
+      '<h3>Alfabeto</h3><div class="scroll-x"><table><thead><tr><th>Letra</th><th>Nome</th><th>Som</th></tr></thead><tbody>' + lt + '</tbody></table></div>' +
+      '<h3>Ditongos e dígrafos</h3><div class="scroll-x"><table><thead><tr><th>Grafia</th><th>Som</th><th>Como soa</th></tr></thead><tbody>' + dt + '</tbody></table></div>' +
+      '<h3>Espíritos (respirações)</h3>' +
+      '<p class="note">Toda palavra que começa por vogal (ou ρ) tem um sinal sobre a letra. O <b>espírito rude</b> (῾) indica um “h” inicial: ὁ = “ho”, ἡ = “hé”. O <b>espírito brando</b> (᾿) indica ausência de “h”: ἀκρόπολις = “akropolis”. Em ditongos, o sinal vai sobre a segunda vogal (Αἰσχύλος). Um ῥ inicial soa “rh”.</p>' +
+      '<h3>Outros pontos</h3>' +
+      '<p class="note"><b>Iota subscrito:</b> o ι escrito embaixo de α, η, ω (ᾳ, ῃ, ῳ) não se pronuncia aqui; ele só indica que a vogal é longa e muda a forma (καλῇ ≠ καλή).<br>' +
+      '<b>Consoantes duplas:</b> ττ, λλ etc. são pronunciadas com demora, como em “rat-trap” e “wholly” em inglês.<br>' +
+      '<b>Acentos:</b> no grego antigo o acento marcava um tom mais alto. Nos respellings do aplicativo, a sílaba em MAIÚSCULAS é a do acento escrito, e muitos estudantes a pronunciam com mais força.<br>' +
+      '<b>Pontuação:</b> o ponto e vírgula (;) é o ponto de interrogação; o ponto alto (·) faz o papel de dois-pontos e de ponto e vírgula.</p>' +
+      '<h3>Legenda dos respellings</h3>' +
+      '<p class="note">Nas palavras do vocabulário: <b>é</b> = η e <b>ó</b> = ω (vogais longas); e e o simples = ε e ο (curtas); <b>ü</b> = υ; <b>ê</b> = ει; <b>u</b> = ου; <b>th, ph, kh</b> = θ, φ, χ; <b>rh</b> = ῥ; <b>ps</b>, <b>ks</b> e <b>zd</b> = ψ, ξ e ζ; <b>h</b> inicial = espírito rude.</p></div>';
   }
 
   /* ---------- rotas e teclado ---------- */
@@ -539,6 +667,8 @@ body { margin: 0; }
     var h = location.hash.replace('#', '') || 'quizzes';
     setNav(h);
     if (BY_ID[h]) startQuiz(h);
+    else if (h === 'palavras') renderVocab();
+    else if (h === 'pronuncia') renderPron();
     else if (h === 'referencia') renderRef();
     else renderHome();
     if (!BY_ID[h]) window.scrollTo(0, 0);
