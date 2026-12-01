@@ -1,0 +1,546 @@
+<title>Grego Ático</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: coluna única de 760px. Cabeçalho com marca e abas; lista de quizzes; tela de pergunta com cartão central. */
+:root {
+  --bg: #F1F5F6;
+  --surface: #FFFFFF;
+  --ink: #10252E;
+  --muted: #55707B;
+  --line: #D3DFE3;
+  --accent: #0D5C70;
+  --on-accent: #FFFFFF;
+  --accent-soft: #DCEEF2;
+  --good: #17714A;
+  --good-soft: #DFF2E8;
+  --bad: #AE342C;
+  --bad-soft: #F9E3E0;
+  --ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --greek: 'Gentium Plus', 'Gentium Book Plus', 'Noto Serif', 'Palatino Linotype', 'Times New Roman', serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1A20; --surface: #132830; --ink: #E6F0F3; --muted: #93AAB3; --line: #25414B;
+    --accent: #5CC0D6; --on-accent: #08222A; --accent-soft: #153843;
+    --good: #5FD39A; --good-soft: #123A29; --bad: #F08A80; --bad-soft: #43201D;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C1A20; --surface: #132830; --ink: #E6F0F3; --muted: #93AAB3; --line: #25414B;
+  --accent: #5CC0D6; --on-accent: #08222A; --accent-soft: #153843;
+  --good: #5FD39A; --good-soft: #123A29; --bad: #F08A80; --bad-soft: #43201D;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 400 16px/1.55 var(--ui);
+  padding-block: 20px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.shell { max-width: 760px; margin: 0 auto; }
+a { color: var(--accent); }
+.greek { font-family: var(--greek); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Cabeçalho */
+.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.brand { min-width: 0; }
+.brand h1 { margin: 0; font: 700 1.6rem/1.15 var(--ui); letter-spacing: -0.01em; }
+.brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+.brand .gr { font-family: var(--greek); font-size: 1.05rem; color: var(--accent); }
+.tabs { display: flex; gap: 4px; }
+.tabs a { text-decoration: none; color: var(--muted); padding: 8px 14px; border-radius: 8px; font-weight: 500; font-size: 0.95rem; }
+.tabs a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+
+main { padding-top: 24px; min-width: 0; }
+h2.section { margin: 0 0 4px; font-size: 1.15rem; }
+.lede { margin: 0 0 20px; color: var(--muted); max-width: 62ch; }
+
+/* Lista de quizzes */
+.qlist { display: flex; flex-direction: column; gap: 12px; }
+.qcard { display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: center; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; transition: border-color .15s, transform .15s; }
+.qcard:hover { border-color: var(--accent); transform: translateY(-1px); }
+.qcard .mark { font-family: var(--greek); font-size: 1.55rem; line-height: 1.2; color: var(--accent); text-align: center; background: var(--accent-soft); border-radius: 8px; padding: 14px 6px; }
+.qcard h3 { margin: 0 0 2px; font-size: 1.05rem; }
+.qcard p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.qcard .meta { margin-top: 8px; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; font-variant-numeric: tabular-nums; }
+.qcard .meta b { color: var(--ink); font-weight: 600; }
+.qcard > div { min-width: 0; }
+
+/* Quiz */
+.qbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 0.92rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.qbar a { text-decoration: none; font-weight: 500; }
+.meter { height: 6px; background: var(--line); border-radius: 3px; margin: 10px 0 18px; overflow: hidden; }
+.meter span { display: block; height: 100%; background: var(--accent); transition: width .25s; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; min-width: 0; }
+.tag { margin: 0 0 8px; font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+.prompt { margin: 0; font-size: 1.1rem; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+.big { margin: 14px 0 0; font-family: var(--greek); font-size: clamp(1.7rem, 6vw, 2.5rem); line-height: 1.3; overflow-wrap: anywhere; }
+.blank { display: inline-block; min-width: 2.2em; border-bottom: 2px solid var(--accent); vertical-align: baseline; }
+.opts { display: grid; gap: 10px; margin-top: 20px; }
+.opt { display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: center; text-align: left; background: var(--bg); border: 1.5px solid var(--line); border-radius: 10px; padding: 12px 14px; min-width: 0; transition: border-color .12s, background .12s; }
+.opt:hover:not(:disabled) { border-color: var(--accent); }
+.opt .key { font-size: 0.8rem; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; text-align: center; padding: 1px 0; background: var(--surface); }
+.opt .txt { overflow-wrap: anywhere; }
+.opt .txt.greek { font-size: 1.3rem; line-height: 1.35; }
+.opt .mk { font-weight: 700; font-size: 0.85rem; }
+.opt:disabled { cursor: default; color: var(--ink); }
+.opt.ok { border-color: var(--good); background: var(--good-soft); }
+.opt.ok .mk { color: var(--good); }
+.opt.no { border-color: var(--bad); background: var(--bad-soft); }
+.opt.no .mk { color: var(--bad); }
+.fb { margin-top: 18px; padding: 14px 16px; border-radius: 10px; background: var(--accent-soft); font-size: 0.95rem; }
+.fb.good { background: var(--good-soft); }
+.fb.bad { background: var(--bad-soft); }
+.fb strong { display: block; margin-bottom: 2px; }
+.fb .greek { font-size: 1.15rem; }
+.actions { display: flex; justify-content: flex-end; margin-top: 16px; }
+.btn { border: 1.5px solid var(--accent); background: transparent; color: var(--accent); border-radius: 10px; padding: 10px 18px; font-weight: 600; }
+.btn.primary { background: var(--accent); color: var(--on-accent); }
+.btn:hover { filter: brightness(1.08); }
+
+/* Resultado */
+.score { text-align: center; padding: 8px 0 4px; }
+.score .num { font-size: 3.2rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.score .num small { font-size: 1.4rem; color: var(--muted); font-weight: 500; }
+.score p { margin: 4px 0 0; color: var(--muted); }
+.row-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 20px 0 4px; }
+.missed { margin-top: 24px; }
+.missed h3 { margin: 0 0 10px; font-size: 1rem; }
+.miss { border-top: 1px solid var(--line); padding: 14px 0; }
+.miss .q { margin: 0 0 4px; font-weight: 600; }
+.miss .big { font-size: 1.5rem; margin: 4px 0; }
+.miss p { margin: 4px 0 0; font-size: 0.93rem; }
+.miss .ans { color: var(--good); font-weight: 600; }
+.miss .ans .greek { font-size: 1.1rem; }
+
+/* Referência */
+.scroll-x { overflow-x: auto; margin-bottom: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 320px; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+td.g { font-family: var(--greek); font-size: 1.25rem; }
+.ref h3 { margin: 28px 0 8px; font-size: 1rem; }
+.ref .note { color: var(--muted); font-size: 0.9rem; margin: 6px 0 0; max-width: 62ch; }
+.vocab td:first-child { font-family: var(--greek); font-size: 1.25rem; white-space: nowrap; }
+
+@media (max-width: 520px) {
+  .qcard { grid-template-columns: 1fr; }
+  .qcard .mark { padding: 10px; }
+  .qbar > span:first-of-type { display: none; }
+  .card { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="shell">
+  <header class="top">
+    <div class="brand">
+      <h1>Grego Ático</h1>
+      <p><span class="gr">ἡ Ἀττικὴ διάλεκτος</span> · companheiro de <i>Reading Greek</i></p>
+    </div>
+    <nav class="tabs" aria-label="Navegação">
+      <a href="#quizzes" id="nav-quizzes">Quizzes</a>
+      <a href="#referencia" id="nav-ref">Referência</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- utilidades ---------- */
+  var app = document.getElementById('app');
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+  var store = {
+    get: function (k) { try { return JSON.parse(localStorage.getItem('grego:' + k)); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem('grego:' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+  function blanks(s) { return esc(s).replace(/___/g, '<span class="blank">&nbsp;</span>'); }
+
+  /* ---------- dados: artigo definido (Reading Greek, gramática 1A–B, §8) ---------- */
+  var GEN = { m: 'masculino', f: 'feminino', n: 'neutro' };
+  var CASE = { nom: 'nominativo', acc: 'acusativo', gen: 'genitivo', dat: 'dativo' };
+  var NUM = { sg: 'singular', pl: 'plural' };
+  var ART = {
+    sg: { m: { nom: 'ὁ', acc: 'τόν', gen: 'τοῦ', dat: 'τῷ' }, f: { nom: 'ἡ', acc: 'τήν', gen: 'τῆς', dat: 'τῇ' }, n: { nom: 'τό', acc: 'τό', gen: 'τοῦ', dat: 'τῷ' } },
+    pl: { m: { nom: 'οἱ', acc: 'τούς', gen: 'τῶν', dat: 'τοῖς' }, f: { nom: 'αἱ', acc: 'τάς', gen: 'τῶν', dat: 'ταῖς' }, n: { nom: 'τά', acc: 'τά', gen: 'τῶν', dat: 'τοῖς' } }
+  };
+  var FORMS = [
+    ['ὁ', 'masculino · nominativo · singular'],
+    ['ἡ', 'feminino · nominativo · singular'],
+    ['τό', 'neutro · nominativo ou acusativo · singular'],
+    ['τόν', 'masculino · acusativo · singular'],
+    ['τήν', 'feminino · acusativo · singular'],
+    ['τοῦ', 'masculino ou neutro · genitivo · singular'],
+    ['τῆς', 'feminino · genitivo · singular'],
+    ['τῷ', 'masculino ou neutro · dativo · singular'],
+    ['τῇ', 'feminino · dativo · singular'],
+    ['οἱ', 'masculino · nominativo · plural'],
+    ['αἱ', 'feminino · nominativo · plural'],
+    ['τά', 'neutro · nominativo ou acusativo · plural'],
+    ['τούς', 'masculino · acusativo · plural'],
+    ['τάς', 'feminino · acusativo · plural'],
+    ['τῶν', 'genitivo · plural (qualquer gênero)'],
+    ['τοῖς', 'masculino ou neutro · dativo · plural'],
+    ['ταῖς', 'feminino · dativo · plural']
+  ];
+  var FORM_LABEL = {}; FORMS.forEach(function (f) { FORM_LABEL[f[0]] = f[1]; });
+  var ALL_FORMS = FORMS.map(function (f) { return f[0]; });
+  var ALL_LABELS = FORMS.map(function (f) { return f[1]; });
+
+  var FILL = [
+    ['___ ῥαψῳδὸς βαίνει.', 'ὁ', 'ῥαψῳδός é masculino, nominativo, singular (sujeito): ὁ.'],
+    ['οἱ ναῦται ὁρῶσι ___ γῆν.', 'τήν', 'γῆ é feminino; como objeto (acusativo singular) leva τήν.'],
+    ['οἱ ναῦται ὁρῶσι τὴν γῆν καὶ ___ ῥαψῳδόν.', 'τόν', 'ῥαψῳδόν é masculino, acusativo, singular (objeto): τόν.'],
+    ['___ ναῦται ὁρῶσι τὴν γῆν.', 'οἱ', 'ναῦται é masculino, nominativo, plural (sujeito): οἱ.'],
+    ['___ γυνὴ πείθει τὸν ἄνθρωπον.', 'ἡ', 'γυνή é feminino, nominativo, singular (sujeito): ἡ.'],
+    ['ἡ γυνὴ πείθει ___ ἄνθρωπον.', 'τόν', 'ἄνθρωπον é masculino, acusativo, singular (objeto): τόν.'],
+    ['τὴν γυναῖκα πείθει ___ ἄνθρωπος.', 'ὁ', 'Aqui ἄνθρωπος é o sujeito (nominativo masculino singular): ὁ.'],
+    ['ἆρα ἀκούεις καὶ σὺ ___ ψόφον;', 'τόν', 'ψόφον é masculino, acusativo, singular (objeto): τόν.'],
+    ['ποῦ ἐστιν ___ ἀκρόπολις;', 'ἡ', 'ἀκρόπολις é feminino, nominativo, singular: ἡ.'],
+    ['ὁ Ἡγέστρατος ὁρᾷ ___ Ζηνόθεμιν.', 'τόν', 'Ζηνόθεμιν é o objeto (acusativo masculino singular): τόν.'],
+    ['ὁ Ζηνόθεμις διώκει ___ ναύτας.', 'τούς', 'ναύτας é masculino, acusativo, plural (objeto): τούς.'],
+    ['οἱ ναῦται εἰσβαίνουσιν εἰς ___ πλοῖον.', 'τό', 'πλοῖον é neutro; depois de εἰς vem o acusativo singular: τό.'],
+    ['πρὸς ___ Ἀθήνας', 'τάς', 'Ἀθῆναι é feminino plural; πρός pede acusativo: τάς.']
+  ];
+
+  /* ---------- dados: vocabulário resumido da seção 1A–B ---------- */
+  var VOC = [
+    { g: 'ἡ ἀκρόπολις', pt: 'a acrópole', w: 'ἀκρόπολις', art: 'ἡ' },
+    { g: 'ἆρα', pt: 'indica uma pergunta', grp: 'q' },
+    { g: 'βαίνω', pt: 'eu vou, venho, ando' },
+    { g: 'ἡ γῆ', pt: 'a terra', w: 'γῆ', art: 'ἡ' },
+    { g: 'δέ', pt: 'e, mas', grp: 'conj' },
+    { g: 'δεῦρο', pt: 'para cá, aqui' },
+    { g: 'ἐγώ', pt: 'eu (às vezes enfático)' },
+    { g: 'ἔπειτα', pt: 'então, em seguida' },
+    { g: 'καί', pt: 'e, também', grp: 'conj' },
+    { g: 'καλός -ή -όν', pt: 'belo, bonito; bom' },
+    { g: 'ὁ ναύτης', pt: 'o marinheiro', w: 'ναύτης', art: 'ὁ' },
+    { g: 'τὸ νεώριον', pt: 'o estaleiro', w: 'νεώριον', art: 'τό' },
+    { g: 'ὁ ἡ τό', pt: 'o, a (artigo definido)' },
+    { g: 'ὁ Παρθενών', pt: 'o Partenon', w: 'Παρθενών', art: 'ὁ' },
+    { g: 'τὸ πλοῖον', pt: 'o navio, a embarcação', w: 'πλοῖον', art: 'τό' },
+    { g: 'ὁ ῥαψῳδός', pt: 'o rapsodo', w: 'ῥαψῳδός', art: 'ὁ' },
+    { g: 'σύ', pt: 'tu, você (singular)' },
+    { g: 'τε … καί …', pt: 'e … e; tanto … quanto', grp: 'conj' },
+    { g: 'τίς;', pt: 'o quê? quem?', grp: 'q' },
+    { g: 'ὦ', pt: 'ó (ao dirigir-se a alguém)' }
+  ];
+  var ART_GENDER = { 'ὁ': 'masculino', 'ἡ': 'feminino', 'τό': 'neutro' };
+
+  /* ---------- bancos de perguntas ---------- */
+  function bankArtigos() {
+    var out = [];
+    ['sg', 'pl'].forEach(function (n) {
+      ['m', 'f', 'n'].forEach(function (g) {
+        ['nom', 'acc', 'gen', 'dat'].forEach(function (c) {
+          var f = ART[n][g][c];
+          out.push({
+            kind: 'produce', tag: 'Qual é a forma?',
+            prompt: 'Qual é o artigo definido ' + GEN[g] + ', ' + CASE[c] + ', ' + NUM[n] + '?',
+            correct: f, wrong: ALL_FORMS.filter(function (x) { return x !== f; }), greekOpts: true,
+            explain: f + ' = ' + FORM_LABEL[f] + '.'
+          });
+        });
+      });
+    });
+    FORMS.forEach(function (f) {
+      out.push({
+        kind: 'identify', tag: 'Identificar a forma',
+        prompt: 'Que forma do artigo é esta?', greek: f[0],
+        correct: f[1], wrong: ALL_LABELS.filter(function (x) { return x !== f[1]; }),
+        explain: f[0] + ' = ' + f[1] + '.'
+      });
+    });
+    FILL.forEach(function (x) {
+      out.push({
+        kind: 'fill', tag: 'Completar a frase',
+        prompt: 'Complete com o artigo definido que concorda com o substantivo.', greek: x[0], greekBlank: true,
+        correct: x[1], wrong: ALL_FORMS.filter(function (y) { return y !== x[1]; }), greekOpts: true,
+        explain: x[2]
+      });
+    });
+    return out;
+  }
+
+  function G(tag, prompt, correct, wrong, explain) { return { kind: 'grammar', tag: tag, prompt: prompt, correct: correct, wrong: wrong, explain: explain }; }
+  function K(greek, correct, wrong, explain) {
+    return { kind: 'complete', tag: 'Concordância do adjetivo', prompt: 'Escolha a forma de καλός que concorda com o artigo e o substantivo.', greek: greek, greekBlank: true, correct: correct, wrong: wrong, greekOpts: true, explain: explain };
+  }
+  function T(greek, correct, wrong, explain) { return { kind: 'translate', tag: 'Tradução', prompt: 'Como se traduz esta frase?', greek: greek, correct: correct, wrong: wrong, explain: explain }; }
+  function X(prompt, correct, wrong, explain) { return { kind: 'text', tag: 'Texto 1A–B', prompt: prompt, correct: correct, wrong: wrong, explain: explain }; }
+  function I(greek, label, explain) { return { kind: 'identify', tag: 'Gênero, caso e número', prompt: 'Indique gênero, caso e número deste artigo + substantivo.', greek: greek, correct: label, wrong: ALL_LABELS.filter(function (x) { return x !== label; }), explain: explain }; }
+
+  function bankSecao() {
+    return [
+      G('Caso', 'Em grego, o que indica a função de uma palavra na frase (sujeito, objeto)?', 'A terminação (o caso) da palavra', ['A ordem das palavras', 'A posição do acento', 'A ausência do artigo indefinido'], 'Em grego, como em latim, as terminações de caso determinam sujeito e objeto, e não a ordem das palavras.'),
+      G('Caso', 'Qual caso marca o sujeito da frase?', 'Nominativo', ['Acusativo', 'Genitivo', 'Dativo'], 'O sujeito está no nominativo; o objeto, no acusativo.'),
+      G('Caso', 'Qual caso marca o objeto direto?', 'Acusativo', ['Nominativo', 'Genitivo', 'Dativo'], 'ἡ γυνὴ πείθει τὸν ἄνθρωπον: τὸν ἄνθρωπον é o objeto, em acusativo.'),
+      G('Caso', 'O genitivo costuma expressar…', '“de” (posse, pertencimento)', ['o sujeito da frase', 'o objeto direto', '“a, para, por”'], 'O genitivo costuma significar “de”; o dativo, “a, para, por”.'),
+      G('Caso', 'O dativo costuma expressar…', '“a”, “para”, “por”', ['“de” (posse)', 'o sujeito da frase', 'o objeto direto'], 'O dativo costuma significar “a”, “para” ou “por”.'),
+      G('Caso', 'Qual caso se usa para dirigir-se a alguém (“ó homem”)?', 'Vocativo', ['Genitivo', 'Dativo', 'Acusativo'], 'O vocativo é usado ao chamar alguém. Em muitos casos a forma é igual à do nominativo.'),
+      G('Concordância', 'Em que o artigo definido concorda com o substantivo a que se liga?', 'Gênero, caso e número', ['Apenas no caso', 'Gênero e acento', 'Pessoa e tempo'], 'O artigo muda de forma para concordar em gênero, caso e número.'),
+      G('Gênero', 'O gênero gramatical de um substantivo grego muda conforme o caso?', 'Não: o gênero de um substantivo nunca muda', ['Sim, muda no acusativo', 'Sim, muda no plural', 'Só muda no vocativo'], 'Os substantivos têm um gênero fixo; o que muda é a forma (caso e número).'),
+      G('Artigo', 'Por que o artigo definido é a “âncora” da frase?', 'Indica gênero, caso e número do substantivo, mesmo que você não o conheça', ['Indica o tempo do verbo', 'Sempre aparece no fim da oração', 'Substitui o verbo'], 'Ao ver οἱ, você já sabe que o substantivo é sujeito, plural e masculino.'),
+      G('Artigo', 'Como o grego expressa “um ruído”, com artigo indefinido?', 'Não há artigo indefinido: basta omitir o artigo (ψόφος)', ['Com o artigo τό', 'Com o artigo ὁ no vocativo', 'Com a partícula ἆρα'], 'ὁ ψόφος = o ruído; ψόφος = um ruído.'),
+      G('Pontuação', 'Em grego, o ponto e vírgula (;) funciona como…', 'ponto de interrogação', ['ponto e vírgula', 'dois-pontos', 'ponto final'], 'O ponto de interrogação grego é “;”.'),
+      G('Vocabulário', 'καί pode significar…', 'e, também, até (even)', ['mas, porém', 'onde', 'não'], 'Em ἆρα καὶ σὺ…; καί quer dizer “também”: “Você também…?”.'),
+      G('Vocabulário', 'A construção τε … καί … significa literalmente…', '“tanto … quanto” (both … and)', ['“nem … nem”', '“ou … ou”', '“se … então”'], 'Em português costuma soar forçado; muitas vezes basta traduzir por “e”.'),
+      Object.assign(G('Negação', 'Qual negação acompanha o imperativo, como em μὴ φρόντιζε (“Não se preocupe!”)?', 'μή', ['οὐ', 'ἆρα', 'δέ'], 'μή é a negação do imperativo; οὐ nega afirmações.'), { greekOpts: true }),
+      Object.assign(G('Negação', 'Como se diz “Ele não se preocupa” (afirmação negativa)?', 'οὐ φροντίζει', ['μὴ φροντίζει', 'μὴ φρόντιζε', 'οὐ φρόντιζε'], 'Com afirmações usa-se οὐ; com imperativos, μή. φρόντιζε é imperativo.'), { greekOpts: true }),
+      G('Ortografia', 'Por que se escreve ὁρῶσι(ν) com um ν entre parênteses?', 'O ν é acrescentado se a próxima palavra começa por vogal ou se a palavra termina a oração', ['O ν marca o plural', 'O ν marca o acusativo', 'O ν indica pergunta'], 'É o ν “móvel”, como em ὁρῶσι(ν) e -ουσι(ν).'),
+      G('Acentos', 'Por que aparece τὸ πλοῖον no texto, mas τό na tabela do artigo?', 'O acento agudo na última sílaba vira grave quando outra palavra vem em seguida', ['τὸ é dativo e τό é nominativo', 'τὸ é plural', 'São dois artigos diferentes'], 'A tabela mostra a palavra isolada, por isso volta o acento agudo.'),
+      G('Preposições', 'A preposição πρός (“em direção a”) é seguida de qual caso?', 'Acusativo', ['Nominativo', 'Genitivo', 'Dativo'], 'πρὸς τὰς Ἀθήνας, πρὸς τὸν Πειραιᾶ: acusativo.'),
+      G('Preposições', 'A preposição ἐν (“em”) é seguida de qual caso?', 'Dativo', ['Nominativo', 'Acusativo', 'Genitivo'], 'ἐν Χίῳ, ἐν Εὐβοίᾳ: dativo.'),
+      G('Verbos', 'Qual é a diferença entre βαίνει e εἰσβαίνουσιν?', 'βαίνει é 3ª pessoa do singular (ele vai); -βαίνουσιν é 3ª do plural (eles vão)', ['βαίνει é plural; εἰσβαίνουσιν é singular', 'Ambos são 3ª do singular; só muda o prefixo', 'βαίνει é 1ª pessoa; εἰσβαίνουσιν é 2ª'], 'A terminação do verbo mostra a pessoa e o número.'),
+      Object.assign(G('Verbos', 'Qual é a terminação regular da 3ª pessoa do plural no presente?', '-ουσι(ν)', ['-ει', '-ομεν', '-ετε'], 'Regulares: -ω -εις -ει -ομεν -ετε -ουσι(ν).'), { greekOpts: true }),
+      Object.assign(G('Verbos', 'Qual é a terminação regular da 2ª pessoa do singular no presente?', '-εις', ['-ει', '-ετε', '-ω'], 'Regulares: -ω -εις -ει -ομεν -ετε -ουσι(ν).'), { greekOpts: true }),
+      G('Verbos', 'ὁρᾷς é uma forma variante (contrata). A que pessoa corresponde?', '2ª pessoa do singular (tu vês)', ['3ª pessoa do singular', '1ª pessoa do plural', '3ª pessoa do plural'], 'Variantes: -ῶ -ᾷς -ᾷ -ῶμεν -ᾶτε -ῶσι(ν).'),
+
+      K('ὡς ___ ἐστὶν ὁ Παρθενών.', 'καλός', ['καλή', 'καλόν', 'καλοί'], 'Παρθενών é masculino, nominativo, singular: καλός.'),
+      K('___ δὲ ἡ ἀκρόπολις.', 'καλή', ['καλός', 'καλόν', 'καλήν'], 'ἀκρόπολις é feminino, nominativo, singular: καλή.'),
+      K('ὡς ___ ἐστι τὸ νεώριον.', 'καλόν', ['καλή', 'καλός', 'καλοῦ'], 'νεώριον é neutro, nominativo, singular: καλόν.'),
+      K('τοῦ ___ ἔργου', 'καλοῦ', ['καλῷ', 'καλά', 'καλοί'], 'Neutro, genitivo, singular: καλοῦ.'),
+      K('τὰς ___ Ἀθήνας', 'καλάς', ['καλαί', 'καλήν', 'καλοῖς'], 'Feminino, acusativo, plural: καλάς.'),
+      K('τοῖς ___ ἀνθρώποις', 'καλοῖς', ['καλούς', 'καλῶν', 'καλαῖς'], 'Masculino, dativo, plural: καλοῖς.'),
+      K('τῇ ___ ἀκροπόλει', 'καλῇ', ['καλή', 'καλῆς', 'καλῷ'], 'Feminino, dativo, singular: καλῇ (com iota subscrito). Não confunda com o nominativo καλή.'),
+      K('τῷ ___ πλοίῳ', 'καλῷ', ['καλῇ', 'καλοῦ', 'καλόν'], 'Neutro, dativo, singular: καλῷ.'),
+      K('ταῖς ___ βοαῖς', 'καλαῖς', ['καλοῖς', 'καλάς', 'καλῶν'], 'Feminino, dativo, plural: καλαῖς.'),
+      K('τὴν ___ ἀκρόπολιν', 'καλήν', ['καλόν', 'καλῆς', 'καλή'], 'Feminino, acusativo, singular: καλήν.'),
+      K('τὸν ___ Παρθενῶνα', 'καλόν', ['καλός', 'καλήν', 'καλά'], 'Masculino, acusativo, singular: καλόν.'),
+      Object.assign(G('Vocativo', 'Qual é o vocativo singular de καλός?', 'καλέ', ['καλός', 'καλόν', 'καλοῦ'], 'O vocativo de καλός é καλέ (masculino singular).'), { greekOpts: true }),
+
+      T('ὁ ῥαψῳδὸς βαίνει.', 'O rapsodo vai.', ['O rapsodo vê o navio.', 'Os rapsodos vão.', 'O rapsodo ouve o ruído.'], 'ῥαψῳδός é o sujeito; βαίνει é 3ª pessoa do singular.'),
+      T('τὸ πλοῖόν ἐστιν ἐν Βυζαντίῳ.', 'O navio está em Bizâncio.', ['O navio vai para Bizâncio.', 'O marinheiro está em Bizâncio.', 'Os navios estão em Quios.'], 'ἐν + dativo = “em”.'),
+      T('οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.', 'Os marinheiros veem a terra e o rapsodo.', ['O marinheiro vê a terra e o rapsodo.', 'A terra vê os marinheiros e o rapsodo.', 'Os marinheiros veem o rapsodo e os navios.'], 'οἱ ναῦται é o sujeito (plural); τὴν γῆν e τὸν ῥαψῳδόν são objetos.'),
+      T('ἡ γυνὴ πείθει τὸν ἄνθρωπον.', 'A mulher persuade o homem.', ['O homem persuade a mulher.', 'As mulheres persuadem o homem.', 'A mulher persuade os homens.'], 'ἡ γυνή (nominativo) é o sujeito.'),
+      T('τὴν γυναῖκα πείθει ὁ ἄνθρωπος.', 'O homem persuade a mulher.', ['A mulher persuade o homem.', 'O homem persuade os homens.', 'As mulheres persuadem o homem.'], 'A ordem das palavras é a mesma da frase anterior, mas τὴν γυναῖκα (acusativo) é o objeto e ὁ ἄνθρωπος (nominativo) é o sujeito.'),
+      T('ἆρα ἀκούεις καὶ σὺ τὸν ψόφον;', 'Você também ouve o ruído?', ['Você ouve o ruído e o navio.', 'Eu também ouço o ruído.', 'Onde está o ruído?'], 'ἆρα introduz a pergunta; καὶ σύ = “você também”.'),
+      T('ποῦ ἐστιν ἡ ἀκρόπολις;', 'Onde está a acrópole?', ['A acrópole é bela.', 'Quem vê a acrópole?', 'A acrópole está em Atenas.'], 'ποῦ = “onde?”.'),
+      T('ὁ Ἡγέστρατος ὁρᾷ τὸν Ζηνόθεμιν.', 'Hegestratos vê Sdenothemis.', ['Sdenothemis vê Hegestratos.', 'Hegestratos ouve Sdenothemis.', 'Hegestratos persegue Sdenothemis.'], 'ὁ Ἡγέστρατος (nominativo) é o sujeito; τὸν Ζηνόθεμιν (acusativo) é o objeto.'),
+
+      I('τῇ σκηνῇ', 'feminino · dativo · singular', 'τῇ é a única forma do artigo feminino dativo singular.'),
+      I('ἡ δημοκρατία', 'feminino · nominativo · singular', 'ἡ = feminino, nominativo, singular.'),
+      I('τὸ νεῦρον', 'neutro · nominativo ou acusativo · singular', 'τό é a forma do neutro para nominativo e acusativo singular.'),
+      I('τοῦ σκελετοῦ', 'masculino ou neutro · genitivo · singular', 'τοῦ serve para o masculino e o neutro; σκελετός é masculino.'),
+      I('τοὺς ὀφθαλμούς', 'masculino · acusativo · plural', 'τούς = masculino, acusativo, plural.'),
+      I('τὸ ἆσθμα', 'neutro · nominativo ou acusativo · singular', 'τό é a forma do neutro para nominativo e acusativo singular.'),
+      I('τοῖς δεσπόταις', 'masculino ou neutro · dativo · plural', 'τοῖς serve para o masculino e o neutro; δεσπότης é masculino.'),
+      I('τὰ κρανία', 'neutro · nominativo ou acusativo · plural', 'τά = neutro, nominativo ou acusativo, plural.'),
+      I('τῆς τραγῳδίας', 'feminino · genitivo · singular', 'τῆς = feminino, genitivo, singular.'),
+
+      X('Quem entra primeiro no navio em Bizâncio?', 'Hegestratos', ['Sdenothemis', 'O capitão', 'Dikaiopolis'], 'Primeiro Hegestratos, depois Sdenothemis, e por fim o capitão e os marinheiros.'),
+      X('Em qual lugar o rapsodo embarca?', 'Quios', ['Bizâncio', 'Eubeia', 'Atenas'], 'Em Quios o rapsodo embarca; na Eubeia, Dikaiopolis.'),
+      X('Em qual lugar Dikaiopolis embarca?', 'Eubeia', ['Quios', 'Bizâncio', 'Pireu'], 'Na Eubeia, Dikaiopolis embarca no navio.'),
+      X('Para onde o navio navega no fim do trecho 1A?', 'Atenas e o Pireu', ['Quios', 'Bizâncio', 'Eubeia'], 'O navio navega para Atenas e o Pireu.'),
+      X('O que Sdenothemis vê ao olhar para a terra, no trecho 1A?', 'A acrópole e o Partenon', ['O estaleiro e o Pireu', 'Os mercados', 'A Eubeia'], 'Dikaiopolis e o capitão também veem a acrópole e o Partenon.'),
+      X('No fim de 1A, o que Dikaiopolis e o capitão ouvem de repente?', 'Um ruído', ['Um canto do rapsodo', 'O grito dos marinheiros', 'Nada'], 'Eles ouvem um ruído (ψόφος).'),
+      X('Em 1B, Sdenothemis ouve o ruído?', 'Não: diz que não ouve nada e pede ao capitão que não se preocupe', ['Sim, claramente', 'Sim, mas só de longe', 'Ele não está no navio'], 'Sdenothemis diz μὴ φρόντιζε (“Não se preocupe!”).'),
+      X('Em 1B, Dikaiopolis vê a acrópole logo de início?', 'Não: pergunta onde ela está e só depois a vê', ['Sim, antes de todos', 'Não, e nunca a vê', 'Ele só vê o estaleiro'], 'Primeiro: “Onde está a acrópole?”. Depois: “Agora eu também vejo a acrópole.”')
+    ];
+  }
+
+  function bankVocab() {
+    var out = [];
+    VOC.forEach(function (w) {
+      var others = VOC.filter(function (x) { return x !== w && !(w.grp && x.grp === w.grp); });
+      out.push({ kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' = ' + w.pt + '.' });
+      out.push({ kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' = ' + w.pt + '.' });
+      if (w.w) {
+        out.push({ kind: 'article', tag: 'Gênero do substantivo', prompt: 'Qual artigo acompanha este substantivo no nominativo singular?', greek: w.w, correct: w.art, wrong: ['ὁ', 'ἡ', 'τό'].filter(function (a) { return a !== w.art; }), greekOpts: true, explain: w.g + ' (' + ART_GENDER[w.art] + ').' });
+      }
+    });
+    return out;
+  }
+
+  var QUIZZES = [
+    { id: 'artigos', title: 'Artigos definidos', mark: 'ὁ · ἡ · τό', blurb: 'Formas, casos e concordância do artigo ὁ ἡ τό (gramática 1A–B, §8).', n: 15, mix: { produce: 5, identify: 5, fill: 5 }, bank: bankArtigos },
+    { id: 'secao-1ab', title: 'Seção 1A–B: gramática e texto', mark: '1A–B', blurb: 'Casos, concordância, καλός, preposições, verbos e o texto “A fraude do seguro”.', n: 15, mix: { grammar: 4, complete: 3, translate: 3, identify: 2, text: 3 }, bank: bankSecao },
+    { id: 'vocabulario', title: 'Vocabulário 1A–B', mark: 'λέξεις', blurb: 'As 20 palavras do vocabulário de resumo da seção 1A–B, nos dois sentidos.', n: 20, mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: bankVocab }
+  ];
+  var BY_ID = {}; QUIZZES.forEach(function (q) { BY_ID[q.id] = q; });
+  QUIZZES.forEach(function (q) { q.total = q.n; });
+
+  /* ---------- montagem de uma rodada ---------- */
+  function buildOptions(q) {
+    var wrong = shuffle(uniq(q.wrong).filter(function (w) { return w !== q.correct; })).slice(0, 3);
+    var options = shuffle([q.correct].concat(wrong));
+    return { q: q, options: options, ci: options.indexOf(q.correct) };
+  }
+  function buildRun(quiz) {
+    var bank = quiz.bank();
+    var picked = [];
+    Object.keys(quiz.mix).forEach(function (k) {
+      picked = picked.concat(shuffle(bank.filter(function (q) { return q.kind === k; })).slice(0, quiz.mix[k]));
+    });
+    return shuffle(picked).map(buildOptions);
+  }
+
+  /* ---------- telas ---------- */
+  var run = null;
+
+  function setNav(h) {
+    document.getElementById('nav-quizzes').setAttribute('aria-current', h === 'referencia' ? 'false' : 'page');
+    document.getElementById('nav-ref').setAttribute('aria-current', h === 'referencia' ? 'page' : 'false');
+  }
+
+  function renderHome() {
+    var cards = QUIZZES.map(function (q) {
+      var best = store.get('best:' + q.id);
+      return '<a class="qcard" href="#' + q.id + '">' +
+        '<div class="mark">' + esc(q.mark) + '</div>' +
+        '<div><h3>' + esc(q.title) + '</h3><p>' + esc(q.blurb) + '</p>' +
+        '<div class="meta"><span><b>' + q.n + '</b> perguntas</span>' +
+        (best ? '<span>Melhor resultado: <b>' + best.score + '/' + best.total + '</b></span>' : '<span>Ainda não feito</span>') +
+        '</div></div></a>';
+    }).join('');
+    app.innerHTML = '<h2 class="section">Seção 1 · A fraude do seguro</h2>' +
+      '<p class="lede">Quizzes sobre as seções 1A–B do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas.</p>' +
+      '<div class="qlist">' + cards + '</div>';
+  }
+
+  function startQuiz(id) {
+    var quiz = BY_ID[id];
+    run = { quiz: quiz, items: buildRun(quiz), idx: 0, score: 0, answered: false, missed: [] };
+    renderQuestion();
+  }
+  function startMissed() {
+    var items = run.missed.map(function (m) { return buildOptions(m.q); });
+    run = { quiz: run.quiz, items: shuffle(items), idx: 0, score: 0, answered: false, missed: [], review: true };
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    var it = run.items[run.idx], q = it.q, total = run.items.length;
+    var big = q.greek ? '<p class="big">' + (q.greekBlank ? blanks(q.greek) : esc(q.greek)) + '</p>' : '';
+    var opts = it.options.map(function (o, i) {
+      return '<button type="button" class="opt" data-i="' + i + '"><span class="key">' + (i + 1) + '</span><span class="txt' + (q.greekOpts ? ' greek' : '') + '">' + esc(o) + '</span><span class="mk"></span></button>';
+    }).join('');
+    app.innerHTML =
+      '<div class="qbar"><a href="#quizzes">← Quizzes</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span><span>Pergunta ' + (run.idx + 1) + ' de ' + total + '</span></div>' +
+      '<div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="' + total + '" aria-valuenow="' + run.idx + '"><span style="width:' + (run.idx / total * 100) + '%"></span></div>' +
+      '<article class="card">' +
+      '<p class="tag">' + esc(q.tag) + '</p>' +
+      '<h2 class="prompt">' + esc(q.prompt) + '</h2>' + big +
+      '<div class="opts" role="group" aria-label="Alternativas">' + opts + '</div>' +
+      '<div id="fb" aria-live="polite"></div>' +
+      '<div class="actions"><button type="button" class="btn primary" id="next" hidden></button></div>' +
+      '</article>';
+    run.answered = false;
+    var btns = app.querySelectorAll('.opt');
+    for (var i = 0; i < btns.length; i++) btns[i].addEventListener('click', onPick);
+    document.getElementById('next').addEventListener('click', onNext);
+    window.scrollTo(0, 0);
+  }
+
+  function onPick(e) {
+    if (run.answered) return;
+    var i = parseInt(e.currentTarget.getAttribute('data-i'), 10);
+    answer(i);
+  }
+  function answer(i) {
+    var it = run.items[run.idx], q = it.q, ok = i === it.ci;
+    run.answered = true;
+    var btns = app.querySelectorAll('.opt');
+    for (var k = 0; k < btns.length; k++) {
+      btns[k].disabled = true;
+      var mk = btns[k].querySelector('.mk');
+      if (k === it.ci) { btns[k].classList.add('ok'); mk.textContent = '✓ Correta'; }
+      else if (k === i) { btns[k].classList.add('no'); mk.textContent = '✗ Sua resposta'; }
+    }
+    if (ok) run.score++; else run.missed.push(it);
+    var fb = document.getElementById('fb');
+    fb.innerHTML = '<div class="fb ' + (ok ? 'good' : 'bad') + '"><strong>' + (ok ? '✓ Correto.' : '✗ Resposta correta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span>') + '</strong>' + esc(q.explain) + '</div>';
+    var next = document.getElementById('next');
+    next.textContent = run.idx + 1 < run.items.length ? 'Próxima →' : 'Ver resultado';
+    next.hidden = false;
+    next.focus();
+  }
+  function onNext() {
+    run.idx++;
+    if (run.idx < run.items.length) renderQuestion(); else renderResult();
+  }
+
+  function renderResult() {
+    var total = run.items.length, score = run.score, pct = Math.round(score / total * 100);
+    if (!run.review) {
+      var best = store.get('best:' + run.quiz.id);
+      if (!best || score > best.score) store.set('best:' + run.quiz.id, { score: score, total: total });
+    }
+    var msg = pct === 100 ? 'Perfeito. Nenhum erro.' : pct >= 80 ? 'Muito bom. Revise os poucos erros abaixo.' : pct >= 60 ? 'Bom caminho. Vale rever os erros e tentar de novo.' : 'Releia a gramática da seção e tente outra rodada.';
+    var missedHtml = '';
+    if (run.missed.length) {
+      missedHtml = '<div class="missed"><h3>Para revisar (' + run.missed.length + ')</h3>' + run.missed.map(function (it) {
+        var q = it.q;
+        return '<div class="miss"><p class="q">' + esc(q.prompt) + '</p>' +
+          (q.greek ? '<p class="big">' + (q.greekBlank ? blanks(q.greek) : esc(q.greek)) + '</p>' : '') +
+          '<p class="ans">Resposta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span></p><p>' + esc(q.explain) + '</p></div>';
+      }).join('') + '</div>';
+    }
+    app.innerHTML = '<div class="qbar"><a href="#quizzes">← Quizzes</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span></div>' +
+      '<div class="meter"><span style="width:100%"></span></div>' +
+      '<article class="card"><div class="score"><div class="num">' + score + '<small> / ' + total + '</small></div><p>' + pct + '% de acertos · ' + msg + '</p></div>' +
+      '<div class="row-actions"><button type="button" class="btn primary" id="again">Nova rodada</button>' +
+      (run.missed.length ? '<button type="button" class="btn" id="redo">Refazer só os erros</button>' : '') +
+      '<a class="btn" href="#quizzes" style="text-decoration:none">Voltar aos quizzes</a></div>' + missedHtml + '</article>';
+    var quiz = run.quiz;
+    document.getElementById('again').addEventListener('click', function () { startQuiz(quiz.id); });
+    var redo = document.getElementById('redo');
+    if (redo) redo.addEventListener('click', startMissed);
+    window.scrollTo(0, 0);
+  }
+
+  function renderRef() {
+    function artTable(n, title) {
+      var rows = ['nom', 'acc', 'gen', 'dat'].map(function (c) {
+        return '<tr><th scope="row">' + CASE[c] + '</th><td class="g">' + ART[n].m[c] + '</td><td class="g">' + ART[n].f[c] + '</td><td class="g">' + ART[n].n[c] + '</td></tr>';
+      }).join('');
+      return '<h3>' + title + '</h3><div class="scroll-x"><table><thead><tr><th></th><th>m.</th><th>f.</th><th>n.</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+    var KAL = {
+      sg: { nom: ['καλός', 'καλή', 'καλόν'], acc: ['καλόν', 'καλήν', 'καλόν'], gen: ['καλοῦ', 'καλῆς', 'καλοῦ'], dat: ['καλῷ', 'καλῇ', 'καλῷ'] },
+      pl: { nom: ['καλοί', 'καλαί', 'καλά'], acc: ['καλούς', 'καλάς', 'καλά'], gen: ['καλῶν', 'καλῶν', 'καλῶν'], dat: ['καλοῖς', 'καλαῖς', 'καλοῖς'] }
+    };
+    function kalTable(n, title) {
+      var rows = ['nom', 'acc', 'gen', 'dat'].map(function (c) {
+        return '<tr><th scope="row">' + CASE[c] + '</th>' + KAL[n][c].map(function (f) { return '<td class="g">' + f + '</td>'; }).join('') + '</tr>';
+      }).join('');
+      return '<h3>' + title + '</h3><div class="scroll-x"><table><thead><tr><th></th><th>m.</th><th>f.</th><th>n.</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+    var vocab = VOC.map(function (w) { return '<tr><td>' + esc(w.g) + '</td><td>' + esc(w.pt) + '</td></tr>'; }).join('');
+    app.innerHTML = '<div class="ref"><h2 class="section">Referência</h2><p class="lede">Tabelas da gramática da seção 1A–B para consultar antes ou depois dos quizzes.</p>' +
+      artTable('sg', 'Artigo definido · singular') + artTable('pl', 'Artigo definido · plural') +
+      '<p class="note">O vocativo de καλός é καλέ (masculino singular). Nos demais casos o vocativo coincide com o nominativo.</p>' +
+      kalTable('sg', 'καλός, καλή, καλόν · singular') + kalTable('pl', 'καλός, καλή, καλόν · plural') +
+      '<h3>Vocabulário de resumo da seção 1A–B</h3><div class="scroll-x vocab"><table><thead><tr><th>Grego</th><th>Português</th></tr></thead><tbody>' + vocab + '</tbody></table></div></div>';
+  }
+
+  /* ---------- rotas e teclado ---------- */
+  function route() {
+    var h = location.hash.replace('#', '') || 'quizzes';
+    setNav(h);
+    if (BY_ID[h]) startQuiz(h);
+    else if (h === 'referencia') renderRef();
+    else renderHome();
+    if (!BY_ID[h]) window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  document.addEventListener('keydown', function (e) {
+    if (!run || run.answered || !app.querySelector('.opt') || e.ctrlKey || e.metaKey || e.altKey) return;
+    var n = parseInt(e.key, 10);
+    if (n >= 1 && n <= run.items[run.idx].options.length) answer(n - 1);
+  });
+  route();
+})();
+</script>
