@@ -2,11 +2,12 @@
 
 Quizzes interativos para estudar grego ático, baseados no livro *Reading Greek* (JACT).
 
-Por enquanto cobre a **Seção 1A–B** ("A fraude do seguro"):
+Por enquanto cobre as **seções 1A–B** e **1C–D** ("A fraude do seguro"):
 
 - **Artigos definidos**: formas, casos e concordância de ὁ ἡ τό.
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos) e compreensão do texto.
-- **Vocabulário 1A–B**: as 20 palavras do vocabulário de resumo, nos dois sentidos.
+- **Seção 1C–D**: conjugação de verbos em -ω, imperativo, vocativo, partículas e o texto 1C–D.
+- **Vocabulário**: um quiz por seção (1A–B e 1C–D) e uma revisão acumulada com todas as seções.
 
 Além dos quizzes, o app tem:
 
@@ -16,7 +17,7 @@ Além dos quizzes, o app tem:
 
 ## Como acrescentar uma seção
 
-No `index.html`, adicione um objeto à lista `SECTIONS` com `id`, `title` e `words` (cada palavra com `g`, `pr`, `pt`, `cls`; use `extra: true` para palavras fora do vocabulário de resumo). Para a análise individual, associe a palavra a um id em `IDS` e descreva-a em `AN` (substantivos precisam de `gender`, `sg` e `pl`; verbos, de `head` e `rows`). O quiz de vocabulário e a aba Vocabulário passam a incluí-la automaticamente.
+No `index.html`, adicione um objeto à lista `SECTIONS` com `id`, `title` e `words` (cada palavra com `g`, `pr`, `pt`, `cls`; use `extra: true` para palavras fora do vocabulário de resumo). Para a análise individual, associe a palavra a um id em `IDS` e descreva-a em `AN` (substantivos precisam de `gender`, `sg` e `pl`; verbos, de `head` e `rows`). A aba Vocabulário e a revisão acumulada passam a incluí-la automaticamente; para um quiz só dessa seção, acrescente uma entrada em `QUIZZES` usando `bankVocab(secWords('ID-DA-SECAO'))`.
 
 ## Como usar
 

@@ -174,6 +174,8 @@ tr.hl th, tr.hl td { background: var(--accent-soft); font-weight: 600; }
 .pn { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; font-size: 0.95rem; }
 .pn a { text-decoration: none; font-weight: 500; }
 @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 2px; } .facts dd { margin-bottom: 8px; } }
+.grp { margin: 28px 0 10px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.grp:first-of-type { margin-top: 0; }
 @media (max-width: 520px) { .wrow, .nopr .wrow { grid-template-columns: 1fr; } }
 
 @media (max-width: 520px) {
@@ -278,7 +280,7 @@ body { margin: 0; }
         { g: 'ἡ γῆ', pr: 'hé GÉ', pt: 'a terra', cls: 'subst. f.', w: 'γῆ', art: 'ἡ' },
         { g: 'δέ', pr: 'DE', pt: 'e, mas', cls: 'conjunção', grp: 'conj' },
         { g: 'δεῦρο', pr: 'DEU-ro', pt: 'para cá, aqui', cls: 'advérbio' },
-        { g: 'ἐγώ', pr: 'e-GÓ', pt: 'eu (às vezes enfático)', cls: 'pronome' },
+        { g: 'ἐγώ', pr: 'e-GÓ', pt: 'eu (às vezes enfático)', cls: 'pronome', grp: 'ego' },
         { g: 'ἔπειτα', pr: 'E-pê-ta', pt: 'então, em seguida', cls: 'advérbio' },
         { g: 'καί', pr: 'KAI', pt: 'e, também', cls: 'conjunção', grp: 'conj' },
         { g: 'καλός -ή -όν', pr: 'ka-LOS, ka-LÉ, ka-LON', pt: 'belo, bonito; bom', cls: 'adjetivo' },
@@ -299,9 +301,31 @@ body { margin: 0; }
         { g: 'ὁρῶσι(ν)', pr: 'ho-RÓ-si(n)', pt: '(eles) veem', cls: 'verbo', extra: true },
         { g: 'ἐν', pr: 'en', pt: 'em (+ dativo)', cls: 'preposição', extra: true },
         { g: 'πρός', pr: 'PROS', pt: 'em direção a (+ acusativo)', cls: 'preposição', extra: true },
-        { g: 'ποῦ;', pr: 'PU', pt: 'onde?', cls: 'advérbio', extra: true },
-        { g: 'μή', pr: 'MÉ', pt: 'não (com imperativo)', cls: 'partícula', extra: true },
-        { g: 'οὐ', pr: 'U', pt: 'não (com afirmações)', cls: 'partícula', extra: true }
+        { g: 'ποῦ;', pr: 'PU', pt: 'onde?', cls: 'advérbio', extra: true }
+      ]
+    },
+    {
+      id: '1C-D', title: 'Seção 1C–D · Verbos em -ω e imperativo',
+      words: [
+        { g: 'ἀκούω', pr: 'a-KU-ó', pt: 'ouvir, escutar', cls: 'verbo' },
+        { g: 'ἀληθῆ', pr: 'a-lé-THÉ', pt: 'a verdade', cls: 'adjetivo (n. pl.)' },
+        { g: 'ἀλλά', pr: 'al-LA', pt: 'mas, porém', cls: 'conjunção', grp: 'conj' },
+        { g: 'βλέπω', pr: 'BLE-pó', pt: 'olhar (para)', cls: 'verbo' },
+        { g: 'γάρ', pr: 'GAR', pt: 'pois, porque', cls: 'conjunção' },
+        { g: 'διώκω', pr: 'di-Ó-kó', pt: 'perseguir', cls: 'verbo' },
+        { g: 'ἔγωγε', pr: 'E-gó-ge', pt: 'eu, pelo menos', cls: 'pronome', grp: 'ego' },
+        { g: 'εἰσβαίνω', pr: 'ês-BAI-nó', pt: 'entrar, embarcar', cls: 'verbo' },
+        { g: 'ἡμεῖς', pr: 'hé-MÊS', pt: 'nós', cls: 'pronome' },
+        { g: 'καταβαίνω', pr: 'ka-ta-BAI-nó', pt: 'descer', cls: 'verbo' },
+        { g: 'μένω', pr: 'ME-nó', pt: 'ficar, esperar', cls: 'verbo' },
+        { g: 'μή', pr: 'MÉ', pt: 'não! (nega o imperativo)', cls: 'partícula', grp: 'neg' },
+        { g: 'οὐ, οὐκ, οὐχ', pr: 'U, UK, UKH', pt: 'não', cls: 'partícula', grp: 'neg' },
+        { g: 'οὐδέν', pr: 'u-DEN', pt: 'nada', cls: 'pronome' },
+        { g: 'οὖν', pr: 'UN', pt: 'então, portanto, de fato', cls: 'partícula' },
+        { g: 'τί;', pr: 'TI', pt: 'o quê?', cls: 'pronome', grp: 'q' },
+        { g: 'ὑμεῖς', pr: 'hü-MÊS', pt: 'vós, vocês (plural)', cls: 'pronome' },
+        { g: 'φεύγω', pr: 'PHEU-gó', pt: 'fugir', cls: 'verbo' },
+        { g: 'ὡς', pr: 'HÓS', pt: 'como! (exclamação)', cls: 'advérbio' }
       ]
     }
   ];
@@ -421,10 +445,11 @@ body { margin: 0; }
     ];
   }
 
-  function bankVocab() {
+  function bankVocab(list) {
+    list = list || VOC;
     var out = [];
-    VOC.forEach(function (w) {
-      var others = VOC.filter(function (x) { return x !== w && !(w.grp && x.grp === w.grp); });
+    list.forEach(function (w) {
+      var others = list.filter(function (x) { return x !== w && !(w.grp && x.grp === w.grp); });
       out.push({ kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
       out.push({ kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
       if (w.w) {
@@ -434,13 +459,111 @@ body { margin: 0; }
     return out;
   }
 
+  /* ---------- seção 1C–D: banco de perguntas ---------- */
+  function bankVerbos() {
+    var out = [];
+    var P1S = '1ª pessoa do singular (eu)', P2S = '2ª pessoa do singular (tu, você)', P3S = '3ª pessoa do singular (ele, ela)',
+      P1P = '1ª pessoa do plural (nós)', P2P = '2ª pessoa do plural (vós, vocês) ou imperativo plural', P3P = '3ª pessoa do plural (eles)', IMPS = 'imperativo singular (ordem a uma pessoa)';
+    var LABELS = [P1S, P2S, P3S, P1P, P2P, P3P, IMPS];
+    VERBS.forEach(function (v) {
+      var forms = ENDS.map(function (e) { return v.stem + e; });
+      forms.forEach(function (f, i) {
+        out.push({
+          kind: 'conj', tag: 'Conjugação', prompt: 'Presente do indicativo de ' + v.g + ': qual é a ' + PERS_LONG[i] + '?',
+          correct: f, wrong: forms.filter(function (x) { return x !== f; }), greekOpts: true,
+          explain: f + ' = ' + v.stem + '- + -' + ENDS[i] + ' (' + PERS_LONG[i] + ').'
+        });
+      });
+    });
+    [['ἀκούεις', P2S], ['βλέπομεν', P1P], ['μένουσιν', P3P], ['φεύγει', P3S], ['βαίνω', P1S], ['διώκετε', P2P], ['βλέπε', IMPS], ['ἄκουε', IMPS],
+      ['φεύγετε', P2P], ['μένει', P3S], ['βαῖνε', IMPS], ['διώκεις', P2S], ['ἀκούουσι(ν)', P3P], ['μένομεν', P1P], ['βλέπω', P1S]].forEach(function (x) {
+      out.push({
+        kind: 'identify', tag: 'Identificar a forma', prompt: 'Que forma verbal é esta?', greek: x[0],
+        correct: x[1], wrong: LABELS.filter(function (l) { return l !== x[1]; }),
+        explain: x[0] + ' = ' + x[1] + '.'
+      });
+    });
+    function T(g, c, w, e) { out.push({ kind: 'translate', tag: 'Grego → português', prompt: 'Como se traduz?', greek: g, correct: c, wrong: w, explain: e || (g + ' = ' + c + '.') }); }
+    T('οὐκ ἀκούεις', 'Tu não ouves', ['Eles não ouvem', 'Ele não ouve', 'Não ouçam!']);
+    T('βλέπομεν', 'Nós olhamos', ['Eles olham', 'Vocês olham', 'Eu olho']);
+    T('μένουσιν', 'Eles ficam', ['Nós ficamos', 'Ele fica', 'Tu ficas']);
+    T('οὐ φεύγει', 'Ele não foge', ['Ele foge', 'Eles não fogem', 'Não fuja!']);
+    T('διώκεις', 'Tu persegues', ['Ele persegue', 'Eles perseguem', 'Nós perseguimos']);
+    T('βαίνουσι', 'Eles vão', ['Nós vamos', 'Ele vai', 'Tu vais']);
+    T('οὐ βλέπετε', 'Vocês não olham', ['Não olhem! (pl.)', 'Eles não olham', 'Tu não olhas'], 'οὐ nega o indicativo: “vocês não olham”. A ordem negativa seria μὴ βλέπετε.');
+    T('ἀκούει', 'Ele/ela ouve', ['Eles ouvem', 'Tu ouves', 'Nós ouvimos']);
+    T('φεύγεις', 'Tu foges', ['Ele foge', 'Nós fugimos', 'Eles fogem']);
+    T('μένει', 'Ele/ela fica', ['Eles ficam', 'Tu ficas', 'Nós ficamos']);
+    T('βαῖνε', 'Vai! (singular)', ['Ele vai', 'Vão! (plural)', 'Não vá!']);
+    T('βλέπε', 'Olha! (singular)', ['Ele olha', 'Olhem! (plural)', 'Tu olhas']);
+    T('ὦ ναῦται, διώκετε', 'Marinheiros, persigam! (plural)', ['Marinheiro, persegue! (singular)', 'Os marinheiros perseguem', 'Marinheiros, não persigam!'], 'O vocativo ὦ ναῦται e o imperativo διώκετε: uma ordem a mais de uma pessoa.');
+    T('ἄκουε', 'Escuta! (singular)', ['Ele escuta', 'Escutem! (plural)', 'Tu escutas']);
+    T('μὴ βλέπετε', 'Não olhem! (plural)', ['Vocês não olham', 'Não olhe! (singular)', 'Olhem! (plural)'], 'μή + imperativo forma a ordem negativa.');
+    T('ὦ Ἡγέστρατε, μὴ μένε', 'Hegestratos, não espere! (singular)', ['Hegestratos, espere! (singular)', 'Hegestratos não espera', 'Hegestratos, não esperem! (plural)']);
+    T('μὴ εἰσβαίνετε', 'Não embarquem! (plural)', ['Não embarque! (singular)', 'Vocês não embarcam', 'Embarquem! (plural)']);
+    T('καταβαίνετε', 'Vocês descem, ou: desçam!', ['Desce! (singular)', 'Ele desce', 'Eles descem'], 'A forma é a mesma na 2ª pessoa do plural do indicativo e no imperativo plural; só o contexto decide.');
+    T('φεύγετε', 'Vocês fogem, ou: fujam!', ['Foge! (singular)', 'Ele foge', 'Eles fogem'], 'A forma é a mesma na 2ª pessoa do plural do indicativo e no imperativo plural; só o contexto decide.');
+    function U(pt, c, w, e) { out.push({ kind: 'translate2', tag: 'Português → grego', prompt: 'Como se diz “' + pt + '” em grego?', correct: c, wrong: w, greekOpts: true, explain: e || (c + ' = ' + pt + '.') }); }
+    U('eles ouvem', 'ἀκούουσι(ν)', ['ἀκούει', 'ἀκούομεν', 'ἀκούετε']);
+    U('ela olha para', 'βλέπει', ['βλέπουσι(ν)', 'βλέπεις', 'βλέπε']);
+    U('vocês perseguem', 'διώκετε', ['διώκουσι(ν)', 'διώκεις', 'διώκομεν']);
+    U('eu vou', 'βαίνω', ['βαίνεις', 'βαίνομεν', 'βαίνουσι(ν)']);
+    U('eles não ficam', 'οὐ μένουσι(ν)', ['οὐ μένει', 'μὴ μένετε', 'οὐ μένομεν'], 'Negação do indicativo com οὐ: οὐ μένουσι(ν).');
+    U('ele está fugindo', 'φεύγει', ['φεύγεις', 'φεύγουσι(ν)', 'φεύγομεν'], 'O presente grego cobre “foge”, “está fugindo” e “faz fugir”: φεύγει.');
+    U('eles perseguem', 'διώκουσι(ν)', ['διώκει', 'διώκετε', 'διώκομεν']);
+    U('tu olhas', 'βλέπεις', ['βλέπει', 'βλέπετε', 'βλέπομεν']);
+    U('nós esperamos', 'μένομεν', ['μένετε', 'μένουσι(ν)', 'μένω']);
+    U('ele não ouve', 'οὐκ ἀκούει', ['οὐκ ἀκούεις', 'οὐκ ἀκούουσι(ν)', 'μὴ ἄκουε'], 'οὐκ aparece antes de vogal com espírito brando.');
+    U('não vá! (singular)', 'μὴ βαῖνε', ['μὴ βαίνετε', 'οὐ βαίνει', 'βαῖνε'], 'Ordem negativa: μή + imperativo.');
+    U('não vão! (plural, ordem)', 'μὴ βαίνετε', ['μὴ βαῖνε', 'οὐ βαίνουσι(ν)', 'βαίνετε'], 'Ordem negativa: μή + imperativo plural.');
+    function G(tag, p, c, w, e, gk) { out.push({ kind: 'grammar', tag: tag, prompt: p, correct: c, wrong: w, greekOpts: !!gk, explain: e }); }
+    G('Verbo', 'Em “presente do indicativo ativo”, o que indica o “presente”?', 'O tempo: quando a ação acontece', ['O modo: se é fato ou ordem', 'A voz: quem pratica a ação', 'A pessoa do verbo'], 'Tempo = presente, passado ou futuro.');
+    G('Verbo', 'Em “presente do indicativo ativo”, o que indica o “indicativo”?', 'O modo: algo ocorre (ou, com οὐ, não ocorre)', ['O tempo do verbo', 'A voz do verbo', 'Que se trata de uma ordem'], 'Os outros modos são imperativo, infinitivo, subjuntivo e optativo.');
+    G('Verbo', 'Em “presente do indicativo ativo”, o que indica o “ativo”?', 'A voz: o sujeito pratica a ação', ['O tempo: ação no presente', 'O modo: uma ordem', 'Que o sujeito sofre a ação'], 'O passivo (algo é feito ao sujeito) aparece mais adiante.');
+    G('Verbo', 'Em grego, o que mostra a pessoa do verbo (eu, tu, ele…)?', 'A terminação do verbo', ['Um pronome obrigatório antes do verbo', 'A posição do verbo na frase', 'O artigo definido'], 'βαίν-εις = “tu vais”; βαίν-ουσι = “eles vão”.');
+    G('Verbo', 'Qual é o padrão da vogal temática nas pessoas 1ª, 2ª e 3ª do singular e 1ª, 2ª e 3ª do plural?', 'ο ε ε ο ε ο', ['ε ο ο ε ο ε', 'ο ο ε ε ο ε', 'ε ε ο ο ε ο'], 'Esse padrão ο ε ε ο ε ο reaparece em outros pontos da gramática.', true);
+    G('Verbo', 'O que significam os prefixos em εἰσ-βαίνω e κατα-βαίνω?', 'εἰσ- “para dentro”; κατα- “para baixo”', ['εἰσ- “para baixo”; κατα- “para dentro”', 'Ambos significam “de volta”', 'Ambos tornam o verbo passivo'], 'Verbos compostos têm as mesmas terminações do verbo simples.');
+    G('Imperativo', 'Qual é o imperativo singular de βαίνω?', 'βαῖνε', ['βαίνεις', 'βαίνετε', 'βαίνουσι(ν)'], 'βαῖν-ε = “vai!”, ordem a uma pessoa.', true);
+    G('Imperativo', 'Qual forma de βαίνω ordena a mais de uma pessoa “vão!”?', 'βαίνετε', ['βαῖνε', 'βαίνουσι(ν)', 'βαίνομεν'], 'βαίν-ετε = “vão!” (plural).', true);
+    G('Imperativo', 'Por que βαίνετε pode ser ambíguo?', 'É igual na 2ª pessoa do plural do indicativo e no imperativo plural; só o contexto decide', ['Porque pode ser singular ou plural', 'Porque não tem acento', 'Porque é igual ao vocativo'], 'βαίνετε = “vocês vão” ou “vão!”.');
+    G('Imperativo', 'Como se nega uma ordem em grego?', 'Coloca-se μή antes do imperativo', ['Coloca-se οὐ antes do imperativo', 'Troca-se a terminação por -ουσι(ν)', 'Acrescenta-se ὦ'], 'μὴ βαῖνε = “não vá!”; μὴ βαίνετε = “não vão!”.');
+    G('Negação', 'Qual negação acompanha o indicativo?', 'οὐ (οὐκ, οὐχ)', ['μή', 'οὖν', 'οὐδέν'], 'μή nega o imperativo; οὐ nega o indicativo.', true);
+    G('Vocativo', 'Para que serve o vocativo?', 'Para chamar ou dirigir-se a alguém', ['Para indicar o objeto direto', 'Para indicar posse', 'Para indicar o sujeito'], 'ὦ Ζηνόθεμι, βαῖνε: Ζηνόθεμι está no vocativo.');
+    G('Vocativo', 'No plural, o vocativo é…', 'sempre igual ao nominativo', ['sempre igual ao acusativo', 'sempre diferente do nominativo', 'igual ao genitivo'], 'ὦ ναῦται, διώκετε: ναῦται é nominativo e vocativo.');
+    G('Vocativo', 'Em ὦ Ζηνόθεμι, βαῖνε, qual é o papel de ὦ?', 'Preceder o vocativo ao chamar alguém', ['Indicar uma pergunta', 'Negar a ordem', 'Marcar o objeto direto'], 'ὦ costuma acompanhar o vocativo.');
+    G('Pronomes', 'Em τί ποιεῖς σύ;, qual é o papel de σύ?', 'Enfatizar a pessoa já indicada pela terminação', ['Indicar o objeto', 'Tornar a frase negativa', 'Indicar o tempo do verbo'], 'Os pronomes reforçam a pessoa do verbo, como em οὐδὲν ἔχω ἔγωγε.');
+    G('Partículas', 'Em καταβαίνει μὲν …, καταβαίνουσι δὲ …, o que fazem μέν e δέ?', 'Marcam contraste e nunca abrem a frase', ['Marcam pergunta e abrem a frase', 'Marcam negação', 'Marcam o vocativo'], 'Além disso, o verbo vem no início da oração, para dar ênfase.');
+    G('Acentos', 'Qual é a diferença entre τί e τι?', 'τί (com acento) é “o quê?”; τι (sem acento) é “algo”', ['τί é “algo” e τι é “o quê?”', 'Não há diferença', 'τί é plural e τι é singular'], 'διὰ τί, literalmente “por causa de quê?”, significa “por quê?”.');
+    G('Vocabulário', 'διὰ τί, literalmente “por causa de quê?”, tem o sentido de…', '“por quê?”', ['“por isso”', '“quando?”', '“onde?”'], 'Veja a diferença entre τί (“o quê?”) e τι (“algo”).');
+    G('Vocabulário', 'πόθεν e ποῖ significam, respectivamente…', '“de onde?” e “para onde?”', ['“para onde?” e “de onde?”', '“quando?” e “por quê?”', '“onde?” e “quem?”'], 'O sufixo -θεν indica “de” (κάτωθεν = “de baixo”). ποῦ é “onde?”.');
+    G('Ordem das palavras', 'Por que τὸν Ἡγέστρατον aparece no início em “τὸν Ἡγέστρατον … διώκουσιν”?', 'Para dar ênfase (“é Hegestratos que…”)', ['Porque é o sujeito', 'Porque é vocativo', 'Porque o verbo é passivo'], 'Em grego, as palavras importantes costumam ser trazidas para o início.');
+    G('Vocabulário', 'No texto, ἀληθῆ (como em “não diz ἀληθῆ”) significa…', 'a verdade', ['a mentira', 'o machado', 'o navio'], 'ἀληθῆ é neutro plural de ἀληθής usado como substantivo.', false);
+    function X(p, c, w, e) { out.push({ kind: 'text', tag: 'Texto 1C–D', prompt: p, correct: c, wrong: w, explain: e }); }
+    X('No trecho 1C, o que Sdenothemis diz ver?', 'Os mercados e os navios mercantes', ['O estaleiro e o Partenon', 'Hegestratos com um machado', 'Um barco de pesca'], 'Ele chama os outros para olhar e diz ver os mercados e os navios mercantes.');
+    X('No trecho 1C, o que o capitão e Dikaiopolis ouvem claramente?', 'O ruído', ['Um canto', 'Uma ordem de Sdenothemis', 'Nada'], 'O capitão diz que ouvem o ruído claramente.');
+    X('De onde vem o ruído, segundo o capitão?', 'De baixo', ['De cima', 'Da terra', 'Do porto'], 'O capitão responde: “De baixo, Dikaiopolis.”');
+    X('O que o capitão sugere fazer em 1C?', 'Descer', ['Subir', 'Voltar a Bizâncio', 'Esperar Sdenothemis'], 'Ele propõe: “Por que não descemos?”');
+    X('Em 1D, quem o capitão e os marinheiros veem lá embaixo?', 'Hegestratos', ['Sdenothemis', 'Dikaiopolis', 'O rapsodo'], 'Hegestratos é quem faz o ruído lá embaixo.');
+    X('O que Hegestratos tem na mão direita?', 'Um machado', ['Uma corda', 'Um remo', 'Uma moeda'], 'Dikaiopolis diz que ele tem um machado na mão direita.');
+    X('O que Dikaiopolis diz que Hegestratos faz com o navio?', 'Está afundando-o', ['Está consertando-o', 'Está vendendo-o', 'Está pintando-o'], 'Segundo Dikaiopolis, “o sujeito está afundando o navio”.');
+    X('O que Hegestratos faz no final do trecho 1D?', 'Foge e se joga para fora do navio', ['Entrega o machado', 'Sobe ao convés', 'Ajuda os marinheiros'], 'Ele diz que está indo embora e se joga para fora do navio.');
+    X('O que o capitão ordena aos marinheiros no fim de 1D?', 'Que ajudem e persigam Hegestratos', ['Que baixem a vela', 'Que o deixem partir', 'Que desçam do navio'], 'O capitão grita por ajuda e manda perseguir.');
+    X('Em 1D, o que Dikaiopolis diz sobre Hegestratos ao ver o machado?', 'Que não está dizendo a verdade', ['Que está certo', 'Que é um marinheiro', 'Que está ajudando'], 'Hegestratos diz não ter nada, mas Dikaiopolis vê o machado.');
+    return out;
+  }
+
   var QUIZZES = [
-    { id: 'artigos', title: 'Artigos definidos', mark: 'ὁ · ἡ · τό', blurb: 'Formas, casos e concordância do artigo ὁ ἡ τό (gramática 1A–B, §8).', n: 15, mix: { produce: 5, identify: 5, fill: 5 }, bank: bankArtigos },
-    { id: 'secao-1ab', title: 'Seção 1A–B: gramática e texto', mark: '1A–B', blurb: 'Casos, concordância, καλός, preposições, verbos e o texto “A fraude do seguro”.', n: 15, mix: { grammar: 4, complete: 3, translate: 3, identify: 2, text: 3 }, bank: bankSecao },
-    { id: 'vocabulario', title: 'Vocabulário', mark: 'λέξεις', blurb: 'Palavras do vocabulário de resumo de cada seção estudada (agora, até a 1A–B), do grego para o português e ao contrário. Cresce junto com a aba Vocabulário.', n: 20, mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: bankVocab }
+    { id: 'artigos', group: '1A-B', title: 'Artigos definidos', mark: 'ὁ · ἡ · τό', blurb: 'Formas, casos e concordância do artigo ὁ ἡ τό (gramática 1A–B, §8).', mix: { produce: 5, identify: 5, fill: 5 }, bank: bankArtigos },
+    { id: 'secao-1ab', group: '1A-B', title: 'Seção 1A–B: gramática e texto', mark: '1A–B', blurb: 'Casos, concordância, καλός, preposições, verbos e o texto “A fraude do seguro”.', mix: { grammar: 4, complete: 3, translate: 3, identify: 2, text: 3 }, bank: bankSecao },
+    { id: 'vocab-1ab', group: '1A-B', title: 'Vocabulário 1A–B', mark: 'λέξεις', blurb: 'As 20 palavras do vocabulário de resumo da seção 1A–B, nos dois sentidos.', mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: function () { return bankVocab(secWords('1A-B')); } },
+    { id: 'secao-1cd', group: '1C-D', title: 'Seção 1C–D: verbos e imperativo', mark: '1C–D', blurb: 'Conjugação de verbos em -ω, imperativo, vocativo, partículas e o texto 1C–D.', mix: { conj: 4, identify: 3, translate: 3, translate2: 2, grammar: 2, text: 1 }, bank: bankVerbos },
+    { id: 'vocab-1cd', group: '1C-D', title: 'Vocabulário 1C–D', mark: 'λέξεις', blurb: 'As 19 palavras do vocabulário de resumo da seção 1C–D, nos dois sentidos.', mix: { gr2pt: 7, pt2gr: 7 }, bank: function () { return bankVocab(secWords('1C-D')); } },
+    { id: 'vocabulario', group: 'rev', title: 'Vocabulário: todas as seções', mark: 'λέξεις', blurb: 'Revisão com o vocabulário de resumo de todas as seções estudadas. Cresce a cada seção nova.', mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: function () { return bankVocab(); } }
   ];
+  var GROUPS = [['1A-B', 'Seção 1A–B'], ['1C-D', 'Seção 1C–D'], ['rev', 'Revisão acumulada']];
+  QUIZZES.forEach(function (q) { q.n = 0; Object.keys(q.mix).forEach(function (k) { q.n += q.mix[k]; }); });
   var BY_ID = {}; QUIZZES.forEach(function (q) { BY_ID[q.id] = q; });
-  QUIZZES.forEach(function (q) { q.total = q.n; });
+  function secWords(id) { var out = []; SECTIONS.forEach(function (s) { if (s.id === id) s.words.forEach(function (w) { if (!w.extra) out.push(w); }); }); return out; }
 
   /* ---------- montagem de uma rodada ---------- */
   function buildOptions(q) {
@@ -470,7 +593,7 @@ body { margin: 0; }
   }
 
   function renderHome() {
-    var cards = QUIZZES.map(function (q) {
+    function card(q) {
       var best = store.get('best:' + q.id);
       return '<a class="qcard" href="#' + q.id + '">' +
         '<div class="mark">' + esc(q.mark) + '</div>' +
@@ -478,10 +601,13 @@ body { margin: 0; }
         '<div class="meta"><span><b>' + q.n + '</b> perguntas</span>' +
         (best ? '<span>Melhor resultado: <b>' + best.score + '/' + best.total + '</b></span>' : '<span>Ainda não feito</span>') +
         '</div></div></a>';
+    }
+    var html = GROUPS.map(function (g) {
+      var list = QUIZZES.filter(function (q) { return q.group === g[0]; });
+      return '<h3 class="grp">' + esc(g[1]) + '</h3><div class="qlist">' + list.map(card).join('') + '</div>';
     }).join('');
     app.innerHTML = '<h2 class="section">Seção 1 · A fraude do seguro</h2>' +
-      '<p class="lede">Quizzes sobre as seções 1A–B do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas.</p>' +
-      '<div class="qlist">' + cards + '</div>';
+      '<p class="lede">Quizzes sobre as seções 1A–B e 1C–D do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas.</p>' + html;
   }
 
   function startQuiz(id) {
@@ -687,7 +813,9 @@ body { margin: 0; }
     'ἔπειτα': 'epeita', 'καί': 'kai', 'καλός -ή -όν': 'kalos', 'ὁ ναύτης': 'nautes', 'τὸ νεώριον': 'neorion', 'ὁ ἡ τό': 'artigo',
     'ὁ Παρθενών': 'parthenon', 'τὸ πλοῖον': 'ploion', 'ὁ ῥαψῳδός': 'rhapsodos', 'σύ': 'sy', 'τε … καί …': 'te-kai', 'τίς;': 'tis', 'ὦ': 'o',
     'ὁ κυβερνήτης': 'kybernetes', 'ὁ ψόφος': 'psophos', 'ἐστί(ν)': 'esti', 'βαίνει': 'bainei', 'ὁρῶσι(ν)': 'horosi', 'ἐν': 'en',
-    'πρός': 'pros', 'ποῦ;': 'pou', 'μή': 'me', 'οὐ': 'ou'
+    'πρός': 'pros', 'ποῦ;': 'pou', 'ἀκούω': 'akouo', 'ἀληθῆ': 'alethe', 'ἀλλά': 'alla', 'βλέπω': 'blepo', 'γάρ': 'gar', 'διώκω': 'dioko', 'ἔγωγε': 'egoge', 'εἰσβαίνω': 'eisbaino',
+    'ἡμεῖς': 'hemeis', 'καταβαίνω': 'katabaino', 'μένω': 'meno', 'μή': 'me', 'οὐ, οὐκ, οὐχ': 'ou', 'οὐδέν': 'ouden', 'οὖν': 'oun', 'τί;': 'ti',
+    'ὑμεῖς': 'hymeis', 'φεύγω': 'pheugo', 'ὡς': 'hos'
   };
   var WORD = {}, ORDER = [];
   SECTIONS.forEach(function (s) { s.words.forEach(function (w) { w.id = IDS[w.g]; WORD[w.id] = w; ORDER.push(w.id); }); });
@@ -766,12 +894,12 @@ body { margin: 0; }
       ex: [['ἡ γυνὴ πείθει τὸν ἄνθρωπον.', 'A mulher persuade o homem.'], ['οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.', 'Os marinheiros veem a terra e o rapsodo.']] }),
     ego: A('pron', { look: 'ἐγώ', dict: 'ἐγώ, ἐμοῦ',
       decl: 'Pronome pessoal de 1ª pessoa.',
-      note: 'O verbo já indica a pessoa, então ἐγώ aparece quando há ênfase ou contraste. As formas entre parênteses são curtas (enclíticas). O plural ἡμεῖς é apresentado adiante no livro.',
+      note: 'O verbo já indica a pessoa, então ἐγώ aparece quando há ênfase ou contraste. As formas entre parênteses são curtas (enclíticas). O plural ἡμεῖς aparece na seção 1C–D.',
       tables: [{ title: 'Declinação', head: ['', 'singular', 'plural'], rows: [['nominativo', 'ἐγώ', 'ἡμεῖς'], ['acusativo', 'ἐμέ (με)', 'ἡμᾶς'], ['genitivo', 'ἐμοῦ (μου)', 'ἡμῶν'], ['dativo', 'ἐμοί (μοι)', 'ἡμῖν']] }],
       ex: [['ὁρῶ καὶ ἐγώ.', 'Também eu vejo.']] }),
     sy: A('pron', { look: 'σύ', dict: 'σύ, σοῦ',
       decl: 'Pronome pessoal de 2ª pessoa.',
-      note: 'Como ἐγώ, σύ dá ênfase: καὶ σύ = “você também”. O plural ὑμεῖς é apresentado adiante no livro.',
+      note: 'Como ἐγώ, σύ dá ênfase: καὶ σύ = “você também”. O plural ὑμεῖς aparece na seção 1C–D.',
       tables: [{ title: 'Declinação', head: ['', 'singular', 'plural'], rows: [['nominativo', 'σύ', 'ὑμεῖς'], ['acusativo', 'σέ', 'ὑμᾶς'], ['genitivo', 'σοῦ', 'ὑμῶν'], ['dativo', 'σοί', 'ὑμῖν']] }],
       ex: [['ἆρα καὶ σὺ τὴν ἀκρόπολιν ὁρᾷς;', 'Você também vê a acrópole?']] }),
     tis: A('pron', { look: 'τίς', dict: 'τίς, τί',
@@ -825,6 +953,105 @@ body { margin: 0; }
     ou: A('inv', { look: 'οὐ', facts: [['Classe', 'partícula negativa'], ['Flexão', 'indeclinável, com três grafias: οὐ antes de consoante, οὐκ antes de vogal com espírito brando, οὐχ antes de vogal com espírito rude'], ['Uso', 'Nega afirmações. Com imperativos usa-se μή.']],
       ex: [['οὐ φροντίζει.', 'Ele não se preocupa.']] })
   };
+
+  /* ---------- seção 1C–D: análises ---------- */
+  var ENDS = ['ω', 'εις', 'ει', 'ομεν', 'ετε', 'ουσι(ν)'];
+  var PERS = ['1ª sg.', '2ª sg.', '3ª sg.', '1ª pl.', '2ª pl.', '3ª pl.'];
+  function regVerb(o) {
+    var rows = ENDS.map(function (en, i) { return [PERS[i], o.stem + en, o.pt[i], o.stem + '- + -' + en]; });
+    if (o.impS) rows.push(['imperativo s.', o.impS, o.ptImp[0], 'radical + -ε (o acento recua)']);
+    rows.push(['imperativo pl.', o.stem + 'ετε', o.ptImp[1], o.stem + '- + -ετε']);
+    return A('verb', {
+      look: o.look, dict: o.dict,
+      decl: 'Verbo regular em -ω (temático): presente do indicativo ativo e imperativo. As terminações são as de βαίνω.',
+      note: o.note, head: ['Pessoa', 'Forma', 'Tradução', 'Radical + terminação'], rows: rows, ex: o.ex
+    });
+  }
+  var PLUR_NOTE = ' A 2ª pessoa do plural do indicativo e o imperativo plural têm a mesma forma; só o contexto decide.';
+
+  AN.akouo = regVerb({ stem: 'ἀκού', look: 'ἀκούω', dict: 'ἀκούω', impS: 'ἄκουε',
+    pt: ['eu ouço', 'tu ouves', 'ele/ela ouve', 'nós ouvimos', 'vós ouvis / vocês ouvem', 'eles ouvem'], ptImp: ['ouve!', 'ouvi! / ouçam!'],
+    note: 'Com a coisa ouvida usa-se o acusativo (τὸν ψόφον). O léxico do livro indica que, com pessoa, o verbo costuma reger genitivo.' + PLUR_NOTE,
+    ex: [['οὐκ ἀκούεις.', 'Você não ouve.'], ['ἆρα ἀκούεις καὶ σὺ τὸν ψόφον;', 'Você também ouve o ruído?'], ['ἄκουε.', 'Escute! (singular)']] });
+  AN.blepo = regVerb({ stem: 'βλέπ', look: 'βλέπω', dict: 'βλέπω', impS: 'βλέπε',
+    pt: ['eu olho', 'tu olhas', 'ele/ela olha', 'nós olhamos', 'vós olhais / vocês olham', 'eles olham'], ptImp: ['olha!', 'olhai! / olhem!'],
+    note: 'Quer dizer “olhar (para)”.' + PLUR_NOTE,
+    ex: [['βλέπομεν.', 'Nós olhamos.'], ['οὐ βλέπετε.', 'Vocês não olham.'], ['μὴ βλέπετε.', 'Não olhem!']] });
+  AN.dioko = regVerb({ stem: 'διώκ', look: 'διώκω', dict: 'διώκω', impS: 'δίωκε',
+    pt: ['eu persigo', 'tu persegues', 'ele/ela persegue', 'nós perseguimos', 'vós perseguis / vocês perseguem', 'eles perseguem'], ptImp: ['persegue!', 'perseguí! / persigam!'],
+    note: 'No livro, “perseguir” (também “processar”, em seções posteriores).' + PLUR_NOTE,
+    ex: [['οἱ ναῦται τὸν Ἡγέστρατον διώκουσιν.', 'Os marinheiros perseguem Hegestratos.'], ['ὦ ναῦται, διώκετε.', 'Marinheiros, persigam!']] });
+  AN.meno = regVerb({ stem: 'μέν', look: 'μένω', dict: 'μένω (radical alternativo μεινα-)', impS: 'μένε',
+    pt: ['eu fico, espero', 'tu ficas', 'ele/ela fica', 'nós ficamos', 'vós ficais / vocês ficam', 'eles ficam'], ptImp: ['fica! / espera!', 'ficai! / esperem!'],
+    note: 'O livro marca o radical alternativo μεινα-, necessário em outros tempos. Significa “ficar” e “esperar (por)”.' + PLUR_NOTE,
+    ex: [['μένουσιν.', 'Eles ficam.'], ['ὦ Ἡγέστρατε, μὴ μένε.', 'Hegestratos, não espere!']] });
+  AN.pheugo = regVerb({ stem: 'φεύγ', look: 'φεύγω', dict: 'φεύγω (radical alternativo φυγ-)', impS: 'φεῦγε',
+    pt: ['eu fujo', 'tu foges', 'ele/ela foge', 'nós fugimos', 'vós fugis / vocês fogem', 'eles fogem'], ptImp: ['foge!', 'fugi! / fujam!'],
+    note: 'O léxico do livro marca o radical alternativo φυγ-. Significa “fugir, escapar”.' + PLUR_NOTE,
+    ex: [['οὐ φεύγει.', 'Ele não foge.'], ['φεύγετε.', 'Vocês fogem. ou: Fujam!']] });
+  AN.eisbaino = regVerb({ stem: 'εἰσβαίν', look: 'εἰσβαίνω', dict: 'εἰσβαίνω (radical alternativo εἰσβα-)',
+    pt: ['eu entro, embarco', 'tu entras', 'ele/ela entra', 'nós entramos', 'vós entrais / vocês entram', 'eles entram'], ptImp: [null, 'entrai! / embarquem!'],
+    note: 'Verbo composto: εἰσ- (“para dentro”) + βαίνω. As terminações são as de βαίνω. O imperativo plural aparece nos exercícios do livro.' + PLUR_NOTE,
+    ex: [['οἱ ναῦται εἰσβαίνουσιν εἰς τὸ πλοῖον.', 'Os marinheiros embarcam no navio.'], ['μὴ εἰσβαίνετε.', 'Não embarquem!']] });
+  AN.katabaino = regVerb({ stem: 'καταβαίν', look: 'καταβαίνω', dict: 'καταβαίνω (radical alternativo καταβα-)',
+    pt: ['eu desço', 'tu desces', 'ele/ela desce', 'nós descemos', 'vós descendes / vocês descem', 'eles descem'], ptImp: [null, 'descei! / desçam!'],
+    note: 'Verbo composto: κατα- (“para baixo”) + βαίνω. No texto 1D o verbo vem no início, para dar ênfase: καταβαίνει μὲν …, καταβαίνουσι δὲ ….' + PLUR_NOTE,
+    ex: [['καταβαίνετε.', 'Descem. ou: Desçam!']] });
+
+  AN.baino.rows.push(['imperativo s.', 'βαῖνε', 'βαῖν- + -ε', 'vai!'], ['imperativo pl.', 'βαίνετε', 'βαίν- + -ετε', 'ide! / vão!']);
+  AN.baino.head = ['Pessoa', 'Forma', 'Tradução', 'Radical + terminação'];
+  AN.baino.rows = AN.baino.rows.map(function (r) { return [r[0], r[1], r[3], r[2]]; });
+  AN.baino.note = AN.baino.note + ' Imperativo negativo: μὴ βαῖνε (s.) e μὴ βαίνετε (pl.). Exemplo do livro: ὦ Ζηνόθεμι, βαῖνε.';
+  AN.baino.ex.push(['ὦ Ζηνόθεμι, βαῖνε.', 'Sdenothemis, vá!']);
+
+  AN.alethe = A('adj', { look: 'ἀληθής', dict: 'ἀληθής, ἀληθές (“verdadeiro”)',
+    decl: 'Adjetivo da 3ª declinação (radical em -ες-), de duas terminações: uma para masculino e feminino, outra para neutro.',
+    note: 'No texto, ἀληθῆ é o neutro plural (“coisas verdadeiras”) usado como substantivo: “a verdade”. A mesma forma ἀληθῆ também é o acusativo singular masculino/feminino. As tabelas são para consulta; o livro apresenta esse tipo de adjetivo adiante.',
+    tables: [
+      { title: 'Singular', head: ['', 'masculino / feminino', 'neutro'], rows: [['nominativo', 'ἀληθής', 'ἀληθές'], ['acusativo', 'ἀληθῆ', 'ἀληθές'], ['genitivo', 'ἀληθοῦς', 'ἀληθοῦς'], ['dativo', 'ἀληθεῖ', 'ἀληθεῖ']] },
+      { title: 'Plural', head: ['', 'masculino / feminino', 'neutro'], rows: [['nominativo', 'ἀληθεῖς', 'ἀληθῆ'], ['acusativo', 'ἀληθεῖς', 'ἀληθῆ'], ['genitivo', 'ἀληθῶν', 'ἀληθῶν'], ['dativo', 'ἀληθέσι(ν)', 'ἀληθέσι(ν)']] }],
+    ex: [['οὐκ ἀληθῆ λέγει.', 'Ele não diz a verdade.', 1]] });
+  AN.hemeis = A('pron', { look: 'ἐγώ', dict: 'ἐγώ, ἐμοῦ (plural: ἡμεῖς, ἡμῶν)',
+    decl: 'Plural do pronome pessoal de 1ª pessoa.',
+    note: 'Como o verbo já indica a pessoa, ἡμεῖς aparece para dar ênfase ou contraste. Veja também ἐγώ.',
+    tables: [{ title: 'Declinação', head: ['', 'plural'], rows: [['nominativo', 'ἡμεῖς'], ['acusativo', 'ἡμᾶς'], ['genitivo', 'ἡμῶν'], ['dativo', 'ἡμῖν']] }],
+    ex: [['ἡμεῖς οὐ φεύγομεν.', 'Nós não fugimos.', 1]] });
+  AN.hymeis = A('pron', { look: 'σύ', dict: 'σύ, σοῦ (plural: ὑμεῖς, ὑμῶν)',
+    decl: 'Plural do pronome pessoal de 2ª pessoa. O grego distingue o “você” do singular (σύ) e do plural (ὑμεῖς).',
+    note: 'Como σύ, dá ênfase à pessoa já indicada pela terminação do verbo. Veja também σύ.',
+    tables: [{ title: 'Declinação', head: ['', 'plural'], rows: [['nominativo', 'ὑμεῖς'], ['acusativo', 'ὑμᾶς'], ['genitivo', 'ὑμῶν'], ['dativo', 'ὑμῖν']] }],
+    ex: [['ὑμεῖς βλέπετε.', 'Vocês olham.', 1]] });
+  AN.egoge = A('pron', { look: 'ἔγωγε', facts: [['Forma de dicionário', 'ἔγωγε (= ἐγώ + γε)'], ['Classe', 'pronome enfático'], ['Flexão', 'indeclinável como forma; o pronome ἐγώ declina-se (veja ἐγώ)'], ['Uso', 'Significa “eu, pelo menos; de minha parte”. A partícula γε reforça o pronome.']],
+    ex: [['οὐδὲν ἔχω ἔγωγε.', 'Não tenho nada, eu.']] });
+  AN.ouden = A('pron', { look: 'οὐδείς', dict: 'οὐδείς, οὐδεμία, οὐδέν (“ninguém, nada”)',
+    decl: 'Forma neutra de οὐδείς. Pode ser usado sozinho (“nada”) ou como adjetivo (“nenhum”).',
+    note: 'As tabelas são para consulta; o livro mostra por ora só οὐδέν.',
+    tables: [{ title: 'Singular', head: ['', 'masculino', 'feminino', 'neutro'], rows: [['nominativo', 'οὐδείς', 'οὐδεμία', 'οὐδέν'], ['acusativo', 'οὐδένα', 'οὐδεμίαν', 'οὐδέν'], ['genitivo', 'οὐδενός', 'οὐδεμιᾶς', 'οὐδενός'], ['dativo', 'οὐδενί', 'οὐδεμιᾷ', 'οὐδενί']] }],
+    ex: [['οὐδὲν ἔχω ἔγωγε.', 'Não tenho nada, eu.']] });
+  AN.ti = A('pron', { look: 'τίς', dict: 'τίς, τί',
+    decl: 'Forma neutra do pronome interrogativo τίς (“o quê?”). Veja τίς.',
+    note: 'Com acento, τί significa “o quê?”; sem acento, τι significa “algo”. διὰ τί (“por causa de quê?”) significa “por quê?”.',
+    tables: AN.tis.tables,
+    ex: [['τί ποιεῖς σύ;', 'O que você está fazendo?'], ['τί βλέπεις;', 'O que você olha?', 1]] });
+  AN.alla = A('inv', { look: 'ἀλλά', facts: [['Classe', 'conjunção adversativa'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “mas, porém” e também “ao contrário”. Costuma abrir a oração, ao contrário de δέ, que vem em segundo lugar.']],
+    ex: [['ἀλλὰ μὴ φεύγετε.', 'Mas não fujam!', 1]] });
+  AN.gar = A('inv', { look: 'γάρ', facts: [['Classe', 'conjunção causal'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “pois, porque”. É pós-positiva: nunca abre a oração e vem em segundo lugar.']],
+    ex: [['μένομεν· οὐ γὰρ ἀκούομεν.', 'Ficamos, pois não ouvimos.', 1]] });
+  AN.oun = A('inv', { look: 'οὖν', facts: [['Classe', 'partícula'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “então, portanto, de fato”. Costuma vir em segundo lugar.']],
+    ex: [['τί οὖν βλέπεις;', 'Então o que você olha?', 1]] });
+  AN.hos = A('inv', { look: 'ὡς', facts: [['Classe', 'advérbio exclamativo'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “como!” em exclamações: ὡς καλός ἐστιν ὁ Παρθενών, “como o Partenon é belo!”.']],
+    ex: [['ὡς καλός ἐστιν ὁ Παρθενών.', 'Como é belo o Partenon!'], ['ὡς καλόν ἐστι τὸ νεώριον.', 'Como é belo o estaleiro!']] });
+  AN.me = A('inv', { look: 'μή', facts: [['Classe', 'partícula negativa'], ['Flexão', 'indeclinável'], ['Uso', 'Nega o imperativo: μὴ βαῖνε, “não vá!”; μὴ βαίνετε, “não vão!”. Com o indicativo usa-se οὐ.']],
+    ex: [['μὴ φρόντιζε.', 'Não se preocupe!'], ['μὴ βαῖνε.', 'Não vá! (singular)'], ['μὴ βαίνετε.', 'Não vão! (plural)']] });
+  AN.ou = A('inv', { look: 'οὐ', facts: [['Classe', 'partícula negativa'], ['Flexão', 'indeclinável, com três grafias: οὐ antes de consoante, οὐκ antes de vogal com espírito brando, οὐχ antes de vogal com espírito rude'], ['Uso', 'Nega o indicativo (algo que não ocorre). Com imperativos usa-se μή.']],
+    ex: [['οὐκ ἀκούεις.', 'Você não ouve.'], ['οὐ φεύγει.', 'Ele não foge.'], ['οὐ φροντίζει.', 'Ele não se preocupa.']] });
+
+  /* ---------- seção 1C–D: verbos para os quizzes ---------- */
+  var VERBS = [
+    { g: 'ἀκούω', stem: 'ἀκού' }, { g: 'βλέπω', stem: 'βλέπ' }, { g: 'διώκω', stem: 'διώκ' },
+    { g: 'μένω', stem: 'μέν' }, { g: 'φεύγω', stem: 'φεύγ' }, { g: 'βαίνω', stem: 'βαίν' }
+  ];
+  var PERS_LONG = ['1ª pessoa do singular (eu)', '2ª pessoa do singular (tu, você)', '3ª pessoa do singular (ele, ela)', '1ª pessoa do plural (nós)', '2ª pessoa do plural (vós, vocês)', '3ª pessoa do plural (eles)'];
 
   function tbl(head, rows, hlRow) {
     var h = '<thead><tr>' + head.map(function (x) { return '<th>' + esc(x) + '</th>'; }).join('') + '</tr></thead>';
