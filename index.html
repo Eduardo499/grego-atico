@@ -155,6 +155,25 @@ details.sec > summary .n { color: var(--muted); font-weight: 400; font-size: 0.8
 .chip.extra { color: var(--accent); border-color: var(--accent); }
 .pron td:nth-child(3) { min-width: 180px; }
 .pron td.k { font-weight: 600; }
+.wrow .w a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--accent); }
+.wrow .w a:hover { color: var(--accent); }
+.wrow .an { display: inline-block; margin-left: 8px; font-size: 0.82rem; white-space: nowrap; }
+.word .wtitle { margin: 4px 0 0; font-size: clamp(1.9rem, 7vw, 2.8rem); line-height: 1.2; font-weight: 400; overflow-wrap: anywhere; }
+.word .wsub { margin: 6px 0 0; color: var(--muted); }
+.word .wsub .pr { color: var(--accent); font-weight: 600; }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; margin: 18px 0; padding: 14px 16px; background: var(--bg); border-radius: 10px; }
+.facts dt { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding-top: 2px; }
+.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.word h3.sub { margin: 20px 0 6px; font-size: 1rem; }
+.word .note { color: var(--ink); max-width: 62ch; margin: 14px 0 0; font-size: 0.95rem; }
+tr.hl th, tr.hl td { background: var(--accent-soft); font-weight: 600; }
+.exs { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.exs .greek { font-size: 1.25rem; }
+.muted { color: var(--muted); font-size: 0.85rem; }
+.links { margin: 20px 0 0; font-size: 0.9rem; color: var(--muted); }
+.pn { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; font-size: 0.95rem; }
+.pn a { text-decoration: none; font-weight: 500; }
+@media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 2px; } .facts dd { margin-bottom: 8px; } }
 @media (max-width: 520px) { .wrow, .nopr .wrow { grid-template-columns: 1fr; } }
 
 @media (max-width: 520px) {
@@ -443,7 +462,7 @@ body { margin: 0; }
 
   function setNav(h) {
     var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref' };
-    var cur = map[h] || 'nav-quizzes';
+    var cur = map[h] || (h.indexOf('p-') === 0 ? 'nav-voc' : 'nav-quizzes');
     ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-ref'].forEach(function (id) {
       var a = document.getElementById(id);
       if (id === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -585,15 +604,15 @@ body { margin: 0; }
   function renderVocab() {
     var total = 0; SECTIONS.forEach(function (s) { total += s.words.length; });
     app.innerHTML = '<h2 class="section">Vocabulário</h2>' +
-      '<p class="lede">Lista acumulada, por seção do livro, com pronúncia. Cada seção nova entra aqui conforme você avança. Até agora: <b>' + total + '</b> palavras.</p>' +
+      '<p class="lede">Lista acumulada, por seção do livro, com pronúncia. Cada seção nova entra aqui conforme você avança. Toque numa palavra para ver a análise: declinação, conjugação e exemplos. Até agora: <b>' + total + '</b> palavras.</p>' +
       '<div class="tools"><input type="search" id="vq" placeholder="Buscar em grego ou em português" aria-label="Buscar palavra">' +
       '<label for="vpr"><input type="checkbox" id="vpr"' + (store.get('showPr') === false ? '' : ' checked') + '> Mostrar pronúncia</label></div>' +
       '<p class="legend"><b>Como ler a pronúncia:</b> MAIÚSCULAS marcam a sílaba do acento. <b>é</b> e <b>ó</b> são η e ω (longos); <b>ü</b> é υ; <b>ê</b> é ει; <b>u</b> é ου; <b>th, ph, kh</b> são θ, φ, χ com sopro de ar. Guia completo na aba <a href="#pronuncia">Pronúncia</a>. As palavras marcadas <span class="chip extra" style="margin:0">do texto</span> aparecem na seção, mas fora do vocabulário de resumo, e não entram no quiz.</p>' +
       '<div id="vlist"></div>';
     var vq = document.getElementById('vq'), vpr = document.getElementById('vpr'), vlist = document.getElementById('vlist');
     function row(w) {
-      return '<div class="wrow"><div class="w">' + esc(w.g) + '</div><div class="pr">' + esc(w.pr) + '</div><div class="m">' + esc(w.pt) +
-        '<span class="chip">' + esc(w.cls) + '</span>' + (w.extra ? '<span class="chip extra">do texto</span>' : '') + '</div></div>';
+      return '<div class="wrow"><div class="w"><a href="#p-' + w.id + '">' + esc(w.g) + '</a></div><div class="pr">' + esc(w.pr) + '</div><div class="m">' + esc(w.pt) +
+        '<span class="chip">' + esc(w.cls) + '</span>' + (w.extra ? '<span class="chip extra">do texto</span>' : '') + '<a class="an" href="#p-' + w.id + '">análise →</a></div></div>';
     }
     function paint() {
       var q = norm(vq.value.trim()), html = '';
@@ -662,11 +681,222 @@ body { margin: 0; }
       '<p class="note">Nas palavras do vocabulário: <b>é</b> = η e <b>ó</b> = ω (vogais longas); e e o simples = ε e ο (curtas); <b>ü</b> = υ; <b>ê</b> = ει; <b>u</b> = ου; <b>th, ph, kh</b> = θ, φ, χ; <b>rh</b> = ῥ; <b>ps</b>, <b>ks</b> e <b>zd</b> = ψ, ξ e ζ; <b>h</b> inicial = espírito rude.</p></div>';
   }
 
+  /* ---------- análise individual das palavras ---------- */
+  var IDS = {
+    'ἡ ἀκρόπολις': 'akropolis', 'ἆρα': 'ara', 'βαίνω': 'baino', 'ἡ γῆ': 'ge', 'δέ': 'de', 'δεῦρο': 'deuro', 'ἐγώ': 'ego',
+    'ἔπειτα': 'epeita', 'καί': 'kai', 'καλός -ή -όν': 'kalos', 'ὁ ναύτης': 'nautes', 'τὸ νεώριον': 'neorion', 'ὁ ἡ τό': 'artigo',
+    'ὁ Παρθενών': 'parthenon', 'τὸ πλοῖον': 'ploion', 'ὁ ῥαψῳδός': 'rhapsodos', 'σύ': 'sy', 'τε … καί …': 'te-kai', 'τίς;': 'tis', 'ὦ': 'o',
+    'ὁ κυβερνήτης': 'kybernetes', 'ὁ ψόφος': 'psophos', 'ἐστί(ν)': 'esti', 'βαίνει': 'bainei', 'ὁρῶσι(ν)': 'horosi', 'ἐν': 'en',
+    'πρός': 'pros', 'ποῦ;': 'pou', 'μή': 'me', 'οὐ': 'ou'
+  };
+  var WORD = {}, ORDER = [];
+  SECTIONS.forEach(function (s) { s.words.forEach(function (w) { w.id = IDS[w.g]; WORD[w.id] = w; ORDER.push(w.id); }); });
+
+  var CASES4 = ['nominativo', 'acusativo', 'genitivo', 'dativo'];
+  var KALS = {
+    sg: [['καλός', 'καλή', 'καλόν'], ['καλόν', 'καλήν', 'καλόν'], ['καλοῦ', 'καλῆς', 'καλοῦ'], ['καλῷ', 'καλῇ', 'καλῷ']],
+    pl: [['καλοί', 'καλαί', 'καλά'], ['καλούς', 'καλάς', 'καλά'], ['καλῶν', 'καλῶν', 'καλῶν'], ['καλοῖς', 'καλαῖς', 'καλοῖς']]
+  };
+  function artRows(n) {
+    return CASES4.map(function (name, i) { var c = ['nom', 'acc', 'gen', 'dat'][i]; return [name, ART[n].m[c], ART[n].f[c], ART[n].n[c]]; });
+  }
+  function kalRows(n) {
+    var rows = KALS[n].map(function (r, i) { return [CASES4[i]].concat(r); });
+    if (n === 'sg') rows.push(['vocativo', 'καλέ', 'καλή', 'καλόν']);
+    return rows;
+  }
+  var HEAD3 = ['', 'masculino', 'feminino', 'neutro'];
+
+  function A(kind, o) { o.kind = kind; return o; }
+  var AN = {
+    akropolis: A('noun', { gender: 'f', look: 'ἀκρόπολις', dict: 'ἀκρόπολις, ἀκροπόλεως, ἡ',
+      decl: '3ª declinação (tipo πόλις). O radical alterna: ἀκροπολι- no nominativo, acusativo e vocativo do singular; ἀκροπολε- nas demais formas.',
+      note: 'Repare no acento: no nominativo ele está em κρό, mas em ἀκροπόλεως, ἀκροπόλει e nas formas do plural passa para πό.',
+      sg: ['ἀκρόπολις', 'ἀκρόπολιν', 'ἀκροπόλεως', 'ἀκροπόλει', 'ἀκρόπολι'], pl: ['ἀκροπόλεις', 'ἀκροπόλεις', 'ἀκροπόλεων', 'ἀκροπόλεσι(ν)', 'ἀκροπόλεις'],
+      ex: [['ποῦ ἐστιν ἡ ἀκρόπολις;', 'Onde está a acrópole?'], ['ἆρα καὶ σὺ τὴν ἀκρόπολιν ὁρᾷς;', 'Você também vê a acrópole?'], ['καλὴ δὲ ἡ ἀκρόπολις.', 'Bela é a acrópole.']] }),
+    ge: A('noun', { gender: 'f', look: 'γῆ', dict: 'γῆ, γῆς, ἡ',
+      decl: '1ª declinação, feminino, radical em -η. Usa-se quase só no singular.',
+      note: 'O acento circunflexo aparece em todas as formas: γῆ, γῆν, γῆς, γῇ.',
+      sg: ['γῆ', 'γῆν', 'γῆς', 'γῇ', 'γῆ'], pl: null,
+      ex: [['οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.', 'Os marinheiros veem a terra e o rapsodo.']] }),
+    nautes: A('noun', { gender: 'm', look: 'ναύτης', dict: 'ναύτης, ναύτου, ὁ',
+      decl: '1ª declinação, masculino em -ης. O genitivo do singular é em -ου (como na 2ª declinação) e o vocativo é em -α.',
+      note: 'O nominativo plural leva circunflexo (οἱ ναῦται); o acusativo plural é τοὺς ναύτας.',
+      sg: ['ναύτης', 'ναύτην', 'ναύτου', 'ναύτῃ', 'ναῦτα'], pl: ['ναῦται', 'ναύτας', 'ναυτῶν', 'ναύταις', 'ναῦται'],
+      ex: [['οἱ ναῦται εἰσβαίνουσιν εἰς τὸ πλοῖον.', 'Os marinheiros embarcam no navio.'], ['ὁ Ζηνόθεμις διώκει τοὺς ναύτας.', 'Sdenothemis persegue os marinheiros.'], ['ὦ ναῦτα, ποῦ ἐστιν ἡ ἀκρόπολις;', 'Ó marinheiro, onde está a acrópole?', 1]] }),
+    kybernetes: A('noun', { gender: 'm', look: 'κυβερνήτης', dict: 'κυβερνήτης, κυβερνήτου, ὁ',
+      decl: '1ª declinação, masculino em -ης, igual a ναύτης.',
+      note: 'O acento muda de lugar em algumas formas: κυβερνήτης, mas κυβερνῆται e κυβερνητῶν no plural.',
+      sg: ['κυβερνήτης', 'κυβερνήτην', 'κυβερνήτου', 'κυβερνήτῃ', 'κυβερνῆτα'], pl: ['κυβερνῆται', 'κυβερνήτας', 'κυβερνητῶν', 'κυβερνήταις', 'κυβερνῆται'],
+      ex: [['ὁ κυβερνήτης ὁρᾷ τὸν ναύτην.', 'O capitão vê o marinheiro.', 1]] }),
+    neorion: A('noun', { gender: 'n', look: 'νεώριον', dict: 'νεώριον, νεωρίου, τό',
+      decl: '2ª declinação, neutro (-ον). Nominativo e acusativo são iguais, no singular e no plural (plural em -α).',
+      note: 'Como sujeito e objeto têm a mesma forma, só o contexto mostra a função. O acento sobe e desce: νεώριον, νεωρίου, νεωρίῳ.',
+      sg: ['νεώριον', 'νεώριον', 'νεωρίου', 'νεωρίῳ', 'νεώριον'], pl: ['νεώρια', 'νεώρια', 'νεωρίων', 'νεωρίοις', 'νεώρια'],
+      ex: [['ὡς καλόν ἐστι τὸ νεώριον.', 'Como é belo o estaleiro!']] }),
+    parthenon: A('noun', { gender: 'm', look: 'Παρθενών', dict: 'Παρθενών, Παρθενῶνος, ὁ',
+      decl: '3ª declinação, radical em -ων-. É nome próprio, usado no singular.',
+      note: 'No nominativo o acento é agudo na última sílaba; nas outras formas há circunflexo sobre o ω (Παρθενῶνα, Παρθενῶνος).',
+      sg: ['Παρθενών', 'Παρθενῶνα', 'Παρθενῶνος', 'Παρθενῶνι', 'Παρθενών'], pl: null,
+      ex: [['ὡς καλός ἐστιν ὁ Παρθενών.', 'Como é belo o Partenon!'], ['τὸν καλὸν Παρθενῶνα', 'o belo Partenon (acusativo)']] }),
+    ploion: A('noun', { gender: 'n', look: 'πλοῖον', dict: 'πλοῖον, πλοίου, τό',
+      decl: '2ª declinação, neutro (-ον). Nominativo e acusativo são iguais; o plural é em -α.',
+      note: 'O circunflexo de πλοῖον vira acento agudo em πλοίου, πλοίῳ e πλοίων.',
+      sg: ['πλοῖον', 'πλοῖον', 'πλοίου', 'πλοίῳ', 'πλοῖον'], pl: ['πλοῖα', 'πλοῖα', 'πλοίων', 'πλοίοις', 'πλοῖα'],
+      ex: [['τὸ πλοῖόν ἐστιν ἐν Βυζαντίῳ.', 'O navio está em Bizâncio.'], ['οἱ ναῦται εἰσβαίνουσιν εἰς τὸ πλοῖον.', 'Os marinheiros embarcam no navio.']] }),
+    rhapsodos: A('noun', { gender: 'm', look: 'ῥαψῳδός', dict: 'ῥαψῳδός, ῥαψῳδοῦ, ὁ',
+      decl: '2ª declinação, masculino (-ος), com as mesmas terminações do masculino de καλός.',
+      note: 'O ῥ inicial (rô com espírito rude) soa “rh”. O ι subscrito em ῳ não se pronuncia.',
+      sg: ['ῥαψῳδός', 'ῥαψῳδόν', 'ῥαψῳδοῦ', 'ῥαψῳδῷ', 'ῥαψῳδέ'], pl: ['ῥαψῳδοί', 'ῥαψῳδούς', 'ῥαψῳδῶν', 'ῥαψῳδοῖς', 'ῥαψῳδοί'],
+      ex: [['ὁ ῥαψῳδὸς βαίνει.', 'O rapsodo vai.'], ['οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.', 'Os marinheiros veem a terra e o rapsodo.']] }),
+    psophos: A('noun', { gender: 'm', look: 'ψόφος', dict: 'ψόφος, ψόφου, ὁ',
+      decl: '2ª declinação, masculino (-ος), como ῥαψῳδός.',
+      note: 'Sem artigo, ψόφος significa “um ruído”: o grego não tem artigo indefinido.',
+      sg: ['ψόφος', 'ψόφον', 'ψόφου', 'ψόφῳ', 'ψόφε'], pl: ['ψόφοι', 'ψόφους', 'ψόφων', 'ψόφοις', 'ψόφοι'],
+      ex: [['ἆρα ἀκούεις καὶ σὺ τὸν ψόφον;', 'Você também ouve o ruído?']] }),
+    kalos: A('adj', { look: 'καλός', dict: 'καλός, καλή, καλόν',
+      decl: 'Adjetivo de três terminações: o masculino e o neutro seguem a 2ª declinação; o feminino segue a 1ª (-η).',
+      note: 'O adjetivo concorda com o substantivo em gênero, caso e número, como o artigo. O vocativo masculino é καλέ; nos demais, igual ao nominativo.',
+      tables: [{ title: 'Singular', head: HEAD3, rows: kalRows('sg') }, { title: 'Plural', head: HEAD3, rows: kalRows('pl') }],
+      ex: [['ὡς καλός ἐστιν ὁ Παρθενών.', 'Como é belo o Partenon!'], ['καλὴ δὲ ἡ ἀκρόπολις.', 'Bela é a acrópole.'], ['ὡς καλόν ἐστι τὸ νεώριον.', 'Como é belo o estaleiro!']] }),
+    artigo: A('art', { look: 'ὁ', dict: 'ὁ, ἡ, τό',
+      decl: 'Artigo definido: declina-se em gênero, caso e número, e concorda com o substantivo.',
+      note: 'O grego não tem artigo indefinido. O artigo é a âncora da frase: mostra o gênero, o caso e o número do substantivo, mesmo que você não o conheça. O acento agudo final vira grave diante de outra palavra (τὸ πλοῖον).',
+      tables: [{ title: 'Singular', head: HEAD3, rows: artRows('sg') }, { title: 'Plural', head: HEAD3, rows: artRows('pl') }],
+      ex: [['ἡ γυνὴ πείθει τὸν ἄνθρωπον.', 'A mulher persuade o homem.'], ['οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.', 'Os marinheiros veem a terra e o rapsodo.']] }),
+    ego: A('pron', { look: 'ἐγώ', dict: 'ἐγώ, ἐμοῦ',
+      decl: 'Pronome pessoal de 1ª pessoa.',
+      note: 'O verbo já indica a pessoa, então ἐγώ aparece quando há ênfase ou contraste. As formas entre parênteses são curtas (enclíticas). O plural ἡμεῖς é apresentado adiante no livro.',
+      tables: [{ title: 'Declinação', head: ['', 'singular', 'plural'], rows: [['nominativo', 'ἐγώ', 'ἡμεῖς'], ['acusativo', 'ἐμέ (με)', 'ἡμᾶς'], ['genitivo', 'ἐμοῦ (μου)', 'ἡμῶν'], ['dativo', 'ἐμοί (μοι)', 'ἡμῖν']] }],
+      ex: [['ὁρῶ καὶ ἐγώ.', 'Também eu vejo.']] }),
+    sy: A('pron', { look: 'σύ', dict: 'σύ, σοῦ',
+      decl: 'Pronome pessoal de 2ª pessoa.',
+      note: 'Como ἐγώ, σύ dá ênfase: καὶ σύ = “você também”. O plural ὑμεῖς é apresentado adiante no livro.',
+      tables: [{ title: 'Declinação', head: ['', 'singular', 'plural'], rows: [['nominativo', 'σύ', 'ὑμεῖς'], ['acusativo', 'σέ', 'ὑμᾶς'], ['genitivo', 'σοῦ', 'ὑμῶν'], ['dativo', 'σοί', 'ὑμῖν']] }],
+      ex: [['ἆρα καὶ σὺ τὴν ἀκρόπολιν ὁρᾷς;', 'Você também vê a acrópole?']] }),
+    tis: A('pron', { look: 'τίς', dict: 'τίς, τί',
+      decl: 'Pronome interrogativo (“quem?”, “o quê?”), 3ª declinação.',
+      note: 'O acento é sempre agudo. A forma sem acento, τις, é indefinida (“algum”) e vem depois da palavra a que se refere.',
+      tables: [{ title: 'Declinação', head: ['', 'm./f. singular', 'neutro singular', 'm./f. plural', 'neutro plural'], rows: [['nominativo', 'τίς', 'τί', 'τίνες', 'τίνα'], ['acusativo', 'τίνα', 'τί', 'τίνας', 'τίνα'], ['genitivo', 'τίνος', 'τίνος', 'τίνων', 'τίνων'], ['dativo', 'τίνι', 'τίνι', 'τίσι(ν)', 'τίσι(ν)']] }],
+      ex: [['τίς ὁρᾷ τὴν ἀκρόπολιν;', 'Quem vê a acrópole?', 1]] }),
+    baino: A('verb', { look: 'βαίνω', dict: 'βαίνω (radical alternativo βα-)',
+      decl: 'Verbo em -ω, presente do indicativo ativo. Radical do presente: βαιν-.',
+      note: 'O livro marca o radical alternativo βα- porque ele será necessário em outros tempos. Compostos do texto: εἰσβαίνω (entrar, embarcar), καταβαίνω (descer), ἀναβαίνω (subir). O ν entre parênteses (βαίνουσι(ν)) é o ν móvel.',
+      head: ['Pessoa', 'Forma', 'Radical + terminação', 'Tradução'],
+      rows: [['1ª sg.', 'βαίνω', 'βαίν- + -ω', 'eu vou'], ['2ª sg.', 'βαίνεις', 'βαίν- + -εις', 'tu vais'], ['3ª sg.', 'βαίνει', 'βαίν- + -ει', 'ele/ela vai'], ['1ª pl.', 'βαίνομεν', 'βαίν- + -ομεν', 'nós vamos'], ['2ª pl.', 'βαίνετε', 'βαίν- + -ετε', 'vós ides / vocês vão'], ['3ª pl.', 'βαίνουσι(ν)', 'βαίν- + -ουσι(ν)', 'eles vão']],
+      ex: [['ὁ ῥαψῳδὸς βαίνει.', 'O rapsodo vai.'], ['οἱ ναῦται εἰσβαίνουσιν εἰς τὸ πλοῖον.', 'Os marinheiros embarcam no navio.']] }),
+    bainei: A('form', { of: 'baino', hl: 2, what: '3ª pessoa do singular, presente do indicativo ativo: “ele/ela/isso vai”.', ex: [['ὁ ῥαψῳδὸς βαίνει.', 'O rapsodo vai.']] }),
+    horao: A('verb', { hidden: true, g: 'ὁράω', pr: 'ho-RA-ó', pt: 'ver (forma de dicionário)', cls: 'verbo', look: 'ὁράω', dict: 'ὁράω (no texto aparece contraído: ὁρῶ)',
+      decl: 'Verbo contrato em -άω: o α final do radical se funde com a terminação.',
+      note: 'As terminações variantes do livro são -ῶ -ᾷς -ᾷ -ῶμεν -ᾶτε -ῶσι(ν) e serão explicadas adiante no livro. Imperativo: ὅρα (singular) e ὁρᾶτε (plural).',
+      head: ['Pessoa', 'Forma contraída', 'Forma de origem', 'Tradução'],
+      rows: [['1ª sg.', 'ὁρῶ', 'ὁράω', 'eu vejo'], ['2ª sg.', 'ὁρᾷς', 'ὁράεις', 'tu vês'], ['3ª sg.', 'ὁρᾷ', 'ὁράει', 'ele/ela vê'], ['1ª pl.', 'ὁρῶμεν', 'ὁράομεν', 'nós vemos'], ['2ª pl.', 'ὁρᾶτε', 'ὁράετε', 'vós vedes / vocês veem'], ['3ª pl.', 'ὁρῶσι(ν)', 'ὁράουσι(ν)', 'eles veem']],
+      ex: [['ἆρα καὶ σὺ τὴν ἀκρόπολιν ὁρᾷς;', 'Você também vê a acrópole?'], ['ὁ Ἡγέστρατος ὁρᾷ τὸν Ζηνόθεμιν.', 'Hegestratos vê Sdenothemis.']] }),
+    horosi: A('form', { of: 'horao', hl: 5, what: '3ª pessoa do plural, presente do indicativo ativo: “eles veem”. Vem de ὁράουσι(ν), contraído em -ῶσι(ν).', ex: [['οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.', 'Os marinheiros veem a terra e o rapsodo.']] }),
+    eimi: A('verb', { hidden: true, g: 'εἰμί', pr: 'ei-MI', pt: 'ser, estar, existir', cls: 'verbo', look: 'εἰμί', dict: 'εἰμί (“ser, estar, existir”)',
+      decl: 'Verbo irregular.',
+      note: 'ἐστί(ν) leva ν móvel. No início da frase ou com o sentido de “existe”, o acento recua: ἔστι(ν).',
+      head: ['Pessoa', 'Forma', 'Tradução'],
+      rows: [['1ª sg.', 'εἰμί', 'eu sou, estou'], ['2ª sg.', 'εἶ', 'tu és, estás'], ['3ª sg.', 'ἐστί(ν)', 'ele/ela é, está; existe'], ['1ª pl.', 'ἐσμέν', 'nós somos'], ['2ª pl.', 'ἐστέ', 'vós sois'], ['3ª pl.', 'εἰσί(ν)', 'eles são']],
+      ex: [['τὸ πλοῖόν ἐστιν ἐν Βυζαντίῳ.', 'O navio está em Bizâncio.'], ['ποῦ ἐστιν ἡ ἀκρόπολις;', 'Onde está a acrópole?']] }),
+    esti: A('form', { of: 'eimi', hl: 2, what: '3ª pessoa do singular, presente do indicativo: “é, está”.', ex: [['ὡς καλός ἐστιν ὁ Παρθενών.', 'Como é belo o Partenon!']] }),
+    ara: A('inv', { look: 'ἆρα', facts: [['Classe', 'partícula interrogativa'], ['Flexão', 'indeclinável: a forma não muda'], ['Uso', 'Indica uma pergunta e abre a frase. Não tem equivalente em português; basta usar a entonação de pergunta.']],
+      ex: [['ἆρα ἀκούεις καὶ σὺ τὸν ψόφον;', 'Você também ouve o ruído?'], ['ἆρα καὶ σὺ τὴν ἀκρόπολιν ὁρᾷς;', 'Você também vê a acrópole?']] }),
+    de: A('inv', { look: 'δέ', facts: [['Classe', 'conjunção'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “e” ou “mas”. É pós-positiva: nunca abre a oração e vem em segundo lugar.']],
+      ex: [['καλὴ δὲ ἡ ἀκρόπολις.', 'E bela é a acrópole.']] }),
+    deuro: A('inv', { look: 'δεῦρο', facts: [['Classe', 'advérbio de direção'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “para cá, aqui”. Aparece em convites como “venha cá”.']],
+      ex: [['βαίνει δεῦρο ὁ ναύτης.', 'O marinheiro vem para cá.', 1]] }),
+    epeita: A('inv', { look: 'ἔπειτα', facts: [['Classe', 'advérbio de tempo'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “então, em seguida” e ordena os acontecimentos.']],
+      ex: [['ἔπειτα ὁ ναύτης βαίνει.', 'Em seguida, o marinheiro vai.', 1]] }),
+    kai: A('inv', { look: 'καί', facts: [['Classe', 'conjunção e advérbio'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “e”, “também” ou “até”. Em καὶ σύ e καὶ ἐγώ significa “você também”, “eu também”.']],
+      ex: [['ἆρα καὶ σὺ τὴν ἀκρόπολιν ὁρᾷς;', 'Você também vê a acrópole?'], ['ὁρῶ καὶ ἐγώ.', 'Também eu vejo.']] }),
+    'te-kai': A('inv', { look: 'τε', facts: [['Classe', 'par de conjunções'], ['Flexão', 'indeclinável'], ['Uso', 'Liga dois elementos: “tanto … quanto”. O τε é pós-positivo e se apoia na palavra anterior. Em português costuma bastar “e”.']],
+      ex: [['ὁ ναύτης τε καὶ ὁ ῥαψῳδὸς βαίνουσιν.', 'Tanto o marinheiro quanto o rapsodo vão.', 1]] }),
+    o: A('inv', { look: 'ὦ', facts: [['Classe', 'interjeição'], ['Flexão', 'indeclinável'], ['Uso', 'Vem antes do vocativo, ao chamar alguém: ὦ ναῦτα, “ó marinheiro”.']],
+      ex: [['ὦ Ζεῦ.', 'Ó Zeus!', 1], ['ὦ ναῦτα, ποῦ ἐστιν ἡ ἀκρόπολις;', 'Ó marinheiro, onde está a acrópole?', 1]] }),
+    en: A('inv', { look: 'ἐν', facts: [['Classe', 'preposição'], ['Flexão', 'indeclinável'], ['Caso regido', 'dativo'], ['Uso', 'Significa “em”.']],
+      ex: [['ἐν Βυζαντίῳ', 'em Bizâncio'], ['ἐν Χίῳ', 'em Quios'], ['ἐν Εὐβοίᾳ', 'na Eubeia']] }),
+    pros: A('inv', { look: 'πρός', facts: [['Classe', 'preposição'], ['Flexão', 'indeclinável'], ['Caso regido', 'acusativo (neste uso)'], ['Uso', 'Significa “em direção a”. Em outros sentidos pode reger outros casos, o que o livro mostra depois.']],
+      ex: [['πρὸς τὰς Ἀθήνας', 'em direção a Atenas'], ['πρὸς τὸν Πειραιᾶ', 'em direção ao Pireu']] }),
+    pou: A('inv', { look: 'ποῦ', facts: [['Classe', 'advérbio interrogativo'], ['Flexão', 'indeclinável'], ['Uso', 'Significa “onde?”. Sem acento, ποῦ passaria a ser indefinido (“em algum lugar”).']],
+      ex: [['ποῦ ἐστιν ἡ ἀκρόπολις;', 'Onde está a acrópole?']] }),
+    me: A('inv', { look: 'μή', facts: [['Classe', 'partícula negativa'], ['Flexão', 'indeclinável'], ['Uso', 'É a negação do imperativo: μὴ φρόντιζε, “não se preocupe!”. Com afirmações usa-se οὐ.']],
+      ex: [['μὴ φρόντιζε.', 'Não se preocupe!']] }),
+    ou: A('inv', { look: 'οὐ', facts: [['Classe', 'partícula negativa'], ['Flexão', 'indeclinável, com três grafias: οὐ antes de consoante, οὐκ antes de vogal com espírito brando, οὐχ antes de vogal com espírito rude'], ['Uso', 'Nega afirmações. Com imperativos usa-se μή.']],
+      ex: [['οὐ φροντίζει.', 'Ele não se preocupa.']] })
+  };
+
+  function tbl(head, rows, hlRow) {
+    var h = '<thead><tr>' + head.map(function (x) { return '<th>' + esc(x) + '</th>'; }).join('') + '</tr></thead>';
+    var b = '<tbody>' + rows.map(function (r, i) {
+      return '<tr' + (i === hlRow ? ' class="hl"' : '') + '>' + r.map(function (c, j) { return j === 0 ? '<th scope="row">' + esc(c) + '</th>' : '<td' + (/[\u0370-\u03FF\u1F00-\u1FFF]/.test(c) && !/[a-záéíóúâêôãõç]{3,}/i.test(c.replace(/[\u0370-\u03FF\u1F00-\u1FFF]/g, '')) ? ' class="g"' : '') + '>' + esc(c) + '</td>'; }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+    return '<div class="scroll-x"><table>' + h + b + '</table></div>';
+  }
+  function nounTables(e) {
+    var cs = ['nom', 'acc', 'gen', 'dat'];
+    var rows = CASES4.map(function (name, i) {
+      return [name, ART.sg[e.gender][cs[i]] + ' ' + e.sg[i], e.pl ? ART.pl[e.gender][cs[i]] + ' ' + e.pl[i] : '—'];
+    });
+    rows.push(['vocativo', e.sg[4], e.pl ? e.pl[4] : '—']);
+    return tbl(['', 'singular', 'plural'], rows);
+  }
+
+  function renderWord(id) {
+    var e = AN[id];
+    if (!e) { location.hash = 'palavras'; return; }
+    var base = e.hidden ? e : WORD[id];
+    var lemma = e.of ? AN[e.of] : e;
+    var lemBase = e.of ? (AN[e.of].hidden ? AN[e.of] : WORD[e.of]) : base;
+    var facts = e.facts;
+    if (!facts) {
+      facts = [];
+      if (e.kind === 'form') {
+        facts.push(['Esta forma', e.what]);
+        facts.push(['Verbo de origem', lemma.dict]);
+      } else {
+        facts.push(['Forma de dicionário', e.dict]);
+        facts.push(['Classe', base.cls + (e.gender ? ' · ' + GEN[e.gender] : '')]);
+        if (e.decl) facts.push([e.kind === 'verb' ? 'Conjugação' : e.kind === 'noun' ? 'Declinação' : 'Flexão', e.decl]);
+      }
+    }
+    var note = e.kind === 'form' ? lemma.note : e.note;
+    var body = '';
+    if (e.kind === 'noun') body += nounTables(e);
+    else if (e.kind === 'form') body += tbl(lemma.head, lemma.rows, e.hl);
+    else if (e.kind === 'verb') body += tbl(e.head, e.rows);
+    else if (e.tables) body += e.tables.map(function (t) { return '<h3 class="sub">' + esc(t.title) + '</h3>' + tbl(t.head, t.rows); }).join('');
+    var lookTerm = e.look || (lemma && lemma.look) || base.g;
+    var dl = '<dl class="facts">' + facts.map(function (f) { return '<dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd>'; }).join('') + '</dl>';
+    var exs = (e.ex || []).map(function (x) {
+      return '<li><span class="greek">' + esc(x[0]) + '</span><br>' + esc(x[1]) + (x[2] ? ' <span class="muted">(exemplo construído)</span>' : '') + '</li>';
+    }).join('');
+    var i = ORDER.indexOf(id);
+    var nav = '';
+    if (i >= 0) {
+      nav = (i > 0 ? '<a href="#p-' + ORDER[i - 1] + '">← ' + esc(WORD[ORDER[i - 1]].g) + '</a>' : '<span></span>') +
+        (i < ORDER.length - 1 ? '<a href="#p-' + ORDER[i + 1] + '">' + esc(WORD[ORDER[i + 1]].g) + ' →</a>' : '<span></span>');
+    }
+    var lemLink = e.kind === 'form' ? '<p class="note">Veja o verbo completo: <a href="#p-' + e.of + '">' + esc(lemBase.g) + '</a>.</p>' : '';
+    app.innerHTML =
+      '<div class="qbar"><a href="#palavras">← Vocabulário</a><span></span></div>' +
+      '<article class="card word"><p class="tag">Análise da palavra</p>' +
+      '<h2 class="wtitle greek">' + esc(base.g) + '</h2>' +
+      '<p class="wsub"><span class="pr">' + esc(base.pr) + '</span> · ' + esc(base.pt) + '<span class="chip">' + esc(base.cls) + '</span></p>' +
+      dl + body + lemLink +
+      (note ? '<p class="note">' + esc(note) + '</p>' : '') +
+      (exs ? '<h3 class="sub">Exemplos</h3><ul class="exs">' + exs + '</ul>' : '') +
+      '<p class="links">Consultar: <a href="https://logeion.uchicago.edu/' + encodeURIComponent(lookTerm) + '" target="_blank" rel="noopener">Logeion</a> · <a href="https://en.wiktionary.org/wiki/' + encodeURIComponent(lookTerm) + '#Ancient_Greek" target="_blank" rel="noopener">Wiktionary</a></p>' +
+      '</article>' + (nav ? '<div class="pn">' + nav + '</div>' : '');
+    window.scrollTo(0, 0);
+  }
+
   /* ---------- rotas e teclado ---------- */
   function route() {
     var h = location.hash.replace('#', '') || 'quizzes';
     setNav(h);
     if (BY_ID[h]) startQuiz(h);
+    else if (h.indexOf('p-') === 0) renderWord(h.slice(2));
     else if (h === 'palavras') renderVocab();
     else if (h === 'pronuncia') renderPron();
     else if (h === 'referencia') renderRef();
