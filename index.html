@@ -848,10 +848,44 @@ body { margin: 0; }
       }).join('');
       return '<h3>' + title + '</h3><div class="scroll-x"><table><thead><tr><th></th><th>m.</th><th>f.</th><th>n.</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
     }
-    app.innerHTML = '<div class="ref"><h2 class="section">Referência</h2><p class="lede">Tabelas da gramática da seção 1A–B para consultar antes ou depois dos quizzes.</p>' +
+    function sub(title) { return '<h3>' + esc(title) + '</h3>'; }
+    function cut3(e) { return e.rows.map(function (r) { return [r[0], r[1], r[2]]; }); }
+    var H3 = ['Pessoa', 'Forma', 'Tradução'];
+    var STEM = 'ἀκού', PT6 = ['eu ouço', 'tu ouves', 'ele/ela ouve', 'nós ouvimos', 'vós ouvis / vocês ouvem', 'eles ouvem'];
+    var regRows = PERS.map(function (p, i) { return [p, STEM + ENDS[i], '-' + ENDS[i], PT6[i]]; });
+    var ctr = [['α + ω', 'ω', 'ὁράω → ὁρῶ'], ['α + ο', 'ω', 'ὁράομεν → ὁρῶμεν'], ['α + ου', 'ω', 'ὁράουσι → ὁρῶσι'], ['α + ε', 'α', 'ὁράετε → ὁρᾶτε'], ['α + ει / εις', 'ᾳ', 'ὁράει → ὁρᾷ · ὁράεις → ὁρᾷς'],
+      ['ε + ω', 'ω', 'ποιέω → ποιῶ'], ['ε + ο / ου', 'ου', 'ποιέομεν → ποιοῦμεν'], ['ε + ε / ει', 'ει', 'ποιέετε → ποιεῖτε · ποιέει → ποιεῖ'],
+      ['ο + ω', 'ω', 'δηλόω → δηλῶ'], ['ο + ε / ο / ου', 'ου', 'δηλόετε → δηλοῦτε · δηλόομεν → δηλοῦμεν'], ['ο + ει / εις', 'οι', 'δηλόει → δηλοῖ · δηλόεις → δηλοῖς']];
+    var pron = [];
+    AN.ego.tables[0].rows.forEach(function (r, i) { var t = AN.sy.tables[0].rows[i]; pron.push([r[0], r[1], r[2], t[1], t[2]]); });
+    var advs = [['καλός', 'καλῶν', 'καλῶς', 'bem'], ['κακός', 'κακῶν', 'κακῶς', 'mal'], ['σαφής', 'σαφῶν', 'σαφῶς', 'claramente'], ['ἀκριβής', 'ἀκριβῶν', 'ἀκριβῶς', 'com exatidão'], ['βαθύς', 'βαθέων', 'βαθέως', 'profundamente']];
+    app.innerHTML = '<div class="ref"><h2 class="section">Referência</h2><p class="lede">Tabelas de gramática das seções 1A–B, 1C–D e 1E–F para consultar antes ou depois dos quizzes.</p>' +
+      '<p class="note">Ir para: <a href="#referencia" data-go="ref-nomes">artigo e adjetivo</a> · <a href="#referencia" data-go="ref-verbos">verbos em -ω</a> · <a href="#referencia" data-go="ref-contratos">verbos contratos</a> · <a href="#referencia" data-go="ref-pronomes">pronomes</a> · <a href="#referencia" data-go="ref-adverbios">advérbios</a></p>' +
+      '<h2 class="section" id="ref-nomes">Artigo e adjetivo (1A–B)</h2>' +
       artTable('sg', 'Artigo definido · singular') + artTable('pl', 'Artigo definido · plural') +
       '<p class="note">O vocativo de καλός é καλέ (masculino singular). Nos demais casos o vocativo coincide com o nominativo.</p>' +
       kalTable('sg', 'καλός, καλή, καλόν · singular') + kalTable('pl', 'καλός, καλή, καλόν · plural') +
+      '<h2 class="section" id="ref-verbos">Verbos em -ω (1C–D)</h2>' +
+      sub('Presente do indicativo ativo · ἀκούω') + tbl(['Pessoa', 'Forma', 'Terminação', 'Tradução'], regRows) +
+      '<p class="note">O ν entre parênteses (ἀκούουσι(ν)) é o ν móvel: aparece antes de vogal ou no fim da frase. O verbo já indica a pessoa, então o pronome sujeito só entra para dar ênfase.</p>' +
+      sub('Imperativo') + tbl(['Forma', 'Terminação', 'Exemplo', 'Tradução'], [['singular', '-ε', 'ἄκουε', 'ouve!'], ['plural', '-ετε', 'ἀκούετε', 'ouvi! / ouçam!'], ['proibição (s.)', 'μή + imperativo', 'μὴ ἄκουε', 'não ouças!'], ['proibição (pl.)', 'μή + imperativo', 'μὴ ἀκούετε', 'não ouçais!']]) +
+      '<p class="note">No plural, o imperativo e a 2ª pessoa do indicativo têm a mesma forma (ἀκούετε). O contexto decide.</p>' +
+      sub('εἰμί · ser, estar') + tbl(H3, cut3(AN.eimi)) +
+      '<p class="note">ἐστί(ν) leva ν móvel. Com o sentido de “existe” ou no início da frase, o acento recua: ἔστι(ν).</p>' +
+      '<h2 class="section" id="ref-contratos">Verbos contratos (1E–F)</h2>' +
+      '<p class="note">Verbos cujo radical termina em α, ε ou ο. A vogal se funde com a terminação. Toque no verbo para ver a tabela com as formas de origem: <a href="#p-horao">ὁράω</a> · <a href="#p-poieo">ποιέω</a> · <a href="#p-deloo">δηλόω</a> · <a href="#p-boetheo">βοηθέω</a>.</p>' +
+      sub('ὁράω · ver (α-contrato)') + tbl(H3, cut3(AN.horao)) +
+      sub('ποιέω · fazer (ε-contrato)') + tbl(H3, cut3(AN.poieo)) +
+      sub('δηλόω · mostrar (ο-contrato)') + tbl(H3, cut3(AN.deloo)) +
+      sub('βοηθέω · ajudar (ε-contrato)') + tbl(H3, cut3(AN.boetheo)) +
+      sub('Regras de contração') + tbl(['Vogais', 'Resultado', 'Exemplos'], ctr) +
+      '<p class="note">Ordem importa: α + ε = α, mas ε + α = η. Nos ε-contratos, só o acento separa o imperativo singular (ποίει, βοήθει) do indicativo (ποιεῖ, βοηθεῖ).</p>' +
+      '<h2 class="section" id="ref-pronomes">Pronomes pessoais</h2>' +
+      tbl(['', 'ἐγώ · singular', 'plural', 'σύ · singular', 'plural'], pron) +
+      '<p class="note">As formas entre parênteses são enclíticas (curtas). Análises: <a href="#p-ego">ἐγώ</a> · <a href="#p-sy">σύ</a> · <a href="#p-tis">τίς</a> · <a href="#p-seauton">σεαυτόν</a>.</p>' +
+      '<h2 class="section" id="ref-adverbios">Advérbios em -ως</h2>' +
+      tbl(['Adjetivo', 'Gen. pl.', 'Advérbio', 'Tradução'], advs) +
+      '<p class="note">Regra: troca-se o ν final do genitivo plural por ς. Advérbios não mudam de forma. Para perguntas: ποῦ; “onde?”, ποῖ; “para onde?”, πόθεν; “de onde?”.</p>' +
       '<p class="note">O vocabulário completo, com pronúncia, está na aba <a href="#palavras">Vocabulário</a>.</p></div>';
   }
 
@@ -1325,6 +1359,13 @@ body { margin: 0; }
     if (!BY_ID[h]) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-go]');
+    if (!a) return;
+    e.preventDefault();
+    var t = document.getElementById(a.getAttribute('data-go'));
+    if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
   document.addEventListener('keydown', function (e) {
     if (!run || run.answered || !app.querySelector('.opt') || e.ctrlKey || e.metaKey || e.altKey) return;
     var n = parseInt(e.key, 10);
