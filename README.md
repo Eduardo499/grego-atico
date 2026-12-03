@@ -2,12 +2,13 @@
 
 Quizzes interativos para estudar grego ático, baseados no livro *Reading Greek* (JACT).
 
-Por enquanto cobre as **seções 1A–B** e **1C–D** ("A fraude do seguro"):
+Por enquanto cobre as **seções 1A–B**, **1C–D** e **1E–F** ("A fraude do seguro"):
 
 - **Artigos definidos**: formas, casos e concordância de ὁ ἡ τό.
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos) e compreensão do texto.
 - **Seção 1C–D**: conjugação de verbos em -ω, imperativo, vocativo, partículas e o texto 1C–D.
-- **Vocabulário**: um quiz por seção (1A–B e 1C–D) e uma revisão acumulada com todas as seções.
+- **Seção 1E–F**: verbos contratos (ὁράω, ποιέω, δηλόω, βοηθέω), regras de contração, imperativo, advérbios e os textos 1E–F.
+- **Vocabulário**: um quiz por seção (1A–B, 1C–D e 1E–F) e uma revisão acumulada com todas as seções.
 
 Além dos quizzes, o app tem:
 
