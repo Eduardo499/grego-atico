@@ -69,7 +69,8 @@ h2.section { margin: 0 0 4px; font-size: 1.15rem; }
 .qlist { display: flex; flex-direction: column; gap: 12px; }
 .qcard { display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: center; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; transition: border-color .15s, transform .15s; }
 .qcard:hover { border-color: var(--accent); transform: translateY(-1px); }
-.qcard .mark { font-family: var(--greek); font-size: 1.55rem; line-height: 1.2; color: var(--accent); text-align: center; background: var(--accent-soft); border-radius: 8px; padding: 14px 6px; }
+.qcard .mark.sm { font-size: 1.15rem; }
+.qcard .mark { min-width: 0; overflow-wrap: anywhere; font-family: var(--greek); font-size: 1.55rem; line-height: 1.2; color: var(--accent); text-align: center; background: var(--accent-soft); border-radius: 8px; padding: 14px 6px; }
 .qcard h3 { margin: 0 0 2px; font-size: 1.05rem; }
 .qcard p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 .qcard .meta { margin-top: 8px; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; font-variant-numeric: tabular-nums; }
@@ -1045,7 +1046,7 @@ body { margin: 0; }
     [1, 2, 3].forEach(function (lv) {
       var rs = READINGS.filter(function (r) { return r.level === lv; });
       html += '<h3 class="grp">' + RLEVEL[lv] + '</h3><div class="qlist">' + rs.map(function (r) {
-        return '<a class="qcard" href="#l-' + r.id + '"><div class="mark">' + esc(r.mark) + '</div><div><h3>' + esc(r.author) + ' · ' + esc(r.work) + '</h3><p>' + esc(r.intro) + '</p>' +
+        return '<a class="qcard" href="#l-' + r.id + '"><div class="mark' + (r.mark.length > 6 ? ' sm' : '') + '">' + esc(r.mark) + '</div><div><h3>' + esc(r.author) + ' · ' + esc(r.work) + '</h3><p>' + esc(r.intro) + '</p>' +
           '<div class="meta"><span><b>' + esc(r.ref) + '</b></span><span><b>' + r.lines.length + '</b> ' + (r.lines.length === 1 ? 'linha' : 'linhas') + '</span><span>' + esc(r.dialect) + '</span></div></div></a>';
       }).join('') + '</div>';
     });
