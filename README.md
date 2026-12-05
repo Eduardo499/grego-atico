@@ -8,14 +8,17 @@ Por enquanto cobre as **seções 1A–B**, **1C–D** e **1E–F** ("A fraude do
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos) e compreensão do texto.
 - **Seção 1C–D**: conjugação de verbos em -ω, imperativo, vocativo, partículas e o texto 1C–D.
 - **Seção 1E–F**: verbos contratos (ὁράω, ποιέω, δηλόω, βοηθέω), regras de contração, imperativo, advérbios e os textos 1E–F.
+- **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas de artigo, καλός, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
 - **Vocabulário**: um quiz por seção (1A–B, 1C–D e 1E–F) e uma revisão acumulada com todas as seções.
 
 Além dos quizzes, o app tem:
 
+- **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas de artigo, καλός, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
 - **Vocabulário**: lista acumulada por seção do livro, com pronúncia e busca. Cada palavra tem uma página de análise (declinação, conjugação ou classe, exemplos e links para dicionários).
 - **Pronúncia**: guia do alfabeto, ditongos, espíritos e acentos (pronúncia reconstruída do grego ático, como no livro).
+- **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas do artigo e de καλός.
 
 ## Como acrescentar uma seção

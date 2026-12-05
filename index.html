@@ -187,6 +187,21 @@ tr.hl th, tr.hl td { background: var(--accent-soft); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 html { color-scheme: light; }
 body { margin: 0; }
+
+.rline { padding: 12px 0; border-top: 1px solid var(--line); }
+.rline:first-child { border-top: 0; }
+.rline p { margin: 0; }
+.rg { font-size: 1.35rem; line-height: 1.5; }
+.rt { font-style: italic; color: var(--accent); margin-top: 2px; }
+.rp { color: var(--muted); margin-top: 2px; }
+#rbody.no-tr .rt { display: none; }
+#rbody.no-pt .rp { display: none; }
+.obs { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.qlist { display: grid; gap: 12px; }
+.card .wtitle { margin: 0 0 6px; font-size: 1.5rem; }
+.card .wsub { margin: 0 0 14px; color: var(--muted); }
+.card .wsub .chip { margin-left: 8px; }
+.card h3.sub { margin: 20px 0 6px; font-size: 1rem; }
 </style>
 
 </head>
@@ -201,6 +216,7 @@ body { margin: 0; }
       <a href="#quizzes" id="nav-quizzes">Quizzes</a>
       <a href="#palavras" id="nav-voc">Vocabulário</a>
       <a href="#pronuncia" id="nav-pron">Pronúncia</a>
+      <a href="#leitura" id="nav-read">Leitura</a>
       <a href="#referencia" id="nav-ref">Referência</a>
     </nav>
   </header>
@@ -714,9 +730,9 @@ body { margin: 0; }
   var run = null;
 
   function setNav(h) {
-    var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref' };
-    var cur = map[h] || (h.indexOf('p-') === 0 ? 'nav-voc' : 'nav-quizzes');
-    ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-ref'].forEach(function (id) {
+    var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref', leitura: 'nav-read' };
+    var cur = map[h] || (h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 ? 'nav-read' : 'nav-quizzes');
+    ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-read', 'nav-ref'].forEach(function (id) {
       var a = document.getElementById(id);
       if (id === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
@@ -887,6 +903,178 @@ body { margin: 0; }
       tbl(['Adjetivo', 'Gen. pl.', 'Advérbio', 'Tradução'], advs) +
       '<p class="note">Regra: troca-se o ν final do genitivo plural por ς. Advérbios não mudam de forma. Para perguntas: ποῦ; “onde?”, ποῖ; “para onde?”, πόθεν; “de onde?”.</p>' +
       '<p class="note">O vocabulário completo, com pronúncia, está na aba <a href="#palavras">Vocabulário</a>.</p></div>';
+  }
+
+  /* ---------- aba Leitura: textos gregos, transliteração e tradução ---------- */
+  var PERSEUS = 'https://scaife.perseus.org/reader/urn:cts:greekLit:';
+  var READINGS = [
+    { id: 'plato-apologia', author: 'Platão', work: 'Apologia de Sócrates', ref: '21d', dialect: 'ático', level: 1, mark: 'Πλάτων',
+      intro: 'Sócrates explica por que o oráculo de Delfos o chamou de o mais sábio: ele ao menos sabe que não sabe.',
+      urn: 'tlg0059.tlg002.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['κινδυνεύει μὲν γὰρ ἡμῶν οὐδέτερος οὐδὲν καλὸν κἀγαθὸν εἰδέναι,', 'Pois é provável que nenhum de nós dois saiba algo belo e bom;'],
+        ['ἀλλʼ οὗτος μὲν οἴεταί τι εἰδέναι οὐκ εἰδώς,', 'mas este julga saber algo sem saber,'],
+        ['ἐγὼ δέ, ὥσπερ οὖν οὐκ οἶδα, οὐδὲ οἴομαι·', 'ao passo que eu, assim como não sei, também não julgo saber;'],
+        ['ἔοικα γοῦν τούτου γε σμικρῷ τινι αὐτῷ τούτῳ σοφώτερος εἶναι,', 'pelo menos, pareço ser um pouco mais sábio que ele justamente nisto,'],
+        ['ὅτι ἃ μὴ οἶδα οὐδὲ οἴομαι εἰδέναι.', 'em que o que não sei, também não julgo saber.']],
+      obs: ['οὐδέ aqui significa “também não”. Nas duas últimas linhas ele repete a ideia: não sei e não julgo saber.', 'εἰδέναι é infinitivo (“saber”) e οἶδα é “sei”. Os dois vêm do mesmo verbo.', 'ἐγώ aparece com ênfase, em contraste com οὗτος: “este … eu”. É o uso de pronome que o livro explica na seção 1A–B.'] },
+    { id: 'aristoteles-metafisica', author: 'Aristóteles', work: 'Metafísica', ref: '1.1, 980a21', dialect: 'ático', level: 1, mark: 'Ἀριστοτέλης',
+      intro: 'A frase de abertura da Metafísica e a sua primeira justificativa: o prazer que damos às sensações, sobretudo à visão.',
+      urn: 'tlg0086.tlg025.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει.', 'Todos os homens, por natureza, desejam conhecer.'],
+        ['σημεῖον δʼ ἡ τῶν αἰσθήσεων ἀγάπησις·', 'Sinal disso é o apreço pelas sensações;'],
+        ['καὶ γὰρ χωρὶς τῆς χρείας ἀγαπῶνται διʼ αὑτάς,', 'pois, mesmo à parte da utilidade, elas são estimadas por si mesmas,'],
+        ['καὶ μάλιστα τῶν ἄλλων ἡ διὰ τῶν ὀμμάτων.', 'e, mais do que as outras, a que vem pelos olhos.']],
+      obs: ['πάντες ἄνθρωποι é nominativo plural. φύσει é dativo de φύσις, “por natureza”.', 'ὀρέγονται está na voz média, que o livro ainda não apresentou. Aqui basta lê-lo como “desejam”.', 'Em ἡ διὰ τῶν ὀμμάτων, o artigo ἡ retoma ἀγάπησις: “a [estima] que passa pelos olhos”.'] },
+    { id: 'aristoteles-politica', author: 'Aristóteles', work: 'Política', ref: '1.2, 1253a2–3', dialect: 'ático', level: 1, mark: 'πόλις',
+      intro: 'A definição mais famosa de Aristóteles sobre o ser humano.',
+      urn: 'tlg0086.tlg035.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['ἐκ τούτων οὖν φανερὸν ὅτι τῶν φύσει ἡ πόλις ἐστί,', 'Disso, pois, é evidente que a cidade é uma das coisas que existem por natureza,'],
+        ['καὶ ὅτι ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον,', 'e que o ser humano é, por natureza, um animal político.']],
+      obs: ['ὁ ἄνθρωπος: o artigo com um substantivo genérico, para falar da espécie. O livro trata desse uso do artigo na seção 1G.', 'πολιτικός vem de πόλις, “cidade”: “da cidade, cívico, político”. ζῷον é “ser vivo, animal”.', 'Em ἡ πόλις ἐστί o verbo εἰμί aparece como no seu vocabulário.'] },
+    { id: 'tucidides', author: 'Tucídides', work: 'História da Guerra do Peloponeso', ref: '1.1.1', dialect: 'ático', level: 2, mark: 'Θουκυδίδης',
+      intro: 'A frase de abertura do livro, em que o historiador anuncia o tema e sua expectativa.',
+      urn: 'tlg0003.tlg001.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['Θουκυδίδης Ἀθηναῖος ξυνέγραψε τὸν πόλεμον τῶν Πελοποννησίων καὶ Ἀθηναίων,', 'Tucídides, ateniense, escreveu a guerra entre peloponésios e atenienses,'],
+        ['ὡς ἐπολέμησαν πρὸς ἀλλήλους,', 'como lutaram uns contra os outros,'],
+        ['ἀρξάμενος εὐθὺς καθισταμένου', 'começando logo que ela se iniciava'],
+        ['καὶ ἐλπίσας μέγαν τε ἔσεσθαι καὶ ἀξιολογώτατον τῶν προγεγενημένων, …', 'e esperando que seria grande e a mais digna de relato de todas as anteriores, …']],
+      obs: ['O texto está cortado em “…”: a frase continua com a justificativa (“pois ambos estavam no auge…”).', 'ξυνέγραψε usa ξυν- onde o ático comum teria συν-. É uma marca do estilo de Tucídides.', 'τὸν πόλεμον é acusativo singular com artigo: objeto direto. τῶν Πελοποννησίων καὶ Ἀθηναίων é genitivo plural: “dos peloponésios e atenienses”.'] },
+    { id: 'joao', author: 'Novo Testamento', work: 'Evangelho segundo João', ref: '1.1–5', dialect: 'koiné', level: 2, mark: 'λόγος',
+      intro: 'O prólogo do Evangelho de João. É grego koiné, que é próximo do ático mas mais simples.',
+      urn: '', src: 'SBL Greek New Testament (SBLGNT), via MorphGNT. © 2010 Society of Biblical Literature e Logos Bible Software, licença CC BY 4.0',
+      lines: [
+        ['Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.', 'No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.'],
+        ['οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν.', 'Este estava no princípio com Deus.'],
+        ['πάντα δι’ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν.', 'Todas as coisas foram feitas por meio dele, e sem ele nada foi feito.'],
+        ['ὃ γέγονεν ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων·', 'O que veio a existir nele era vida, e a vida era a luz dos seres humanos;'],
+        ['καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.', 'e a luz brilha nas trevas, e as trevas não a apreenderam.']],
+      obs: ['λόγος significa “palavra, razão, discurso”. “Verbo” é a tradução tradicional.', 'ἦν é “era, estava” (εἰμί no passado). Em θεὸς ἦν ὁ λόγος, θεός está sem artigo e é o predicado: “o Verbo era Deus”.', 'ἐν ἀρχῇ: ἐν + dativo, “em”. Compare com ἐν Βυζαντίῳ, do seu vocabulário da seção 1A–B.'] },
+    { id: 'genesis', author: 'Septuaginta', work: 'Gênesis', ref: '1.1–5', dialect: 'koiné', level: 2, mark: 'θεός',
+      intro: 'A criação da luz, na tradução grega do Antigo Testamento (séculos III–II a.C.).',
+      urn: '', src: 'Septuaginta, edição First1KGreek (Open Greek and Latin), licença CC BY-SA. A primeira palavra foi normalizada, pois a edição traz “ΕΝ ΑΡΧΗ” em maiúsculas',
+      lines: [
+        ['Ἐν ἀρχῇ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν.', 'No princípio Deus fez o céu e a terra.'],
+        ['ἡ δὲ γῆ ἦν ἀόρατος καὶ ἀκατασκεύαστος, καὶ σκότος ἐπάνω τῆς ἀβύσσου· καὶ πνεῦμα θεοῦ ἐπεφέρετο ἐπάνω τοῦ ὕδατος.', 'A terra era invisível e inacabada, havia trevas sobre o abismo, e o sopro de Deus se movia sobre a água.'],
+        ['καὶ εἶπεν ὁ θεός· Γενηθήτω φῶς· καὶ ἐγένετο φῶς.', 'E Deus disse: “Que haja luz.” E houve luz.'],
+        ['καὶ ἴδεν ὁ θεὸς τὸ φῶς ὅτι καλόν· καὶ διεχώρισεν ὁ θεὸς ἀνὰ μέσον τοῦ φωτὸς καὶ ἀνὰ μέσον τοῦ σκότους.', 'E Deus viu que a luz era boa; e Deus separou a luz das trevas.'],
+        ['καὶ ἐκάλεσεν ὁ θεὸς τὸ φῶς ἡμέραν, καὶ τὸ σκότος ἐκάλεσεν νύκτα. καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί, ἡμέρα μία.', 'E Deus chamou a luz de dia, e chamou as trevas de noite. E houve tarde e houve manhã: dia um.']],
+      obs: ['Você já conhece ὁ θεός, τὸν οὐρανόν e τὴν γῆν: artigo + substantivo, com o objeto direto no acusativo.', 'ὅτι καλόν é “que [era] bom”: o verbo “ser” é omitido, como o livro avisa na seção 1G. Aqui καλόν é o καλός do seu vocabulário.', 'ἴδεν é uma forma antiga de εἶδεν, “viu”.'] },
+    { id: 'iliada', author: 'Homero', work: 'Ilíada', ref: '1.1–7', dialect: 'épico', level: 3, mark: 'Ὅμηρος',
+      intro: 'O proêmio da Ilíada. A língua é a dos poemas épicos: parecida com o ático, mas com formas próprias do verso.',
+      urn: 'tlg0012.tlg001.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος', 'Canta, ó deusa, a ira de Aquiles, filho de Peleu,'],
+        ['οὐλομένην, ἣ μυρίʼ Ἀχαιοῖς ἄλγεʼ ἔθηκε,', 'ira funesta, que causou aos aqueus incontáveis dores,'],
+        ['πολλὰς δʼ ἰφθίμους ψυχὰς Ἄϊδι προΐαψεν', 'e lançou ao Hades muitas vidas valentes'],
+        ['ἡρώων, αὐτοὺς δὲ ἑλώρια τεῦχε κύνεσσιν', 'de heróis, e deles mesmos fez presa para os cães'],
+        ['οἰωνοῖσί τε πᾶσι, Διὸς δʼ ἐτελείετο βουλή,', 'e para todas as aves; e cumpria-se o desígnio de Zeus,'],
+        ['ἐξ οὗ δὴ τὰ πρῶτα διαστήτην ἐρίσαντε', 'desde que, pela primeira vez, se separaram em disputa'],
+        ['Ἀτρεΐδης τε ἄναξ ἀνδρῶν καὶ δῖος Ἀχιλλεύς.', 'o Atrida, senhor de homens, e o divino Aquiles.']],
+      obs: ['μῆνιν é acusativo de μῆνις, “ira”, objeto de ἄειδε (imperativo de ἀείδω, “cantar”). θεά, “ó deusa”, é vocativo.', 'O apóstrofo (μυρίʼ, ἄλγεʼ, δʼ) marca elisão: a vogal final cai antes de outra vogal.', 'Formas como Ἀχιλῆος e κύνεσσιν são épicas. Em ático seriam Ἀχιλλέως e κυσίν.'] },
+    { id: 'odisseia', author: 'Homero', work: 'Odisseia', ref: '1.1–5', dialect: 'épico', level: 3, mark: 'νόστος',
+      intro: 'O proêmio da Odisseia, que apresenta o herói sem dizer seu nome.',
+      urn: 'tlg0012.tlg002.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ', 'Conta-me, ó Musa, o homem de muitos caminhos, que muito'],
+        ['πλάγχθη, ἐπεὶ Τροίης ἱερὸν πτολίεθρον ἔπερσεν·', 'vagou, depois de saquear a sagrada cidadela de Troia;'],
+        ['πολλῶν δʼ ἀνθρώπων ἴδεν ἄστεα καὶ νόον ἔγνω,', 'de muitos homens viu as cidades e conheceu o espírito,'],
+        ['πολλὰ δʼ ὅ γʼ ἐν πόντῳ πάθεν ἄλγεα ὃν κατὰ θυμόν,', 'e muitas dores sofreu ele no mar, em seu coração,'],
+        ['ἀρνύμενος ἥν τε ψυχὴν καὶ νόστον ἑταίρων.', 'lutando pela própria vida e pelo regresso dos companheiros.']],
+      obs: ['ἄνδρα é acusativo de ἀνήρ, “homem”. μοῦσα é vocativo e ἔννεπε é imperativo: “conta!”.', 'πολύτροπον é “de muitos caminhos, versátil”. É a palavra que descreve Odisseu.', 'ἀνθρώπων é genitivo plural: “de homens”.'] },
+    { id: 'hesiodo', author: 'Hesíodo', work: 'Trabalhos e Dias', ref: '1–10', dialect: 'épico', level: 3, mark: 'Ἡσίοδος',
+      intro: 'A invocação às Musas e a Zeus que abre o poema. O poeta se dirige ao irmão, Perses.',
+      urn: 'tlg0020.tlg002.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['μοῦσαι Πιερίηθεν ἀοιδῇσιν κλείουσαι,', 'Musas da Piéria, que dais glória com os cantos,'],
+        ['δεῦτε, Δίʼ ἐννέπετε, σφέτερον πατέρʼ ὑμνείουσαι·', 'vinde, falai de Zeus, celebrando vosso pai:'],
+        ['ὅντε διὰ βροτοὶ ἄνδρες ὁμῶς ἄφατοί τε φατοί τε,', 'por quem os homens mortais são, igualmente, sem fama e famosos,'],
+        ['ῥητοί τʼ ἄρρητοί τε Διὸς μεγάλοιο ἕκητι.', 'ditos e indizíveis, pela vontade do grande Zeus.'],
+        ['ῥέα μὲν γὰρ βριάει, ῥέα δὲ βριάοντα χαλέπτει,', 'Pois com facilidade ele fortalece, e com facilidade abate o forte,'],
+        ['ῥεῖα δʼ ἀρίζηλον μινύθει καὶ ἄδηλον ἀέξει,', 'com facilidade diminui o ilustre e faz crescer o obscuro,'],
+        ['ῥεῖα δέ τʼ ἰθύνει σκολιὸν καὶ ἀγήνορα κάρφει', 'com facilidade endireita o torto e resseca o soberbo,'],
+        ['Ζεὺς ὑψιβρεμέτης, ὃς ὑπέρτατα δώματα ναίει.', 'Zeus altitonante, que habita as mais altas moradas.'],
+        ['κλῦθι ἰδὼν ἀίων τε, δίκῃ δʼ ἴθυνε θέμιστας', 'Ouve, vendo e escutando, e com justiça endireita as sentenças,'],
+        ['τύνη· ἐγὼ δέ κε, Πέρση, ἐτήτυμα μυθησαίμην.', 'tu; e eu, Perses, gostaria de contar verdades.']],
+      obs: ['Πέρση é vocativo: Perses, o irmão a quem o poeta se dirige.', 'ῥέα e ῥεῖα são duas formas de “facilmente” (advérbio, como os da seção 1E–F).', 'Δίʼ é a forma elidida do acusativo Δία, “Zeus” como objeto.'] },
+    { id: 'herodoto', author: 'Heródoto', work: 'Histórias', ref: '1, proêmio', dialect: 'jônico', level: 3, mark: 'ἱστορία',
+      intro: 'A frase de abertura das Histórias, em que Heródoto declara o propósito da sua investigação.',
+      urn: 'tlg0016.tlg001.perseus-grc2', src: 'Perseus Digital Library',
+      lines: [
+        ['Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε,', 'Esta é a exposição da investigação de Heródoto de Halicarnasso,'],
+        ['ὡς μήτε τὰ γενόμενα ἐξ ἀνθρώπων τῷ χρόνῳ ἐξίτηλα γένηται,', 'para que nem os feitos dos homens se apaguem com o tempo,'],
+        ['μήτε ἔργα μεγάλα τε καὶ θωμαστά, τὰ μὲν Ἕλλησι τὰ δὲ βαρβάροισι ἀποδεχθέντα, ἀκλεᾶ γένηται,', 'nem as obras grandes e admiráveis, realizadas umas pelos gregos, outras pelos bárbaros, fiquem sem glória,'],
+        ['τά τε ἄλλα καὶ διʼ ἣν αἰτίην ἐπολέμησαν ἀλλήλοισι.', 'e, entre outras coisas, por que causa guerrearam entre si.']],
+      obs: ['É dialeto jônico. Formas como ἱστορίης, βαρβάροισι e ἀλλήλοισι seriam, em ático, ἱστορίας, βαρβάροις e ἀλλήλοις.', 'ἱστορία significa “investigação”. É daí que vem a palavra “história”.', 'μὲν … δέ aparece em τὰ μὲν Ἕλλησι τὰ δὲ βαρβάροισι: “umas pelos gregos, outras pelos bárbaros”. É o contraste que o livro apresenta na seção 1E–F.'] }
+  ];
+  var RBY = {}; READINGS.forEach(function (r) { RBY[r.id] = r; });
+  var RLEVEL = { 1: 'Prosa ática', 2: 'Prosa ática e koiné', 3: 'Dialetos épico e jônico' };
+
+  function translit(text) {
+    var VOW = 'αεηιουω', DIPH = { 'αι': 'ai', 'ει': 'ei', 'οι': 'oi', 'υι': 'yi', 'ου': 'ou', 'αυ': 'au', 'ευ': 'eu', 'ηυ': 'ēu' };
+    var MAP = { 'α': 'a', 'β': 'b', 'γ': 'g', 'δ': 'd', 'ε': 'e', 'ζ': 'z', 'η': 'ē', 'θ': 'th', 'ι': 'i', 'κ': 'k', 'λ': 'l', 'μ': 'm', 'ν': 'n', 'ξ': 'x', 'ο': 'o', 'π': 'p', 'ρ': 'r', 'σ': 's', 'ς': 's', 'τ': 't', 'υ': 'y', 'φ': 'ph', 'χ': 'kh', 'ψ': 'ps', 'ω': 'ō' };
+    function word(w) {
+      var L = [], m, re = /([Ͱ-Ͽ])([̀-ͯ]*)/g;
+      while ((m = re.exec(w))) L.push({ c: m[1].toLowerCase(), up: m[1] !== m[1].toLowerCase(), r: m[2].indexOf('̔') >= 0, s: m[2].indexOf('ͅ') >= 0, d: m[2].indexOf('̈') >= 0 });
+      var out = '', asp = false, i, l, n, pair;
+      if (L.length) {
+        if (L[0].r) asp = true;
+        else if (L.length > 1 && L[1].r && !L[1].d && VOW.indexOf(L[0].c) >= 0 && DIPH[L[0].c + L[1].c]) asp = true;
+      }
+      for (i = 0; i < L.length; i++) {
+        l = L[i]; n = L[i + 1]; pair = n && !n.d && !l.d ? l.c + n.c : '';
+        if (pair && DIPH[pair] && !(l.s)) { out += DIPH[pair]; i++; continue; }
+        if (l.c === 'γ' && n && 'γκξχ'.indexOf(n.c) >= 0) { out += 'n'; continue; }
+        if (l.c === 'ρ' && i === 0 && l.r) { out += 'rh'; asp = false; continue; }
+        if (l.d && (l.c === 'ι' || l.c === 'υ')) { out += l.c === 'ι' ? 'ï' : 'ÿ'; continue; }
+        out += MAP[l.c] || l.c;
+        if (l.s) out += 'i';
+      }
+      if (asp) out = 'h' + out;
+      if (L.length && L[0].up) out = out.charAt(0).toUpperCase() + out.slice(1);
+      return out;
+    }
+    return text.replace(/[ʼ’]/g, '’').normalize('NFD').replace(/(?:[Ͱ-Ͽ][̀-ͯ]*)+/g, word).replace(/’/g, '’');
+  }
+
+  function renderReadList() {
+    var html = '<h2 class="section">Leitura</h2><p class="lede">Trechos de autores gregos, com transliteração e tradução em português. Os textos gregos vêm do Perseus e de edições abertas. As traduções são literais, feitas para estudo. Comece pelos de prosa ática, a mesma língua do livro.</p>';
+    [1, 2, 3].forEach(function (lv) {
+      var rs = READINGS.filter(function (r) { return r.level === lv; });
+      html += '<h3 class="grp">' + RLEVEL[lv] + '</h3><div class="qlist">' + rs.map(function (r) {
+        return '<a class="qcard" href="#l-' + r.id + '"><div class="mark">' + esc(r.mark) + '</div><div><h3>' + esc(r.author) + ' · ' + esc(r.work) + '</h3><p>' + esc(r.intro) + '</p>' +
+          '<div class="meta"><span><b>' + esc(r.ref) + '</b></span><span><b>' + r.lines.length + '</b> ' + (r.lines.length === 1 ? 'linha' : 'linhas') + '</span><span>' + esc(r.dialect) + '</span></div></div></a>';
+      }).join('') + '</div>';
+    });
+    html += '<p class="note">Os textos de leitura do próprio <i>Reading Greek</i> não estão aqui, porque o livro tem direitos autorais. As seções 1A–F estão nos quizzes de texto.</p>';
+    app.innerHTML = html;
+  }
+
+  function renderRead(id) {
+    var r = RBY[id];
+    if (!r) { location.hash = 'leitura'; return; }
+    var showTr = store.get('readTr') !== false, showPt = store.get('readPt') !== false;
+    var idx = READINGS.indexOf(r);
+    var lines = r.lines.map(function (l) {
+      return '<div class="rline"><p class="rg greek">' + esc(l[0]) + '</p><p class="rt">' + esc(translit(l[0])) + '</p><p class="rp">' + esc(l[1]) + '</p></div>';
+    }).join('');
+    var link = r.urn ? '<a href="' + PERSEUS + r.urn + '" target="_blank" rel="noopener">Texto completo no Perseus</a>' : '';
+    app.innerHTML =
+      '<div class="qbar"><a href="#leitura">← Leitura</a><span></span></div>' +
+      '<article class="card"><p class="tag">' + esc(r.author) + ' · ' + esc(r.ref) + '</p><h2 class="wtitle">' + esc(r.work) + '</h2>' +
+      '<p class="wsub">' + esc(r.intro) + '<span class="chip">' + esc(r.dialect) + '</span></p>' +
+      '<div class="tools"><label for="rtr"><input type="checkbox" id="rtr"' + (showTr ? ' checked' : '') + '> Transliteração</label><label for="rpt"><input type="checkbox" id="rpt"' + (showPt ? ' checked' : '') + '> Tradução</label></div>' +
+      '<div id="rbody" class="' + (showTr ? '' : 'no-tr ') + (showPt ? '' : 'no-pt') + '">' + lines + '</div>' +
+      '<h3 class="sub">Para observar</h3><ul class="obs">' + r.obs.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
+      '<p class="note">Transliteração gerada por regra: η = ē, ω = ō, υ = y (u em ου, αυ, ευ), χ = kh, φ = ph, θ = th, e o espírito áspero vira h. Os acentos não são escritos. A tradução é literal e feita para estudo.</p>' +
+      '<p class="links">Fonte: ' + esc(r.src) + '. ' + link + '</p></article>' +
+      '<div class="pn">' + (idx > 0 ? '<a href="#l-' + READINGS[idx - 1].id + '">← ' + esc(READINGS[idx - 1].work) + '</a>' : '<span></span>') + (idx < READINGS.length - 1 ? '<a href="#l-' + READINGS[idx + 1].id + '">' + esc(READINGS[idx + 1].work) + ' →</a>' : '<span></span>') + '</div>';
+    var body = document.getElementById('rbody');
+    document.getElementById('rtr').addEventListener('change', function (e) { store.set('readTr', e.target.checked); body.classList.toggle('no-tr', !e.target.checked); });
+    document.getElementById('rpt').addEventListener('change', function (e) { store.set('readPt', e.target.checked); body.classList.toggle('no-pt', !e.target.checked); });
   }
 
   function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
@@ -1354,6 +1542,8 @@ body { margin: 0; }
     else if (h.indexOf('p-') === 0) renderWord(h.slice(2));
     else if (h === 'palavras') renderVocab();
     else if (h === 'pronuncia') renderPron();
+    else if (h === 'leitura') renderReadList();
+    else if (h.indexOf('l-') === 0) renderRead(h.slice(2));
     else if (h === 'referencia') renderRef();
     else renderHome();
     if (!BY_ID[h]) window.scrollTo(0, 0);
