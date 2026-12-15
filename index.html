@@ -210,6 +210,14 @@ body { margin: 0; }
 .card .wsub { margin: 0 0 14px; color: var(--muted); }
 .card .wsub .chip { margin-left: 8px; }
 .card h3.sub { margin: 20px 0 6px; font-size: 1rem; }
+
+.rvbox { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 0 0 16px; }
+.rvbox h3 { margin: 0 0 4px; font-size: 1rem; }
+.rvbox p { margin: 0 0 12px; color: var(--muted); font-size: 0.92rem; }
+.rvlist { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+.rvbtn { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-width: 0; text-decoration: none; color: var(--ink); border: 1.5px solid var(--accent); border-radius: 10px; padding: 10px 12px; font-weight: 600; font-size: 0.93rem; }
+.rvbtn:hover { background: var(--accent-soft); }
+.rvbtn small { color: var(--muted); font-weight: 400; font-size: 0.8rem; white-space: nowrap; }
 </style>
 
 </head>
@@ -754,16 +762,25 @@ body { margin: 0; }
   var QUIZZES = [
     { id: 'artigos', group: '1A-B', title: 'Artigos definidos', mark: 'ὁ · ἡ · τό', blurb: 'Formas, casos e concordância do artigo ὁ ἡ τό (gramática 1A–B, §8).', mix: { produce: 5, identify: 5, fill: 5 }, bank: bankArtigos },
     { id: 'secao-1ab', group: '1A-B', title: 'Seção 1A–B: gramática e texto', mark: '1A–B', blurb: 'Casos, concordância, καλός, preposições, verbos e o texto “A fraude do seguro”.', mix: { grammar: 4, complete: 3, translate: 3, identify: 2, text: 3 }, bank: bankSecao },
-    { id: 'vocab-1ab', group: '1A-B', title: 'Vocabulário 1A–B', mark: 'λέξεις', blurb: 'As 20 palavras do vocabulário de resumo da seção 1A–B, nos dois sentidos.', mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: function () { return bankVocab(secWords('1A-B')); } },
+    { id: 'vocab-1ab', home: 'palavras', group: '1A-B', title: 'Vocabulário 1A–B', mark: 'λέξεις', blurb: 'As 20 palavras do vocabulário de resumo da seção 1A–B, nos dois sentidos.', mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: function () { return bankVocab(secWords('1A-B')); } },
     { id: 'secao-1cd', group: '1C-D', title: 'Seção 1C–D: verbos e imperativo', mark: '1C–D', blurb: 'Conjugação de verbos em -ω, imperativo, vocativo, partículas e o texto 1C–D.', mix: { conj: 4, identify: 3, translate: 3, translate2: 2, grammar: 2, text: 1 }, bank: bankVerbos },
-    { id: 'vocab-1cd', group: '1C-D', title: 'Vocabulário 1C–D', mark: 'λέξεις', blurb: 'As 19 palavras do vocabulário de resumo da seção 1C–D, nos dois sentidos.', mix: { gr2pt: 7, pt2gr: 7 }, bank: function () { return bankVocab(secWords('1C-D')); } },
+    { id: 'vocab-1cd', home: 'palavras', group: '1C-D', title: 'Vocabulário 1C–D', mark: 'λέξεις', blurb: 'As 19 palavras do vocabulário de resumo da seção 1C–D, nos dois sentidos.', mix: { gr2pt: 7, pt2gr: 7 }, bank: function () { return bankVocab(secWords('1C-D')); } },
     { id: 'secao-1ef', group: '1E-F', title: 'Seção 1E–F: verbos contratos', mark: '1E–F', blurb: 'Conjugação de ὁράω, ποιέω, δηλόω e βοηθέω, regras de contração, imperativo, advérbios e os textos 1E–F.', mix: { conj: 4, contract: 2, identify: 2, translate: 2, translate2: 2, adverb: 1, grammar: 2, text: 1 }, bank: bankContratos },
-    { id: 'vocab-1ef', group: '1E-F', title: 'Vocabulário 1E–F', mark: 'λέξεις', blurb: 'As 14 palavras do vocabulário de resumo da seção 1E–F, nos dois sentidos.', mix: { gr2pt: 7, pt2gr: 7 }, bank: function () { return bankVocab(secWords('1E-F')); } },
-    { id: 'vocabulario', group: 'rev', title: 'Vocabulário: todas as seções', mark: 'λέξεις', blurb: 'Revisão com o vocabulário de resumo de todas as seções estudadas. Cresce a cada seção nova.', mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: function () { return bankVocab(); } }
+    { id: 'vocab-1ef', home: 'palavras', group: '1E-F', title: 'Vocabulário 1E–F', mark: 'λέξεις', blurb: 'As 14 palavras do vocabulário de resumo da seção 1E–F, nos dois sentidos.', mix: { gr2pt: 7, pt2gr: 7 }, bank: function () { return bankVocab(secWords('1E-F')); } },
+    { id: 'vocab-extras', home: 'palavras', group: 'rev', title: 'Vocabulário: palavras extras', mark: 'λέξεις', blurb: 'Palavras dos exercícios, exemplos e notas das seções 1A–F.', mix: { gr2pt: 8, pt2gr: 8 }, bank: function () { return bankVocab(allWords().filter(function (w) { return w.extra; })); } },
+    { id: 'vocabulario', home: 'palavras', group: 'rev', title: 'Vocabulário: todas as seções', mark: 'λέξεις', blurb: 'Revisão com o vocabulário de resumo de todas as seções estudadas. Cresce a cada seção nova.', mix: { gr2pt: 8, pt2gr: 8, article: 4 }, bank: function () { return bankVocab(); } },
+    { id: 'gram-1ab', group: '1A-B', title: 'Casos e concordância (1A–B)', mark: 'καλός', blurb: 'Só gramática: casos, concordância do adjetivo καλός e identificação de artigo + substantivo.', mix: { grammar: 8, complete: 6, identify: 6 }, bank: bankSecao },
+    { id: 'trad-1ab', group: '1A-B', title: 'Tradução e texto (1A–B)', mark: 'ἐν · πρός', blurb: 'Tradução de frases e compreensão do texto “A fraude do seguro”, partes A e B.', mix: { translate: 6, text: 6 }, bank: bankSecao },
+    { id: 'conj-1cd', group: '1C-D', title: 'Conjugação e imperativo (1C–D)', mark: 'βαίνω', blurb: 'Presente de verbos em -ω, reconhecimento da pessoa, imperativo e proibição com μή.', mix: { conj: 8, identify: 5, translate2: 5 }, bank: bankVerbos },
+    { id: 'trad-1cd', group: '1C-D', title: 'Tradução e texto (1C–D)', mark: 'μή · οὐ', blurb: 'Tradução de frases, gramática de partículas e vocativo, e compreensão do texto 1C–D.', mix: { translate: 8, text: 6, grammar: 6 }, bank: bankVerbos },
+    { id: 'conj-1ef', group: '1E-F', title: 'Contratos: conjugação e contração (1E–F)', mark: 'ὁράω', blurb: 'Conjugação de ὁράω, ποιέω, δηλόω e βοηθέω, regras de contração e identificação de formas.', mix: { conj: 8, contract: 6, identify: 6, translate2: 4 }, bank: bankContratos },
+    { id: 'trad-1ef', group: '1E-F', title: 'Tradução, advérbios e texto (1E–F)', mark: 'καλῶς', blurb: 'Tradução de formas e frases, advérbios em -ως, gramática e compreensão dos textos 1E–F.', mix: { translate: 8, text: 8, adverb: 4, grammar: 4 }, bank: bankContratos },
+    { id: 'gram-rev', group: 'rev', title: 'Revisão: gramática 1A–F', mark: 'ΑΩ', blurb: 'Mistura perguntas de gramática, formas verbais, tradução e texto das três seções.', mix: { grammar: 5, complete: 2, identify: 4, conj: 3, contract: 2, translate: 4, translate2: 2, adverb: 1, text: 3 }, bank: function () { return bankSecao().concat(bankVerbos(), bankContratos()); } }
   ];
   var GROUPS = [['1A-B', 'Seção 1A–B'], ['1C-D', 'Seção 1C–D'], ['1E-F', 'Seção 1E–F'], ['rev', 'Revisão acumulada']];
   QUIZZES.forEach(function (q) { q.n = 0; Object.keys(q.mix).forEach(function (k) { q.n += q.mix[k]; }); });
   var BY_ID = {}; QUIZZES.forEach(function (q) { BY_ID[q.id] = q; });
+  function allWords() { var out = []; SECTIONS.forEach(function (s) { out = out.concat(s.words); }); return out; }
   function secWords(id) { var out = []; SECTIONS.forEach(function (s) { if (s.id === id) s.words.forEach(function (w) { if (!w.extra) out.push(w); }); }); return out; }
 
   /* ---------- montagem de uma rodada ---------- */
@@ -786,7 +803,7 @@ body { margin: 0; }
 
   function setNav(h) {
     var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref', leitura: 'nav-read' };
-    var cur = map[h] || (h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 ? 'nav-read' : 'nav-quizzes');
+    var cur = map[h] || (BY_ID[h] && BY_ID[h].home === 'palavras' ? 'nav-voc' : h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 ? 'nav-read' : 'nav-quizzes');
     ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-read', 'nav-ref'].forEach(function (id) {
       var a = document.getElementById(id);
       if (id === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -804,11 +821,11 @@ body { margin: 0; }
         '</div></div></a>';
     }
     var html = GROUPS.map(function (g) {
-      var list = QUIZZES.filter(function (q) { return q.group === g[0]; });
+      var list = QUIZZES.filter(function (q) { return q.group === g[0] && !q.home; });
       return '<h3 class="grp">' + esc(g[1]) + '</h3><div class="qlist">' + list.map(card).join('') + '</div>';
     }).join('');
     app.innerHTML = '<h2 class="section">Seção 1 · A fraude do seguro</h2>' +
-      '<p class="lede">Quizzes sobre as seções 1A–B, 1C–D e 1E–F do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas.</p>' + html;
+      '<p class="lede">Quizzes de gramática, formas verbais, tradução e texto das seções 1A–B, 1C–D e 1E–F do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas. Os quizzes de vocabulário estão na aba Vocabulário.</p>' + html;
   }
 
   function startQuiz(id) {
@@ -829,7 +846,7 @@ body { margin: 0; }
       return '<button type="button" class="opt" data-i="' + i + '"><span class="key">' + (i + 1) + '</span><span class="txt' + (q.greekOpts ? ' greek' : '') + '">' + esc(o) + '</span><span class="mk"></span></button>';
     }).join('');
     app.innerHTML =
-      '<div class="qbar"><a href="#quizzes">← Quizzes</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span><span>Pergunta ' + (run.idx + 1) + ' de ' + total + '</span></div>' +
+      '<div class="qbar"><a href="#' + (run.quiz.home || 'quizzes') + '">← ' + (run.quiz.home ? 'Vocabulário' : 'Quizzes') + '</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span><span>Pergunta ' + (run.idx + 1) + ' de ' + total + '</span></div>' +
       '<div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="' + total + '" aria-valuenow="' + run.idx + '"><span style="width:' + (run.idx / total * 100) + '%"></span></div>' +
       '<article class="card">' +
       '<p class="tag">' + esc(q.tag) + '</p>' +
@@ -933,12 +950,12 @@ body { margin: 0; }
           '<p class="ans">Resposta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span></p><p>' + esc(q.explain) + '</p>' + analysisHtml(q, it.chosen) + '</div>';
       }).join('') + '</div>';
     }
-    app.innerHTML = '<div class="qbar"><a href="#quizzes">← Quizzes</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span></div>' +
+    app.innerHTML = '<div class="qbar"><a href="#' + (run.quiz.home || 'quizzes') + '">← ' + (run.quiz.home ? 'Vocabulário' : 'Quizzes') + '</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span></div>' +
       '<div class="meter"><span style="width:100%"></span></div>' +
       '<article class="card"><div class="score"><div class="num">' + score + '<small> / ' + total + '</small></div><p>' + pct + '% de acertos · ' + msg + '</p></div>' +
       '<div class="row-actions"><button type="button" class="btn primary" id="again">Nova rodada</button>' +
       (run.missed.length ? '<button type="button" class="btn" id="redo">Refazer só os erros</button>' : '') +
-      '<a class="btn" href="#quizzes" style="text-decoration:none">Voltar aos quizzes</a></div>' + missedHtml + '</article>';
+      '<a class="btn" href="#' + (run.quiz.home || 'quizzes') + '" style="text-decoration:none">' + (run.quiz.home ? 'Voltar ao vocabulário' : 'Voltar aos quizzes') + '</a></div>' + missedHtml + '</article>';
     var quiz = run.quiz;
     document.getElementById('again').addEventListener('click', function () { startQuiz(quiz.id); });
     var redo = document.getElementById('redo');
@@ -1178,9 +1195,18 @@ body { margin: 0; }
 
   function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
 
+  function reviewLinks() {
+    var items = [['vocab-1ab', 'Revisar vocabulário da seção 1A–B'], ['vocab-1cd', 'Revisar vocabulário da seção 1C–D'], ['vocab-1ef', 'Revisar vocabulário da seção 1E–F'], ['vocabulario', 'Revisar todas as seções'], ['vocab-extras', 'Revisar as palavras extras']];
+    return items.map(function (it) {
+      var best = store.get('best:' + it[0]);
+      return '<a class="rvbtn" href="#' + it[0] + '"><span>' + esc(it[1]) + '</span><small>' + (best ? best.score + '/' + best.total : BY_ID[it[0]].n + ' perguntas') + '</small></a>';
+    }).join('');
+  }
+
   function renderVocab() {
     var total = 0; SECTIONS.forEach(function (s) { total += s.words.length; });
     app.innerHTML = '<h2 class="section">Vocabulário</h2>' +
+      '<div class="rvbox"><h3>Revisar vocabulário</h3><p>Escolha uma seção para fazer um quiz com as palavras dela. O resultado é guardado no seu navegador.</p><div class="rvlist">' + reviewLinks() + '</div></div>' +
       '<p class="lede">Lista acumulada, por seção do livro, com pronúncia. Cada seção nova entra aqui conforme você avança. Toque numa palavra para ver a análise: declinação, conjugação e exemplos. Até agora: <b>' + total + '</b> palavras.</p>' +
       '<div class="tools"><input type="search" id="vq" placeholder="Buscar em grego ou em português" aria-label="Buscar palavra">' +
       '<label for="vpr"><input type="checkbox" id="vpr"' + (store.get('showPr') === false ? '' : ' checked') + '> Mostrar pronúncia</label></div>' +
