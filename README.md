@@ -12,10 +12,12 @@ Por enquanto cobre as **seções 1A–B**, **1C–D** e **1E–F** ("A fraude do
 
 Além dos quizzes, o app tem:
 
+- **Explicação dos erros**: ao errar, o quiz mostra o que a sua resposta significa (pessoa, caso, número) e a análise da resposta certa.
 - **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas de artigo, καλός, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
 - **Vocabulário**: lista acumulada por seção do livro, com pronúncia e busca. Cada palavra tem uma página de análise (declinação, conjugação ou classe, exemplos e links para dicionários).
 - **Pronúncia**: guia do alfabeto, ditongos, espíritos e acentos (pronúncia reconstruída do grego ático, como no livro).
+- **Explicação dos erros**: ao errar, o quiz mostra o que a sua resposta significa (pessoa, caso, número) e a análise da resposta certa.
 - **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas do artigo e de καλός.
 

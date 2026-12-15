@@ -104,6 +104,8 @@ h2.section { margin: 0 0 4px; font-size: 1.15rem; }
 .fb.bad { background: var(--bad-soft); }
 .fb strong { display: block; margin-bottom: 2px; }
 .fb .greek { font-size: 1.15rem; }
+.fb .why, .miss .why { margin-top: 8px; font-size: 0.92rem; color: var(--ink); }
+.miss .why { color: var(--muted); }
 .actions { display: flex; justify-content: flex-end; margin-top: 16px; }
 .btn { border: 1.5px solid var(--accent); background: transparent; color: var(--accent); border-radius: 10px; padding: 10px 18px; font-weight: 600; }
 .btn.primary { background: var(--accent); color: var(--on-accent); }
@@ -796,9 +798,53 @@ body { margin: 0; }
     var i = parseInt(e.currentTarget.getAttribute('data-i'), 10);
     answer(i);
   }
+
+  /* ---------- explicação dos erros: análise das formas ---------- */
+  var GL = null;
+  function glossIndex() {
+    if (GL) return GL;
+    GL = { forms: {}, voc: {}, pt: {} };
+    var CASES = ['nominativo', 'acusativo', 'genitivo', 'dativo', 'vocativo'];
+    function add(f, label) {
+      if (!f || typeof f !== 'string') return;
+      [f, f.replace('(ν)', ''), f.replace('(ν)', 'ν')].forEach(function (k) {
+        var a = GL.forms[k] = GL.forms[k] || [];
+        if (a.indexOf(label) < 0) a.push(label);
+      });
+    }
+    Object.keys(AN).forEach(function (id) {
+      var e = AN[id];
+      if (e.kind === 'verb' && e.rows) e.rows.forEach(function (r, i) { add(r[1], (i < 6 ? PERS_LONG[i].replace(/ \(.*\)$/, '') : r[0]) + ' de ' + e.look + ' (“' + r[2] + '”)'); });
+      if (e.kind === 'noun' && e.sg) {
+        e.sg.forEach(function (f, i) { add(f, CASES[i] + ' singular de ' + e.look); });
+        (e.pl || []).forEach(function (f, i) { add(f, CASES[i] + ' plural de ' + e.look); });
+      }
+    });
+    ['sg', 'pl'].forEach(function (n) { ['m', 'f', 'n'].forEach(function (g) { ['nom', 'acc', 'gen', 'dat'].forEach(function (c) { add(ART[n][g][c], 'artigo definido, ' + GEN[g] + ', ' + CASE[c] + ' ' + NUM[n]); }); }); });
+    SECTIONS.forEach(function (s) { s.words.forEach(function (w) { GL.voc[w.g.replace(/;$/, '')] = w.pt; if (!GL.pt[w.pt]) GL.pt[w.pt] = w.g; }); });
+    return GL;
+  }
+  function gloss(s) {
+    if (!s) return '';
+    var g = glossIndex(), t = String(s).replace(/[.,·;?!]+$/, '').trim(), parts = [];
+    if (g.forms[t]) parts.push(g.forms[t].slice(0, 3).join(' ou '));
+    if (g.voc[t]) parts.push('palavra do vocabulário: “' + g.voc[t] + '”');
+    if (g.pt[s]) parts.push('é a tradução de ' + g.pt[s]);
+    return parts.join('; ');
+  }
+  function gk(t) { return /[Ͱ-Ͽἀ-῿]/.test(t) ? '<span class="greek">' + esc(t) + '</span>' : esc(t); }
+  function analysisHtml(q, chosen) {
+    var out = [], c;
+    if (chosen != null && chosen !== q.correct && (c = gloss(chosen))) out.push('<div class="why"><b>Você marcou</b> ' + gk(chosen) + ': ' + esc(c) + '.</div>');
+    if ((c = gloss(q.correct))) out.push('<div class="why"><b>Correta</b> ' + gk(q.correct) + ': ' + esc(c) + '.</div>');
+    if (q.greek && !q.greekBlank && !/\s/.test(q.greek.trim()) && (c = gloss(q.greek))) out.push('<div class="why"><b>Forma do enunciado</b> ' + gk(q.greek) + ': ' + esc(c) + '.</div>');
+    return out.join('');
+  }
+
   function answer(i) {
     var it = run.items[run.idx], q = it.q, ok = i === it.ci;
     run.answered = true;
+    it.chosen = it.options[i];
     var btns = app.querySelectorAll('.opt');
     for (var k = 0; k < btns.length; k++) {
       btns[k].disabled = true;
@@ -808,7 +854,7 @@ body { margin: 0; }
     }
     if (ok) run.score++; else run.missed.push(it);
     var fb = document.getElementById('fb');
-    fb.innerHTML = '<div class="fb ' + (ok ? 'good' : 'bad') + '"><strong>' + (ok ? '✓ Correto.' : '✗ Resposta correta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span>') + '</strong>' + esc(q.explain) + '</div>';
+    fb.innerHTML = '<div class="fb ' + (ok ? 'good' : 'bad') + '"><strong>' + (ok ? '✓ Correto.' : '✗ Resposta correta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span>') + '</strong>' + esc(q.explain) + analysisHtml(q, it.options[i]) + '</div>';
     var next = document.getElementById('next');
     next.textContent = run.idx + 1 < run.items.length ? 'Próxima →' : 'Ver resultado';
     next.hidden = false;
@@ -832,7 +878,7 @@ body { margin: 0; }
         var q = it.q;
         return '<div class="miss"><p class="q">' + esc(q.prompt) + '</p>' +
           (q.greek ? '<p class="big">' + (q.greekBlank ? blanks(q.greek) : esc(q.greek)) + '</p>' : '') +
-          '<p class="ans">Resposta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span></p><p>' + esc(q.explain) + '</p></div>';
+          '<p class="ans">Resposta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span></p><p>' + esc(q.explain) + '</p>' + analysisHtml(q, it.chosen) + '</div>';
       }).join('') + '</div>';
     }
     app.innerHTML = '<div class="qbar"><a href="#quizzes">← Quizzes</a><span>' + esc(run.quiz.title) + (run.review ? ' · revisão' : '') + '</span></div>' +
