@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grego Ático</title>
+<meta name="description" content="Companheiro de estudo de grego ático para o livro Reading Greek: quizzes, vocabulário com pronúncia, análise de palavras, leitura e referência gramatical.">
+<meta name="theme-color" content="#10252E">
 <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
@@ -192,6 +194,14 @@ tr.hl th, tr.hl td { background: var(--accent-soft); font-weight: 600; }
   .qbar > span:first-of-type { display: none; }
   .card { padding: 16px; }
 }
+@media (max-width: 480px) {
+  table { min-width: 300px; }
+  th, td { padding: 7px 6px; }
+  th { font-size: 0.7rem; letter-spacing: 0.03em; }
+  td.g { font-size: 1.1rem; }
+}
+.reset { margin: 28px 0 8px; text-align: center; }
+.reset .btn { font-size: 0.85rem; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 html { color-scheme: light; }
 body { margin: 0; }
@@ -313,7 +323,7 @@ body { margin: 0; }
         { g: 'δέ', pr: 'DE', pt: 'e, mas', cls: 'conjunção', grp: 'conj' },
         { g: 'δεῦρο', pr: 'DEU-ro', pt: 'para cá, aqui', cls: 'advérbio' },
         { g: 'ἐγώ', pr: 'e-GÓ', pt: 'eu (às vezes enfático)', cls: 'pronome', grp: 'ego' },
-        { g: 'ἔπειτα', pr: 'E-pê-ta', pt: 'então, em seguida', cls: 'advérbio' },
+        { g: 'ἔπειτα', pr: 'E-pê-ta', pt: 'então, em seguida', cls: 'advérbio', grp: 'then' },
         { g: 'καί', pr: 'KAI', pt: 'e, também', cls: 'conjunção', grp: 'conj' },
         { g: 'καλός -ή -όν', pr: 'ka-LOS, ka-LÉ, ka-LON', pt: 'belo, bonito; bom', cls: 'adjetivo' },
         { g: 'ὁ ναύτης', pr: 'ho NAU-tés', pt: 'o marinheiro', cls: 'subst. m.', w: 'ναύτης', art: 'ὁ' },
@@ -322,7 +332,7 @@ body { margin: 0; }
         { g: 'ὁ Παρθενών', pr: 'ho par-the-NÓN', pt: 'o Partenon', cls: 'subst. m.', w: 'Παρθενών', art: 'ὁ' },
         { g: 'τὸ πλοῖον', pr: 'to PLOI-on', pt: 'o navio, a embarcação', cls: 'subst. n.', w: 'πλοῖον', art: 'τό' },
         { g: 'ὁ ῥαψῳδός', pr: 'ho rha-psó-DOS', pt: 'o rapsodo', cls: 'subst. m.', w: 'ῥαψῳδός', art: 'ὁ' },
-        { g: 'σύ', pr: 'SÜ', pt: 'tu, você (singular)', cls: 'pronome' },
+        { g: 'σύ', pr: 'SÜ', pt: 'tu, você (singular)', cls: 'pronome', grp: 'you' },
         { g: 'τε … καί …', pr: 'te … KAI', pt: 'e … e; tanto … quanto', cls: 'conjunção', grp: 'conj' },
         { g: 'τίς;', pr: 'TIS', pt: 'o quê? quem?', cls: 'pronome', grp: 'q' },
         { g: 'ὦ', pr: 'Ó', pt: 'ó (ao dirigir-se a alguém)', cls: 'interjeição' },
@@ -332,7 +342,7 @@ body { margin: 0; }
         { g: 'βαίνει', pr: 'BAI-nê', pt: 'ele/ela vai', cls: 'verbo', extra: true },
         { g: 'ὁρῶσι(ν)', pr: 'ho-RÓ-si(n)', pt: '(eles) veem', cls: 'verbo', extra: true },
         { g: 'ἐν', pr: 'en', pt: 'em (+ dativo)', cls: 'preposição', extra: true },
-        { g: 'πρός', pr: 'PROS', pt: 'em direção a (+ acusativo)', cls: 'preposição', extra: true },
+        { g: 'πρός', pr: 'PROS', pt: 'em direção a (+ acusativo)', cls: 'preposição', extra: true, grp: 'to' },
         { g: 'ὁ Ἡγέστρατος', pr: 'ho hé-GES-tra-tos', pt: 'Hegéstrato (personagem)', cls: 'nome próprio m.', extra: true },
         { g: 'ὁ Δικαιόπολις', pr: 'ho di-kai-O-po-lis', pt: 'Diceópolis (personagem)', cls: 'nome próprio m.', extra: true },
         { g: 'ὁ Ζηνόθεμις', pr: 'ho zdé-NO-the-mis', pt: 'Zenótemis (personagem)', cls: 'nome próprio m.', extra: true },
@@ -345,7 +355,7 @@ body { margin: 0; }
         { g: 'φροντίζω', pr: 'phron-TI-zdó', pt: 'preocupar-se', cls: 'verbo', extra: true },
         { g: 'τὸ ἔργον', pr: 'to ER-gon', pt: 'a obra, o trabalho', cls: 'subst. n.', extra: true },
         { g: 'ἡ βοή', pr: 'hé bo-É', pt: 'o grito', cls: 'subst. f.', extra: true },
-        { g: 'ὁ ἄνθρωπος', pr: 'ho AN-thró-pos', pt: 'o ser humano, o homem', cls: 'subst. m.', extra: true },
+        { g: 'ὁ ἄνθρωπος', pr: 'ho AN-thró-pos', pt: 'o ser humano, o homem', cls: 'subst. m.', extra: true, grp: 'man' },
         { g: 'ἡ πόλις', pr: 'hé PO-lis', pt: 'a cidade', cls: 'subst. f.', extra: true },
         { g: 'ὁ βασιλεύς', pr: 'ho ba-si-LEUS', pt: 'o rei', cls: 'subst. m.', extra: true },
         { g: 'ὁ γέρων', pr: 'ho GE-rón', pt: 'o velho', cls: 'subst. m.', extra: true },
@@ -363,7 +373,7 @@ body { margin: 0; }
         { g: 'τὸ κρανίον', pr: 'to kra-NI-on', pt: 'o crânio', cls: 'subst. n.', extra: true },
         { g: 'ὁ ὀφθαλμός', pr: 'ho oph-thal-MOS', pt: 'o olho', cls: 'subst. m.', extra: true },
         { g: 'ἡ τραγῳδία', pr: 'hé tra-gó-DI-a', pt: 'a tragédia', cls: 'subst. f.', extra: true },
-        { g: 'εἰς', pr: 'ês', pt: 'para, em direção a, dentro de (+ acusativo)', cls: 'preposição', extra: true },
+        { g: 'εἰς', pr: 'ês', pt: 'para, em direção a, dentro de (+ acusativo)', cls: 'preposição', extra: true, grp: 'to' },
         { g: 'ἐξαίφνης', pr: 'ek-SAIPH-nés', pt: 'de repente', cls: 'advérbio', extra: true },
         { g: 'τέλος', pr: 'TE-los', pt: 'por fim, finalmente', cls: 'advérbio', extra: true },
         { g: 'πλέω', pr: 'PLE-ó', pt: 'navegar', cls: 'verbo (ε-contrato parcial)', extra: true },
@@ -373,7 +383,7 @@ body { margin: 0; }
         { g: 'λέγω', pr: 'LE-gó', pt: 'dizer, falar', cls: 'verbo', extra: true },
         { g: 'μὰ Δία', pr: 'ma DI-a', pt: 'por Zeus!', cls: 'juramento', extra: true },
         { g: 'ναί', pr: 'nai', pt: 'sim', cls: 'partícula', extra: true },
-        { g: 'νῦν', pr: 'NÜN', pt: 'agora', cls: 'advérbio', extra: true }
+        { g: 'νῦν', pr: 'NÜN', pt: 'agora', cls: 'advérbio', extra: true, grp: 'now' }
       ]
     },
     {
@@ -393,7 +403,7 @@ body { margin: 0; }
         { g: 'μή', pr: 'MÉ', pt: 'não! (nega o imperativo)', cls: 'partícula', grp: 'neg' },
         { g: 'οὐ, οὐκ, οὐχ', pr: 'U, UK, UKH', pt: 'não', cls: 'partícula', grp: 'neg' },
         { g: 'οὐδέν', pr: 'u-DEN', pt: 'nada', cls: 'pronome' },
-        { g: 'οὖν', pr: 'UN', pt: 'então, portanto, de fato', cls: 'partícula' },
+        { g: 'οὖν', pr: 'UN', pt: 'então, portanto, de fato', cls: 'partícula', grp: 'then' },
         { g: 'τί;', pr: 'TI', pt: 'o quê?', cls: 'pronome', grp: 'q' },
         { g: 'ὑμεῖς', pr: 'hü-MÊS', pt: 'vós, vocês (plural)', cls: 'pronome' },
         { g: 'φεύγω', pr: 'PHEU-gó', pt: 'fugir', cls: 'verbo' },
@@ -409,11 +419,11 @@ body { margin: 0; }
         { g: 'ὁ Ποσειδῶν', pr: 'ho po-sê-DÓN', pt: 'Posídon', cls: 'nome próprio m.', extra: true },
         { g: 'τί μήν;', pr: 'ti MÉN', pt: 'e daí?', cls: 'locução', extra: true },
         { g: 'καταδύω', pr: 'ka-ta-DÜ-ó', pt: 'afundar', cls: 'verbo', extra: true },
-        { g: 'ἐκ / ἐξ', pr: 'ek / eks', pt: 'de, proveniente de (+ genitivo)', cls: 'preposição', extra: true },
-        { g: 'ἐμαυτόν', pr: 'e-mau-TON', pt: 'eu mesmo, me', cls: 'pronome reflexivo', extra: true },
+        { g: 'ἐκ / ἐξ', pr: 'ek / eks', pt: 'de, proveniente de (+ genitivo)', cls: 'preposição', extra: true, grp: 'from' },
+        { g: 'ἐμαυτόν', pr: 'e-mau-TON', pt: 'eu mesmo, me', cls: 'pronome reflexivo', extra: true, grp: 'me' },
         { g: 'κάτω', pr: 'KA-tó', pt: 'embaixo', cls: 'advérbio', extra: true },
         { g: 'λαμβάνω', pr: 'lam-BA-nó', pt: 'pegar, tomar', cls: 'verbo', extra: true },
-        { g: 'οὗτος', pr: 'HU-tos', pt: 'ei, tu!; este', cls: 'pronome demonstrativo', extra: true },
+        { g: 'οὗτος', pr: 'HU-tos', pt: 'ei, tu!; este', cls: 'pronome demonstrativo', extra: true, grp: 'you' },
         { g: 'ὁ πέλεκυς', pr: 'ho PE-le-küs', pt: 'o machado', cls: 'subst. m.', extra: true },
         { g: 'ῥίπτω', pr: 'RHIP-tó', pt: 'lançar, atirar', cls: 'verbo', extra: true },
         { g: 'οὐδέ', pr: 'u-DE', pt: 'nem, e não', cls: 'conjunção', extra: true },
@@ -451,14 +461,14 @@ body { margin: 0; }
         { g: 'ἄγε', pr: 'A-ge', pt: 'vai! vamos!', cls: 'imperativo', extra: true },
         { g: 'ἀναβαίνω', pr: 'a-na-BAI-nó', pt: 'subir', cls: 'verbo', extra: true },
         { g: 'ἄνω', pr: 'A-nó', pt: 'em cima, para cima', cls: 'advérbio', extra: true },
-        { g: 'δή', pr: 'dé', pt: 'então; agora (ênfase)', cls: 'partícula', extra: true },
-        { g: 'ἤδη', pr: 'É-dé', pt: 'já, agora', cls: 'advérbio', extra: true },
-        { g: 'με', pr: 'me', pt: 'me', cls: 'pronome enclítico', extra: true },
-        { g: 'ὁ ἀνήρ', pr: 'ho a-NÉR', pt: 'o homem (varão)', cls: 'subst. m.', extra: true },
+        { g: 'δή', pr: 'dé', pt: 'então; agora (ênfase)', cls: 'partícula', extra: true, grp: 'now then' },
+        { g: 'ἤδη', pr: 'É-dé', pt: 'já, agora', cls: 'advérbio', extra: true, grp: 'now' },
+        { g: 'με', pr: 'me', pt: 'me', cls: 'pronome enclítico', extra: true, grp: 'me' },
+        { g: 'ὁ ἀνήρ', pr: 'ho a-NÉR', pt: 'o homem (varão)', cls: 'subst. m.', extra: true, grp: 'man' },
         { g: 'ὁ λέμβος', pr: 'ho LEM-bos', pt: 'o barco salva-vidas', cls: 'subst. m.', extra: true },
         { g: 'ἡ θάλαττα', pr: 'hé THA-lat-ta', pt: 'o mar', cls: 'subst. f.', extra: true },
         { g: 'σῴζω', pr: 'SÓ-zdó', pt: 'salvar', cls: 'verbo', extra: true },
-        { g: 'ἀπό', pr: 'a-PO', pt: 'de, longe de (+ genitivo)', cls: 'preposição', extra: true },
+        { g: 'ἀπό', pr: 'a-PO', pt: 'de, longe de (+ genitivo)', cls: 'preposição', extra: true, grp: 'from' },
         { g: 'ἀποθνῄσκω', pr: 'a-po-THNÉ-skó', pt: 'morrer', cls: 'verbo', extra: true },
         { g: 'ἀπολύω', pr: 'a-po-LÜ-ó', pt: 'soltar', cls: 'verbo', extra: true },
         { g: 'ἀποχωρέω', pr: 'a-po-khó-RE-ó', pt: 'afastar-se', cls: 'verbo (ε-contrato)', extra: true },
@@ -576,11 +586,16 @@ body { margin: 0; }
     ];
   }
 
+  function sharesGrp(a, b) {
+    if (!a.grp || !b.grp) return false;
+    var B = b.grp.split(' ');
+    return a.grp.split(' ').some(function (t) { return B.indexOf(t) >= 0; });
+  }
   function bankVocab(list) {
     list = list || VOC;
     var out = [];
     list.forEach(function (w) {
-      var others = list.filter(function (x) { return x !== w && !(w.grp && x.grp === w.grp); });
+      var others = list.filter(function (x) { return x !== w && !sharesGrp(w, x); });
       out.push({ kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
       out.push({ kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
       if (w.w) {
@@ -1232,7 +1247,7 @@ body { margin: 0; }
     function paint() {
       var q = norm(vq.value.trim()), html = '';
       SECTIONS.forEach(function (sec, si) {
-        var ws = sec.words.filter(function (w) { return !q || norm(w.g).indexOf(q) >= 0 || norm(w.pt).indexOf(q) >= 0 || norm(w.pr).indexOf(q) >= 0; });
+        var ws = sec.words.filter(function (w) { return !q || norm(w.g).indexOf(q) >= 0 || norm(w.pt).indexOf(q) >= 0 || norm(w.pr).indexOf(q) >= 0 || String(IDS[w.g] || '').indexOf(q) >= 0; });
         if (!ws.length) return;
         html += '<details class="sec"' + ((q || si === SECTIONS.length - 1) ? ' open' : '') + '><summary><span>' + esc(sec.title) + '</span><span class="n">' + ws.length + ' palavras</span></summary><div class="words">' + ws.map(row).join('') + '</div></details>';
       });
@@ -1841,8 +1856,49 @@ body { margin: 0; }
     else if (h === 'leitura') renderReadList();
     else if (h.indexOf('l-') === 0) renderRead(h.slice(2));
     else if (h === 'referencia') renderRef();
-    else renderHome();
+    else { renderHome(); addReset(); }
+    var hd = app.querySelector('h2');
+    document.title = (hd && hd.textContent ? hd.textContent.replace(/\s+/g, ' ').trim() + ' · ' : '') + 'Grego Ático';
     if (!BY_ID[h]) window.scrollTo(0, 0);
+  }
+  function addReset() {
+    var any = QUIZZES.some(function (q) { return store.get('best:' + q.id); });
+    if (!any) return;
+    var p = document.createElement('p'); p.className = 'reset';
+    p.innerHTML = '<button type="button" class="btn" id="reset">Apagar resultados salvos</button>';
+    app.appendChild(p);
+    var b = document.getElementById('reset'), armed = false;
+    b.addEventListener('click', function () {
+      if (!armed) { armed = true; b.textContent = 'Tem certeza? Toque de novo para apagar'; return; }
+      QUIZZES.forEach(function (q) { try { localStorage.removeItem('grego:best:' + q.id); } catch (e) {} });
+      route();
+    });
+  }
+  /* marca o trecho grego com lang="grc" (leitores de tela, hifenização e fontes) */
+  var GREEK_RUN = /[\u0370-\u03FF\u1F00-\u1FFF]+(?:[ \u00A0,.;·’“”?!-]+[\u0370-\u03FF\u1F00-\u1FFF]+)*/g, markQueued = false;
+  function markGreek() {
+    markQueued = false;
+    var w = document.createTreeWalker(app, NodeFilter.SHOW_TEXT, null), nodes = [], n;
+    while ((n = w.nextNode())) {
+      var pe = n.parentElement;
+      if (!pe || pe.closest('[lang="grc"],script,style,textarea,input')) continue;
+      GREEK_RUN.lastIndex = 0;
+      if (GREEK_RUN.test(n.nodeValue)) nodes.push(n);
+    }
+    nodes.forEach(function (t) {
+      var txt = t.nodeValue, frag = document.createDocumentFragment(), last = 0, m;
+      GREEK_RUN.lastIndex = 0;
+      while ((m = GREEK_RUN.exec(txt))) {
+        if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
+        var sp = document.createElement('span'); sp.lang = 'grc'; sp.textContent = m[0]; frag.appendChild(sp);
+        last = m.index + m[0].length;
+      }
+      if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
+      t.parentNode.replaceChild(frag, t);
+    });
+  }
+  if (window.MutationObserver) {
+    new MutationObserver(function () { if (!markQueued) { markQueued = true; requestAnimationFrame(markGreek); } }).observe(app, { childList: true, subtree: true });
   }
   window.addEventListener('hashchange', route);
   document.addEventListener('click', function (e) {
@@ -1860,5 +1916,6 @@ body { margin: 0; }
   route();
 })();
 </script>
+<script>if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
 </body>
 </html>

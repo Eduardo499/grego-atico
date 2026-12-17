@@ -17,6 +17,8 @@ Além dos quizzes, o app tem:
 - **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas de artigo, καλός, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
 - **Vocabulário**: lista acumulada por seção do livro, com pronúncia e busca. Além das listas oficiais, traz palavras extras dos exercícios, exemplos, notas e do vocabulário corrente do volume de texto, de 1A–F (marcadas "texto ou exercício"). Cada palavra tem uma página de análise (declinação, conjugação ou classe, exemplos e links para dicionários).
+- **Uso offline**: depois da primeira visita, o app abre sem internet (service worker em `sw.js`); a fonte Gentium só aparece offline se já tiver sido carregada uma vez.
+- **Outros recursos**: busca do vocabulário também por transliteração (ex.: `anthropos`), trechos gregos marcados com `lang="grc"` e botão para apagar os resultados salvos.
 - **Pronúncia**: guia do alfabeto, ditongos, espíritos e acentos (pronúncia reconstruída do grego ático, como no livro).
 - **Explicação dos erros**: ao errar, o quiz mostra o que a sua resposta significa (pessoa, caso, número) e a análise da resposta certa.
 - **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
