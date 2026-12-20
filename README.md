@@ -8,7 +8,7 @@ Por enquanto cobre as **seções 1A–B**, **1C–D** e **1E–F** ("A fraude do
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos).
 - **Seção 1C–D**: conjugação de verbos em -ω, imperativo, vocativo, partículas.
 - **Seção 1E–F**: verbos contratos (ὁράω, ποιέω, δηλόω, βοηθέω), regras de contração, imperativo e advérbios.
-- **Quizzes por seção**: gramática, conjugação e tradução para 1A–B, 1C–D e 1E–F, mais uma revisão geral de gramática 1A–F.
+- **Quizzes por seção**: cada seção tem um quiz de **gramática** (sem tradução), um de **conjugação** (1C–D e 1E–F) e um de **tradução**, e há revisões acumuladas de cada área. As perguntas vêm de um banco classificado (`dados/perguntas.json`, resumo em `dados/PERGUNTAS.md`) por seção, área e tópico; cada rodada sorteia perguntas revezando os tópicos.
 - **Revisão de vocabulário** (na aba Vocabulário): um quiz por seção, um com todas as seções e um com as palavras extras.
 
 Além dos quizzes, o app tem:
@@ -39,3 +39,13 @@ Material de estudo não oficial, sem vínculo com os autores ou editores de *Rea
 ## Licença
 
 Código sob licença MIT (veja `LICENSE`).
+
+## Banco de perguntas
+
+`dados/perguntas.json` guarda todas as perguntas (seção, área, tópico, enunciado, alternativas e explicação). Para alterar uma pergunta, edite o JSON e rode:
+
+```
+python3 tools/embutir_perguntas.py dados/perguntas.json index.html
+```
+
+O quiz de vocabulário por palavra continua gerado a partir da lista da aba Vocabulário.

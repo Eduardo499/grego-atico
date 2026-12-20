@@ -1,0 +1,6045 @@
+[
+ {
+  "id": "q001",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "acentuação",
+  "tag": "Acentos",
+  "prompt": "Por que aparece τὸ πλοῖον no texto, mas τό na tabela do artigo?",
+  "correct": "O acento agudo na última sílaba vira grave quando outra palavra vem em seguida",
+  "wrong": [
+   "τὸ é dativo e τό é nominativo",
+   "τὸ é plural",
+   "São dois artigos diferentes"
+  ],
+  "explain": "A tabela mostra a palavra isolada, por isso volta o acento agudo."
+ },
+ {
+  "id": "q002",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, nominativo, singular?",
+  "correct": "ὁ",
+  "wrong": [
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ὁ = masculino · nominativo · singular."
+ },
+ {
+  "id": "q003",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, acusativo, singular?",
+  "correct": "τόν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τόν = masculino · acusativo · singular."
+ },
+ {
+  "id": "q004",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, genitivo, singular?",
+  "correct": "τοῦ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τοῦ = masculino ou neutro · genitivo · singular."
+ },
+ {
+  "id": "q005",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, dativo, singular?",
+  "correct": "τῷ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῷ = masculino ou neutro · dativo · singular."
+ },
+ {
+  "id": "q006",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, nominativo, singular?",
+  "correct": "ἡ",
+  "wrong": [
+   "ὁ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἡ = feminino · nominativo · singular."
+ },
+ {
+  "id": "q007",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, acusativo, singular?",
+  "correct": "τήν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τήν = feminino · acusativo · singular."
+ },
+ {
+  "id": "q008",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, genitivo, singular?",
+  "correct": "τῆς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῆς = feminino · genitivo · singular."
+ },
+ {
+  "id": "q009",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, dativo, singular?",
+  "correct": "τῇ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῇ = feminino · dativo · singular."
+ },
+ {
+  "id": "q010",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, nominativo, singular?",
+  "correct": "τό",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τό = neutro · nominativo ou acusativo · singular."
+ },
+ {
+  "id": "q011",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, acusativo, singular?",
+  "correct": "τό",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τό = neutro · nominativo ou acusativo · singular."
+ },
+ {
+  "id": "q012",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, genitivo, singular?",
+  "correct": "τοῦ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τοῦ = masculino ou neutro · genitivo · singular."
+ },
+ {
+  "id": "q013",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, dativo, singular?",
+  "correct": "τῷ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῷ = masculino ou neutro · dativo · singular."
+ },
+ {
+  "id": "q014",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, nominativo, plural?",
+  "correct": "οἱ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "οἱ = masculino · nominativo · plural."
+ },
+ {
+  "id": "q015",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, acusativo, plural?",
+  "correct": "τούς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τούς = masculino · acusativo · plural."
+ },
+ {
+  "id": "q016",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, genitivo, plural?",
+  "correct": "τῶν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῶν = genitivo · plural (qualquer gênero)."
+ },
+ {
+  "id": "q017",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido masculino, dativo, plural?",
+  "correct": "τοῖς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τοῖς = masculino ou neutro · dativo · plural."
+ },
+ {
+  "id": "q018",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, nominativo, plural?",
+  "correct": "αἱ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "αἱ = feminino · nominativo · plural."
+ },
+ {
+  "id": "q019",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, acusativo, plural?",
+  "correct": "τάς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τάς = feminino · acusativo · plural."
+ },
+ {
+  "id": "q020",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, genitivo, plural?",
+  "correct": "τῶν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῶν = genitivo · plural (qualquer gênero)."
+ },
+ {
+  "id": "q021",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido feminino, dativo, plural?",
+  "correct": "ταῖς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ταῖς = feminino · dativo · plural."
+ },
+ {
+  "id": "q022",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, nominativo, plural?",
+  "correct": "τά",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τά = neutro · nominativo ou acusativo · plural."
+ },
+ {
+  "id": "q023",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, acusativo, plural?",
+  "correct": "τά",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τά = neutro · nominativo ou acusativo · plural."
+ },
+ {
+  "id": "q024",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, genitivo, plural?",
+  "correct": "τῶν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τῶν = genitivo · plural (qualquer gênero)."
+ },
+ {
+  "id": "q025",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Qual é a forma?",
+  "prompt": "Qual é o artigo definido neutro, dativo, plural?",
+  "correct": "τοῖς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "τοῖς = masculino ou neutro · dativo · plural."
+ },
+ {
+  "id": "q026",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "ὁ",
+  "correct": "masculino · nominativo · singular",
+  "wrong": [
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "ὁ = masculino · nominativo · singular."
+ },
+ {
+  "id": "q027",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "ἡ",
+  "correct": "feminino · nominativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "ἡ = feminino · nominativo · singular."
+ },
+ {
+  "id": "q028",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τό",
+  "correct": "neutro · nominativo ou acusativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τό = neutro · nominativo ou acusativo · singular."
+ },
+ {
+  "id": "q029",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τόν",
+  "correct": "masculino · acusativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τόν = masculino · acusativo · singular."
+ },
+ {
+  "id": "q030",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τήν",
+  "correct": "feminino · acusativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τήν = feminino · acusativo · singular."
+ },
+ {
+  "id": "q031",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τοῦ",
+  "correct": "masculino ou neutro · genitivo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τοῦ = masculino ou neutro · genitivo · singular."
+ },
+ {
+  "id": "q032",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τῆς",
+  "correct": "feminino · genitivo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τῆς = feminino · genitivo · singular."
+ },
+ {
+  "id": "q033",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τῷ",
+  "correct": "masculino ou neutro · dativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τῷ = masculino ou neutro · dativo · singular."
+ },
+ {
+  "id": "q034",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τῇ",
+  "correct": "feminino · dativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τῇ = feminino · dativo · singular."
+ },
+ {
+  "id": "q035",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "οἱ",
+  "correct": "masculino · nominativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "οἱ = masculino · nominativo · plural."
+ },
+ {
+  "id": "q036",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "αἱ",
+  "correct": "feminino · nominativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "αἱ = feminino · nominativo · plural."
+ },
+ {
+  "id": "q037",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τά",
+  "correct": "neutro · nominativo ou acusativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τά = neutro · nominativo ou acusativo · plural."
+ },
+ {
+  "id": "q038",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τούς",
+  "correct": "masculino · acusativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τούς = masculino · acusativo · plural."
+ },
+ {
+  "id": "q039",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τάς",
+  "correct": "feminino · acusativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τάς = feminino · acusativo · plural."
+ },
+ {
+  "id": "q040",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τῶν",
+  "correct": "genitivo · plural (qualquer gênero)",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τῶν = genitivo · plural (qualquer gênero)."
+ },
+ {
+  "id": "q041",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "τοῖς",
+  "correct": "masculino ou neutro · dativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τοῖς = masculino ou neutro · dativo · plural."
+ },
+ {
+  "id": "q042",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma do artigo é esta?",
+  "greek": "ταῖς",
+  "correct": "feminino · dativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural"
+  ],
+  "explain": "ταῖς = feminino · dativo · plural."
+ },
+ {
+  "id": "q043",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "___ ῥαψῳδὸς βαίνει.",
+  "greekBlank": true,
+  "correct": "ὁ",
+  "wrong": [
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ῥαψῳδός é masculino, nominativo, singular (sujeito): ὁ."
+ },
+ {
+  "id": "q044",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "οἱ ναῦται ὁρῶσι ___ γῆν.",
+  "greekBlank": true,
+  "correct": "τήν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "γῆ é feminino; como objeto (acusativo singular) leva τήν."
+ },
+ {
+  "id": "q045",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "οἱ ναῦται ὁρῶσι τὴν γῆν καὶ ___ ῥαψῳδόν.",
+  "greekBlank": true,
+  "correct": "τόν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ῥαψῳδόν é masculino, acusativo, singular (objeto): τόν."
+ },
+ {
+  "id": "q046",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "___ ναῦται ὁρῶσι τὴν γῆν.",
+  "greekBlank": true,
+  "correct": "οἱ",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ναῦται é masculino, nominativo, plural (sujeito): οἱ."
+ },
+ {
+  "id": "q047",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "___ γυνὴ πείθει τὸν ἄνθρωπον.",
+  "greekBlank": true,
+  "correct": "ἡ",
+  "wrong": [
+   "ὁ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "γυνή é feminino, nominativo, singular (sujeito): ἡ."
+ },
+ {
+  "id": "q048",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "ἡ γυνὴ πείθει ___ ἄνθρωπον.",
+  "greekBlank": true,
+  "correct": "τόν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἄνθρωπον é masculino, acusativo, singular (objeto): τόν."
+ },
+ {
+  "id": "q049",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "τὴν γυναῖκα πείθει ___ ἄνθρωπος.",
+  "greekBlank": true,
+  "correct": "ὁ",
+  "wrong": [
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "Aqui ἄνθρωπος é o sujeito (nominativo masculino singular): ὁ."
+ },
+ {
+  "id": "q050",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "ἆρα ἀκούεις καὶ σὺ ___ ψόφον;",
+  "greekBlank": true,
+  "correct": "τόν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ψόφον é masculino, acusativo, singular (objeto): τόν."
+ },
+ {
+  "id": "q051",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "ποῦ ἐστιν ___ ἀκρόπολις;",
+  "greekBlank": true,
+  "correct": "ἡ",
+  "wrong": [
+   "ὁ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκρόπολις é feminino, nominativo, singular: ἡ."
+ },
+ {
+  "id": "q052",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "ὁ Ἡγέστρατος ὁρᾷ ___ Ζηνόθεμιν.",
+  "greekBlank": true,
+  "correct": "τόν",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "Ζηνόθεμιν é o objeto (acusativo masculino singular): τόν."
+ },
+ {
+  "id": "q053",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "ὁ Ζηνόθεμις διώκει ___ ναύτας.",
+  "greekBlank": true,
+  "correct": "τούς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ναύτας é masculino, acusativo, plural (objeto): τούς."
+ },
+ {
+  "id": "q054",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "οἱ ναῦται εἰσβαίνουσιν εἰς ___ πλοῖον.",
+  "greekBlank": true,
+  "correct": "τό",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "πλοῖον é neutro; depois de εἰς vem o acusativo singular: τό."
+ },
+ {
+  "id": "q055",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Completar a frase",
+  "prompt": "Complete com o artigo definido que concorda com o substantivo.",
+  "greek": "πρὸς ___ Ἀθήνας",
+  "greekBlank": true,
+  "correct": "τάς",
+  "wrong": [
+   "ὁ",
+   "ἡ",
+   "τό",
+   "τόν",
+   "τήν",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "οἱ",
+   "αἱ",
+   "τά",
+   "τούς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "Ἀθῆναι é feminino plural; πρός pede acusativo: τάς."
+ },
+ {
+  "id": "q056",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Artigo",
+  "prompt": "Por que o artigo definido é a “âncora” da frase?",
+  "correct": "Indica gênero, caso e número do substantivo, mesmo que você não o conheça",
+  "wrong": [
+   "Indica o tempo do verbo",
+   "Sempre aparece no fim da oração",
+   "Substitui o verbo"
+  ],
+  "explain": "Ao ver οἱ, você já sabe que o substantivo é sujeito, plural e masculino."
+ },
+ {
+  "id": "q057",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "artigo",
+  "tag": "Artigo",
+  "prompt": "Como o grego expressa “um ruído”, com artigo indefinido?",
+  "correct": "Não há artigo indefinido: basta omitir o artigo (ψόφος)",
+  "wrong": [
+   "Com o artigo τό",
+   "Com o artigo ὁ no vocativo",
+   "Com a partícula ἆρα"
+  ],
+  "explain": "ὁ ψόφος = o ruído; ψόφος = um ruído."
+ },
+ {
+  "id": "q058",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Caso",
+  "prompt": "Em grego, o que indica a função de uma palavra na frase (sujeito, objeto)?",
+  "correct": "A terminação (o caso) da palavra",
+  "wrong": [
+   "A ordem das palavras",
+   "A posição do acento",
+   "A ausência do artigo indefinido"
+  ],
+  "explain": "Em grego, como em latim, as terminações de caso determinam sujeito e objeto, e não a ordem das palavras."
+ },
+ {
+  "id": "q059",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Caso",
+  "prompt": "Qual caso marca o sujeito da frase?",
+  "correct": "Nominativo",
+  "wrong": [
+   "Acusativo",
+   "Genitivo",
+   "Dativo"
+  ],
+  "explain": "O sujeito está no nominativo; o objeto, no acusativo."
+ },
+ {
+  "id": "q060",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Caso",
+  "prompt": "Qual caso marca o objeto direto?",
+  "correct": "Acusativo",
+  "wrong": [
+   "Nominativo",
+   "Genitivo",
+   "Dativo"
+  ],
+  "explain": "ἡ γυνὴ πείθει τὸν ἄνθρωπον: τὸν ἄνθρωπον é o objeto, em acusativo."
+ },
+ {
+  "id": "q061",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Caso",
+  "prompt": "O genitivo costuma expressar…",
+  "correct": "“de” (posse, pertencimento)",
+  "wrong": [
+   "o sujeito da frase",
+   "o objeto direto",
+   "“a, para, por”"
+  ],
+  "explain": "O genitivo costuma significar “de”; o dativo, “a, para, por”."
+ },
+ {
+  "id": "q062",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Caso",
+  "prompt": "O dativo costuma expressar…",
+  "correct": "“a”, “para”, “por”",
+  "wrong": [
+   "“de” (posse)",
+   "o sujeito da frase",
+   "o objeto direto"
+  ],
+  "explain": "O dativo costuma significar “a”, “para” ou “por”."
+ },
+ {
+  "id": "q063",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Caso",
+  "prompt": "Qual caso se usa para dirigir-se a alguém (“ó homem”)?",
+  "correct": "Vocativo",
+  "wrong": [
+   "Genitivo",
+   "Dativo",
+   "Acusativo"
+  ],
+  "explain": "O vocativo é usado ao chamar alguém. Em muitos casos a forma é igual à do nominativo."
+ },
+ {
+  "id": "q064",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância",
+  "tag": "Concordância",
+  "prompt": "Em que o artigo definido concorda com o substantivo a que se liga?",
+  "correct": "Gênero, caso e número",
+  "wrong": [
+   "Apenas no caso",
+   "Gênero e acento",
+   "Pessoa e tempo"
+  ],
+  "explain": "O artigo muda de forma para concordar em gênero, caso e número."
+ },
+ {
+  "id": "q065",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "ὡς ___ ἐστὶν ὁ Παρθενών.",
+  "greekBlank": true,
+  "correct": "καλός",
+  "wrong": [
+   "καλή",
+   "καλόν",
+   "καλοί"
+  ],
+  "greekOpts": true,
+  "explain": "Παρθενών é masculino, nominativo, singular: καλός."
+ },
+ {
+  "id": "q066",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "___ δὲ ἡ ἀκρόπολις.",
+  "greekBlank": true,
+  "correct": "καλή",
+  "wrong": [
+   "καλός",
+   "καλόν",
+   "καλήν"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκρόπολις é feminino, nominativo, singular: καλή."
+ },
+ {
+  "id": "q067",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "ὡς ___ ἐστι τὸ νεώριον.",
+  "greekBlank": true,
+  "correct": "καλόν",
+  "wrong": [
+   "καλή",
+   "καλός",
+   "καλοῦ"
+  ],
+  "greekOpts": true,
+  "explain": "νεώριον é neutro, nominativo, singular: καλόν."
+ },
+ {
+  "id": "q068",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τοῦ ___ ἔργου",
+  "greekBlank": true,
+  "correct": "καλοῦ",
+  "wrong": [
+   "καλῷ",
+   "καλά",
+   "καλοί"
+  ],
+  "greekOpts": true,
+  "explain": "Neutro, genitivo, singular: καλοῦ."
+ },
+ {
+  "id": "q069",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τὰς ___ Ἀθήνας",
+  "greekBlank": true,
+  "correct": "καλάς",
+  "wrong": [
+   "καλαί",
+   "καλήν",
+   "καλοῖς"
+  ],
+  "greekOpts": true,
+  "explain": "Feminino, acusativo, plural: καλάς."
+ },
+ {
+  "id": "q070",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τοῖς ___ ἀνθρώποις",
+  "greekBlank": true,
+  "correct": "καλοῖς",
+  "wrong": [
+   "καλούς",
+   "καλῶν",
+   "καλαῖς"
+  ],
+  "greekOpts": true,
+  "explain": "Masculino, dativo, plural: καλοῖς."
+ },
+ {
+  "id": "q071",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τῇ ___ ἀκροπόλει",
+  "greekBlank": true,
+  "correct": "καλῇ",
+  "wrong": [
+   "καλή",
+   "καλῆς",
+   "καλῷ"
+  ],
+  "greekOpts": true,
+  "explain": "Feminino, dativo, singular: καλῇ (com iota subscrito). Não confunda com o nominativo καλή."
+ },
+ {
+  "id": "q072",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τῷ ___ πλοίῳ",
+  "greekBlank": true,
+  "correct": "καλῷ",
+  "wrong": [
+   "καλῇ",
+   "καλοῦ",
+   "καλόν"
+  ],
+  "greekOpts": true,
+  "explain": "Neutro, dativo, singular: καλῷ."
+ },
+ {
+  "id": "q073",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "ταῖς ___ βοαῖς",
+  "greekBlank": true,
+  "correct": "καλαῖς",
+  "wrong": [
+   "καλοῖς",
+   "καλάς",
+   "καλῶν"
+  ],
+  "greekOpts": true,
+  "explain": "Feminino, dativo, plural: καλαῖς."
+ },
+ {
+  "id": "q074",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τὴν ___ ἀκρόπολιν",
+  "greekBlank": true,
+  "correct": "καλήν",
+  "wrong": [
+   "καλόν",
+   "καλῆς",
+   "καλή"
+  ],
+  "greekOpts": true,
+  "explain": "Feminino, acusativo, singular: καλήν."
+ },
+ {
+  "id": "q075",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "concordância do adjetivo",
+  "tag": "Concordância do adjetivo",
+  "prompt": "Escolha a forma de καλός que concorda com o artigo e o substantivo.",
+  "greek": "τὸν ___ Παρθενῶνα",
+  "greekBlank": true,
+  "correct": "καλόν",
+  "wrong": [
+   "καλός",
+   "καλήν",
+   "καλά"
+  ],
+  "greekOpts": true,
+  "explain": "Masculino, acusativo, singular: καλόν."
+ },
+ {
+  "id": "q076",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero",
+  "tag": "Gênero",
+  "prompt": "O gênero gramatical de um substantivo grego muda conforme o caso?",
+  "correct": "Não: o gênero de um substantivo nunca muda",
+  "wrong": [
+   "Sim, muda no acusativo",
+   "Sim, muda no plural",
+   "Só muda no vocativo"
+  ],
+  "explain": "Os substantivos têm um gênero fixo; o que muda é a forma (caso e número)."
+ },
+ {
+  "id": "q077",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τῇ σκηνῇ",
+  "correct": "feminino · dativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τῇ é a única forma do artigo feminino dativo singular."
+ },
+ {
+  "id": "q078",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "ἡ δημοκρατία",
+  "correct": "feminino · nominativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "ἡ = feminino, nominativo, singular."
+ },
+ {
+  "id": "q079",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τὸ νεῦρον",
+  "correct": "neutro · nominativo ou acusativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τό é a forma do neutro para nominativo e acusativo singular."
+ },
+ {
+  "id": "q080",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τοῦ σκελετοῦ",
+  "correct": "masculino ou neutro · genitivo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τοῦ serve para o masculino e o neutro; σκελετός é masculino."
+ },
+ {
+  "id": "q081",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τοὺς ὀφθαλμούς",
+  "correct": "masculino · acusativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τούς = masculino, acusativo, plural."
+ },
+ {
+  "id": "q082",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τὸ ἆσθμα",
+  "correct": "neutro · nominativo ou acusativo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τό é a forma do neutro para nominativo e acusativo singular."
+ },
+ {
+  "id": "q083",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τοῖς δεσπόταις",
+  "correct": "masculino ou neutro · dativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τοῖς serve para o masculino e o neutro; δεσπότης é masculino."
+ },
+ {
+  "id": "q084",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τὰ κρανία",
+  "correct": "neutro · nominativo ou acusativo · plural",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "feminino · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τά = neutro, nominativo ou acusativo, plural."
+ },
+ {
+  "id": "q085",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "gênero, caso e número",
+  "tag": "Gênero, caso e número",
+  "prompt": "Indique gênero, caso e número deste artigo + substantivo.",
+  "greek": "τῆς τραγῳδίας",
+  "correct": "feminino · genitivo · singular",
+  "wrong": [
+   "masculino · nominativo · singular",
+   "feminino · nominativo · singular",
+   "neutro · nominativo ou acusativo · singular",
+   "masculino · acusativo · singular",
+   "feminino · acusativo · singular",
+   "masculino ou neutro · genitivo · singular",
+   "masculino ou neutro · dativo · singular",
+   "feminino · dativo · singular",
+   "masculino · nominativo · plural",
+   "feminino · nominativo · plural",
+   "neutro · nominativo ou acusativo · plural",
+   "masculino · acusativo · plural",
+   "feminino · acusativo · plural",
+   "genitivo · plural (qualquer gênero)",
+   "masculino ou neutro · dativo · plural",
+   "feminino · dativo · plural"
+  ],
+  "explain": "τῆς = feminino, genitivo, singular."
+ },
+ {
+  "id": "q086",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "negação",
+  "tag": "Negação",
+  "prompt": "Qual negação acompanha o imperativo, como em μὴ φρόντιζε (“Não se preocupe!”)?",
+  "correct": "μή",
+  "wrong": [
+   "οὐ",
+   "ἆρα",
+   "δέ"
+  ],
+  "greekOpts": true,
+  "explain": "μή é a negação do imperativo; οὐ nega afirmações."
+ },
+ {
+  "id": "q087",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "negação",
+  "tag": "Negação",
+  "prompt": "Como se diz “Ele não se preocupa” (afirmação negativa)?",
+  "correct": "οὐ φροντίζει",
+  "wrong": [
+   "μὴ φροντίζει",
+   "μὴ φρόντιζε",
+   "οὐ φρόντιζε"
+  ],
+  "greekOpts": true,
+  "explain": "Com afirmações usa-se οὐ; com imperativos, μή. φρόντιζε é imperativo."
+ },
+ {
+  "id": "q088",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "ortografia",
+  "tag": "Ortografia",
+  "prompt": "Por que se escreve ὁρῶσι(ν) com um ν entre parênteses?",
+  "correct": "O ν é acrescentado se a próxima palavra começa por vogal ou se a palavra termina a oração",
+  "wrong": [
+   "O ν marca o plural",
+   "O ν marca o acusativo",
+   "O ν indica pergunta"
+  ],
+  "explain": "É o ν “móvel”, como em ὁρῶσι(ν) e -ουσι(ν)."
+ },
+ {
+  "id": "q089",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "pontuação",
+  "tag": "Pontuação",
+  "prompt": "Em grego, o ponto e vírgula (;) funciona como…",
+  "correct": "ponto de interrogação",
+  "wrong": [
+   "ponto e vírgula",
+   "dois-pontos",
+   "ponto final"
+  ],
+  "explain": "O ponto de interrogação grego é “;”."
+ },
+ {
+  "id": "q090",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição πρός (“em direção a”) é seguida de qual caso?",
+  "correct": "Acusativo",
+  "wrong": [
+   "Nominativo",
+   "Genitivo",
+   "Dativo"
+  ],
+  "explain": "πρὸς τὰς Ἀθήνας, πρὸς τὸν Πειραιᾶ: acusativo."
+ },
+ {
+  "id": "q091",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição ἐν (“em”) é seguida de qual caso?",
+  "correct": "Dativo",
+  "wrong": [
+   "Nominativo",
+   "Acusativo",
+   "Genitivo"
+  ],
+  "explain": "ἐν Χίῳ, ἐν Εὐβοίᾳ: dativo."
+ },
+ {
+  "id": "q092",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbos",
+  "prompt": "Qual é a diferença entre βαίνει e εἰσβαίνουσιν?",
+  "correct": "βαίνει é 3ª pessoa do singular (ele vai); -βαίνουσιν é 3ª do plural (eles vão)",
+  "wrong": [
+   "βαίνει é plural; εἰσβαίνουσιν é singular",
+   "Ambos são 3ª do singular; só muda o prefixo",
+   "βαίνει é 1ª pessoa; εἰσβαίνουσιν é 2ª"
+  ],
+  "explain": "A terminação do verbo mostra a pessoa e o número."
+ },
+ {
+  "id": "q093",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbos",
+  "prompt": "Qual é a terminação regular da 3ª pessoa do plural no presente?",
+  "correct": "-ουσι(ν)",
+  "wrong": [
+   "-ει",
+   "-ομεν",
+   "-ετε"
+  ],
+  "greekOpts": true,
+  "explain": "Regulares: -ω -εις -ει -ομεν -ετε -ουσι(ν)."
+ },
+ {
+  "id": "q094",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbos",
+  "prompt": "Qual é a terminação regular da 2ª pessoa do singular no presente?",
+  "correct": "-εις",
+  "wrong": [
+   "-ει",
+   "-ετε",
+   "-ω"
+  ],
+  "greekOpts": true,
+  "explain": "Regulares: -ω -εις -ει -ομεν -ετε -ουσι(ν)."
+ },
+ {
+  "id": "q095",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbos",
+  "prompt": "ὁρᾷς é uma forma variante (contrata). A que pessoa corresponde?",
+  "correct": "2ª pessoa do singular (tu vês)",
+  "wrong": [
+   "3ª pessoa do singular",
+   "1ª pessoa do plural",
+   "3ª pessoa do plural"
+  ],
+  "explain": "Variantes: -ῶ -ᾷς -ᾷ -ῶμεν -ᾶτε -ῶσι(ν)."
+ },
+ {
+  "id": "q096",
+  "secao": "1A-B",
+  "area": "gramática",
+  "topico": "vocativo",
+  "tag": "Vocativo",
+  "prompt": "Qual é o vocativo singular de καλός?",
+  "correct": "καλέ",
+  "wrong": [
+   "καλός",
+   "καλόν",
+   "καλοῦ"
+  ],
+  "greekOpts": true,
+  "explain": "O vocativo de καλός é καλέ (masculino singular)."
+ },
+ {
+  "id": "q097",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ὁ ῥαψῳδὸς βαίνει.",
+  "correct": "O rapsodo vai.",
+  "wrong": [
+   "O rapsodo vê o navio.",
+   "Os rapsodos vão.",
+   "O rapsodo ouve o ruído."
+  ],
+  "explain": "ῥαψῳδός é o sujeito; βαίνει é 3ª pessoa do singular."
+ },
+ {
+  "id": "q098",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "τὸ πλοῖόν ἐστιν ἐν Βυζαντίῳ.",
+  "correct": "O navio está em Bizâncio.",
+  "wrong": [
+   "O navio vai para Bizâncio.",
+   "O marinheiro está em Bizâncio.",
+   "Os navios estão em Quios."
+  ],
+  "explain": "ἐν + dativo = “em”."
+ },
+ {
+  "id": "q099",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "οἱ ναῦται ὁρῶσι τὴν γῆν καὶ τὸν ῥαψῳδόν.",
+  "correct": "Os marinheiros veem a terra e o rapsodo.",
+  "wrong": [
+   "O marinheiro vê a terra e o rapsodo.",
+   "A terra vê os marinheiros e o rapsodo.",
+   "Os marinheiros veem o rapsodo e os navios."
+  ],
+  "explain": "οἱ ναῦται é o sujeito (plural); τὴν γῆν e τὸν ῥαψῳδόν são objetos."
+ },
+ {
+  "id": "q100",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ἡ γυνὴ πείθει τὸν ἄνθρωπον.",
+  "correct": "A mulher persuade o homem.",
+  "wrong": [
+   "O homem persuade a mulher.",
+   "As mulheres persuadem o homem.",
+   "A mulher persuade os homens."
+  ],
+  "explain": "ἡ γυνή (nominativo) é o sujeito."
+ },
+ {
+  "id": "q101",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "τὴν γυναῖκα πείθει ὁ ἄνθρωπος.",
+  "correct": "O homem persuade a mulher.",
+  "wrong": [
+   "A mulher persuade o homem.",
+   "O homem persuade os homens.",
+   "As mulheres persuadem o homem."
+  ],
+  "explain": "A ordem das palavras é a mesma da frase anterior, mas τὴν γυναῖκα (acusativo) é o objeto e ὁ ἄνθρωπος (nominativo) é o sujeito."
+ },
+ {
+  "id": "q102",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ἆρα ἀκούεις καὶ σὺ τὸν ψόφον;",
+  "correct": "Você também ouve o ruído?",
+  "wrong": [
+   "Você ouve o ruído e o navio.",
+   "Eu também ouço o ruído.",
+   "Onde está o ruído?"
+  ],
+  "explain": "ἆρα introduz a pergunta; καὶ σύ = “você também”."
+ },
+ {
+  "id": "q103",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ποῦ ἐστιν ἡ ἀκρόπολις;",
+  "correct": "Onde está a acrópole?",
+  "wrong": [
+   "A acrópole é bela.",
+   "Quem vê a acrópole?",
+   "A acrópole está em Atenas."
+  ],
+  "explain": "ποῦ = “onde?”."
+ },
+ {
+  "id": "q104",
+  "secao": "1A-B",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ὁ Ἡγέστρατος ὁρᾷ τὸν Ζηνόθεμιν.",
+  "correct": "Hegéstrato vê Zenótemis.",
+  "wrong": [
+   "Zenótemis vê Hegéstrato.",
+   "Hegéstrato ouve Zenótemis.",
+   "Hegéstrato persegue Zenótemis."
+  ],
+  "explain": "ὁ Ἡγέστρατος (nominativo) é o sujeito; τὸν Ζηνόθεμιν (acusativo) é o objeto."
+ },
+ {
+  "id": "q105",
+  "secao": "1A-B",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "καί pode significar…",
+  "correct": "e, também, até (even)",
+  "wrong": [
+   "mas, porém",
+   "onde",
+   "não"
+  ],
+  "explain": "Em ἆρα καὶ σὺ…; καί quer dizer “também”: “Você também…?”."
+ },
+ {
+  "id": "q106",
+  "secao": "1A-B",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "A construção τε … καί … significa literalmente…",
+  "correct": "“tanto … quanto” (both … and)",
+  "wrong": [
+   "“nem … nem”",
+   "“ou … ou”",
+   "“se … então”"
+  ],
+  "explain": "Em português costuma soar forçado; muitas vezes basta traduzir por “e”."
+ },
+ {
+  "id": "q107",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "acentuação",
+  "tag": "Acentos",
+  "prompt": "Qual é a diferença entre τί e τι?",
+  "correct": "τί (com acento) é “o quê?”; τι (sem acento) é “algo”",
+  "wrong": [
+   "τί é “algo” e τι é “o quê?”",
+   "Não há diferença",
+   "τί é plural e τι é singular"
+  ],
+  "explain": "διὰ τί, literalmente “por causa de quê?”, significa “por quê?”."
+ },
+ {
+  "id": "q108",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "imperativo",
+  "tag": "Imperativo",
+  "prompt": "Por que βαίνετε pode ser ambíguo?",
+  "correct": "É igual na 2ª pessoa do plural do indicativo e no imperativo plural; só o contexto decide",
+  "wrong": [
+   "Porque pode ser singular ou plural",
+   "Porque não tem acento",
+   "Porque é igual ao vocativo"
+  ],
+  "explain": "βαίνετε = “vocês vão” ou “vão!”."
+ },
+ {
+  "id": "q109",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "imperativo",
+  "tag": "Imperativo",
+  "prompt": "Como se nega uma ordem em grego?",
+  "correct": "Coloca-se μή antes do imperativo",
+  "wrong": [
+   "Coloca-se οὐ antes do imperativo",
+   "Troca-se a terminação por -ουσι(ν)",
+   "Acrescenta-se ὦ"
+  ],
+  "explain": "μὴ βαῖνε = “não vá!”; μὴ βαίνετε = “não vão!”."
+ },
+ {
+  "id": "q110",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "negação",
+  "tag": "Negação",
+  "prompt": "Qual negação acompanha o indicativo?",
+  "correct": "οὐ (οὐκ, οὐχ)",
+  "wrong": [
+   "μή",
+   "οὖν",
+   "οὐδέν"
+  ],
+  "greekOpts": true,
+  "explain": "μή nega o imperativo; οὐ nega o indicativo."
+ },
+ {
+  "id": "q111",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "ordem das palavras",
+  "tag": "Ordem das palavras",
+  "prompt": "Por que τὸν Ἡγέστρατον aparece no início em “τὸν Ἡγέστρατον … διώκουσιν”?",
+  "correct": "Para dar ênfase (“é Hegéstrato que…”)",
+  "wrong": [
+   "Porque é o sujeito",
+   "Porque é vocativo",
+   "Porque o verbo é passivo"
+  ],
+  "explain": "Em grego, as palavras importantes costumam ser trazidas para o início."
+ },
+ {
+  "id": "q112",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "Partículas",
+  "prompt": "Em καταβαίνει μὲν …, καταβαίνουσι δὲ …, o que fazem μέν e δέ?",
+  "correct": "Marcam contraste e nunca abrem a frase",
+  "wrong": [
+   "Marcam pergunta e abrem a frase",
+   "Marcam negação",
+   "Marcam o vocativo"
+  ],
+  "explain": "Além disso, o verbo vem no início da oração, para dar ênfase."
+ },
+ {
+  "id": "q113",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "pronome",
+  "tag": "Pronomes",
+  "prompt": "Em τί ποιεῖς σύ;, qual é o papel de σύ?",
+  "correct": "Enfatizar a pessoa já indicada pela terminação",
+  "wrong": [
+   "Indicar o objeto",
+   "Tornar a frase negativa",
+   "Indicar o tempo do verbo"
+  ],
+  "explain": "Os pronomes reforçam a pessoa do verbo, como em οὐδὲν ἔχω ἔγωγε."
+ },
+ {
+  "id": "q114",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbo",
+  "prompt": "Em “presente do indicativo ativo”, o que indica o “presente”?",
+  "correct": "O tempo: quando a ação acontece",
+  "wrong": [
+   "O modo: se é fato ou ordem",
+   "A voz: quem pratica a ação",
+   "A pessoa do verbo"
+  ],
+  "explain": "Tempo = presente, passado ou futuro."
+ },
+ {
+  "id": "q115",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbo",
+  "prompt": "Em “presente do indicativo ativo”, o que indica o “indicativo”?",
+  "correct": "O modo: algo ocorre (ou, com οὐ, não ocorre)",
+  "wrong": [
+   "O tempo do verbo",
+   "A voz do verbo",
+   "Que se trata de uma ordem"
+  ],
+  "explain": "Os outros modos são imperativo, infinitivo, subjuntivo e optativo."
+ },
+ {
+  "id": "q116",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbo",
+  "prompt": "Em “presente do indicativo ativo”, o que indica o “ativo”?",
+  "correct": "A voz: o sujeito pratica a ação",
+  "wrong": [
+   "O tempo: ação no presente",
+   "O modo: uma ordem",
+   "Que o sujeito sofre a ação"
+  ],
+  "explain": "O passivo (algo é feito ao sujeito) aparece mais adiante."
+ },
+ {
+  "id": "q117",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbo",
+  "prompt": "Em grego, o que mostra a pessoa do verbo (eu, tu, ele…)?",
+  "correct": "A terminação do verbo",
+  "wrong": [
+   "Um pronome obrigatório antes do verbo",
+   "A posição do verbo na frase",
+   "O artigo definido"
+  ],
+  "explain": "βαίν-εις = “tu vais”; βαίν-ουσι = “eles vão”."
+ },
+ {
+  "id": "q118",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbo",
+  "prompt": "Qual é o padrão da vogal temática nas pessoas 1ª, 2ª e 3ª do singular e 1ª, 2ª e 3ª do plural?",
+  "correct": "ο ε ε ο ε ο",
+  "wrong": [
+   "ε ο ο ε ο ε",
+   "ο ο ε ε ο ε",
+   "ε ε ο ο ε ο"
+  ],
+  "greekOpts": true,
+  "explain": "Esse padrão ο ε ε ο ε ο reaparece em outros pontos da gramática."
+ },
+ {
+  "id": "q119",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "verbo",
+  "tag": "Verbo",
+  "prompt": "O que significam os prefixos em εἰσ-βαίνω e κατα-βαίνω?",
+  "correct": "εἰσ- “para dentro”; κατα- “para baixo”",
+  "wrong": [
+   "εἰσ- “para baixo”; κατα- “para dentro”",
+   "Ambos significam “de volta”",
+   "Ambos tornam o verbo passivo"
+  ],
+  "explain": "Verbos compostos têm as mesmas terminações do verbo simples."
+ },
+ {
+  "id": "q120",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "vocativo",
+  "tag": "Vocativo",
+  "prompt": "Para que serve o vocativo?",
+  "correct": "Para chamar ou dirigir-se a alguém",
+  "wrong": [
+   "Para indicar o objeto direto",
+   "Para indicar posse",
+   "Para indicar o sujeito"
+  ],
+  "explain": "ὦ Ζηνόθεμι, βαῖνε: Ζηνόθεμι está no vocativo."
+ },
+ {
+  "id": "q121",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "vocativo",
+  "tag": "Vocativo",
+  "prompt": "No plural, o vocativo é…",
+  "correct": "sempre igual ao nominativo",
+  "wrong": [
+   "sempre igual ao acusativo",
+   "sempre diferente do nominativo",
+   "igual ao genitivo"
+  ],
+  "explain": "ὦ ναῦται, διώκετε: ναῦται é nominativo e vocativo."
+ },
+ {
+  "id": "q122",
+  "secao": "1C-D",
+  "area": "gramática",
+  "topico": "vocativo",
+  "tag": "Vocativo",
+  "prompt": "Em ὦ Ζηνόθεμι, βαῖνε, qual é o papel de ὦ?",
+  "correct": "Preceder o vocativo ao chamar alguém",
+  "wrong": [
+   "Indicar uma pergunta",
+   "Negar a ordem",
+   "Marcar o objeto direto"
+  ],
+  "explain": "ὦ costuma acompanhar o vocativo."
+ },
+ {
+  "id": "q123",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀκούω: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "ἀκούω",
+  "wrong": [
+   "ἀκούεις",
+   "ἀκούει",
+   "ἀκούομεν",
+   "ἀκούετε",
+   "ἀκούουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούω = ἀκού- + -ω (1ª pessoa do singular (eu))."
+ },
+ {
+  "id": "q124",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀκούω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "ἀκούεις",
+  "wrong": [
+   "ἀκούω",
+   "ἀκούει",
+   "ἀκούομεν",
+   "ἀκούετε",
+   "ἀκούουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούεις = ἀκού- + -εις (2ª pessoa do singular (tu, você))."
+ },
+ {
+  "id": "q125",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀκούω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "ἀκούει",
+  "wrong": [
+   "ἀκούω",
+   "ἀκούεις",
+   "ἀκούομεν",
+   "ἀκούετε",
+   "ἀκούουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούει = ἀκού- + -ει (3ª pessoa do singular (ele, ela))."
+ },
+ {
+  "id": "q126",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀκούω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "ἀκούομεν",
+  "wrong": [
+   "ἀκούω",
+   "ἀκούεις",
+   "ἀκούει",
+   "ἀκούετε",
+   "ἀκούουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούομεν = ἀκού- + -ομεν (1ª pessoa do plural (nós))."
+ },
+ {
+  "id": "q127",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀκούω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "ἀκούετε",
+  "wrong": [
+   "ἀκούω",
+   "ἀκούεις",
+   "ἀκούει",
+   "ἀκούομεν",
+   "ἀκούουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούετε = ἀκού- + -ετε (2ª pessoa do plural (vós, vocês))."
+ },
+ {
+  "id": "q128",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀκούω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "ἀκούουσι(ν)",
+  "wrong": [
+   "ἀκούω",
+   "ἀκούεις",
+   "ἀκούει",
+   "ἀκούομεν",
+   "ἀκούετε"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούουσι(ν) = ἀκού- + -ουσι(ν) (3ª pessoa do plural (eles))."
+ },
+ {
+  "id": "q129",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βλέπω: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "βλέπω",
+  "wrong": [
+   "βλέπεις",
+   "βλέπει",
+   "βλέπομεν",
+   "βλέπετε",
+   "βλέπουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπω = βλέπ- + -ω (1ª pessoa do singular (eu))."
+ },
+ {
+  "id": "q130",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βλέπω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "βλέπεις",
+  "wrong": [
+   "βλέπω",
+   "βλέπει",
+   "βλέπομεν",
+   "βλέπετε",
+   "βλέπουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπεις = βλέπ- + -εις (2ª pessoa do singular (tu, você))."
+ },
+ {
+  "id": "q131",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βλέπω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "βλέπει",
+  "wrong": [
+   "βλέπω",
+   "βλέπεις",
+   "βλέπομεν",
+   "βλέπετε",
+   "βλέπουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπει = βλέπ- + -ει (3ª pessoa do singular (ele, ela))."
+ },
+ {
+  "id": "q132",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βλέπω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "βλέπομεν",
+  "wrong": [
+   "βλέπω",
+   "βλέπεις",
+   "βλέπει",
+   "βλέπετε",
+   "βλέπουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπομεν = βλέπ- + -ομεν (1ª pessoa do plural (nós))."
+ },
+ {
+  "id": "q133",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βλέπω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "βλέπετε",
+  "wrong": [
+   "βλέπω",
+   "βλέπεις",
+   "βλέπει",
+   "βλέπομεν",
+   "βλέπουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπετε = βλέπ- + -ετε (2ª pessoa do plural (vós, vocês))."
+ },
+ {
+  "id": "q134",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βλέπω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "βλέπουσι(ν)",
+  "wrong": [
+   "βλέπω",
+   "βλέπεις",
+   "βλέπει",
+   "βλέπομεν",
+   "βλέπετε"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπουσι(ν) = βλέπ- + -ουσι(ν) (3ª pessoa do plural (eles))."
+ },
+ {
+  "id": "q135",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de διώκω: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "διώκω",
+  "wrong": [
+   "διώκεις",
+   "διώκει",
+   "διώκομεν",
+   "διώκετε",
+   "διώκουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "διώκω = διώκ- + -ω (1ª pessoa do singular (eu))."
+ },
+ {
+  "id": "q136",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de διώκω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "διώκεις",
+  "wrong": [
+   "διώκω",
+   "διώκει",
+   "διώκομεν",
+   "διώκετε",
+   "διώκουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "διώκεις = διώκ- + -εις (2ª pessoa do singular (tu, você))."
+ },
+ {
+  "id": "q137",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de διώκω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "διώκει",
+  "wrong": [
+   "διώκω",
+   "διώκεις",
+   "διώκομεν",
+   "διώκετε",
+   "διώκουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "διώκει = διώκ- + -ει (3ª pessoa do singular (ele, ela))."
+ },
+ {
+  "id": "q138",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de διώκω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "διώκομεν",
+  "wrong": [
+   "διώκω",
+   "διώκεις",
+   "διώκει",
+   "διώκετε",
+   "διώκουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "διώκομεν = διώκ- + -ομεν (1ª pessoa do plural (nós))."
+ },
+ {
+  "id": "q139",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de διώκω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "διώκετε",
+  "wrong": [
+   "διώκω",
+   "διώκεις",
+   "διώκει",
+   "διώκομεν",
+   "διώκουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "διώκετε = διώκ- + -ετε (2ª pessoa do plural (vós, vocês))."
+ },
+ {
+  "id": "q140",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de διώκω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "διώκουσι(ν)",
+  "wrong": [
+   "διώκω",
+   "διώκεις",
+   "διώκει",
+   "διώκομεν",
+   "διώκετε"
+  ],
+  "greekOpts": true,
+  "explain": "διώκουσι(ν) = διώκ- + -ουσι(ν) (3ª pessoa do plural (eles))."
+ },
+ {
+  "id": "q141",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de μένω: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "μένω",
+  "wrong": [
+   "μένεις",
+   "μένει",
+   "μένομεν",
+   "μένετε",
+   "μένουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "μένω = μέν- + -ω (1ª pessoa do singular (eu))."
+ },
+ {
+  "id": "q142",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de μένω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "μένεις",
+  "wrong": [
+   "μένω",
+   "μένει",
+   "μένομεν",
+   "μένετε",
+   "μένουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "μένεις = μέν- + -εις (2ª pessoa do singular (tu, você))."
+ },
+ {
+  "id": "q143",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de μένω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "μένει",
+  "wrong": [
+   "μένω",
+   "μένεις",
+   "μένομεν",
+   "μένετε",
+   "μένουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "μένει = μέν- + -ει (3ª pessoa do singular (ele, ela))."
+ },
+ {
+  "id": "q144",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de μένω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "μένομεν",
+  "wrong": [
+   "μένω",
+   "μένεις",
+   "μένει",
+   "μένετε",
+   "μένουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "μένομεν = μέν- + -ομεν (1ª pessoa do plural (nós))."
+ },
+ {
+  "id": "q145",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de μένω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "μένετε",
+  "wrong": [
+   "μένω",
+   "μένεις",
+   "μένει",
+   "μένομεν",
+   "μένουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "μένετε = μέν- + -ετε (2ª pessoa do plural (vós, vocês))."
+ },
+ {
+  "id": "q146",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de μένω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "μένουσι(ν)",
+  "wrong": [
+   "μένω",
+   "μένεις",
+   "μένει",
+   "μένομεν",
+   "μένετε"
+  ],
+  "greekOpts": true,
+  "explain": "μένουσι(ν) = μέν- + -ουσι(ν) (3ª pessoa do plural (eles))."
+ },
+ {
+  "id": "q147",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de φεύγω: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "φεύγω",
+  "wrong": [
+   "φεύγεις",
+   "φεύγει",
+   "φεύγομεν",
+   "φεύγετε",
+   "φεύγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "φεύγω = φεύγ- + -ω (1ª pessoa do singular (eu))."
+ },
+ {
+  "id": "q148",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de φεύγω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "φεύγεις",
+  "wrong": [
+   "φεύγω",
+   "φεύγει",
+   "φεύγομεν",
+   "φεύγετε",
+   "φεύγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "φεύγεις = φεύγ- + -εις (2ª pessoa do singular (tu, você))."
+ },
+ {
+  "id": "q149",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de φεύγω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "φεύγει",
+  "wrong": [
+   "φεύγω",
+   "φεύγεις",
+   "φεύγομεν",
+   "φεύγετε",
+   "φεύγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "φεύγει = φεύγ- + -ει (3ª pessoa do singular (ele, ela))."
+ },
+ {
+  "id": "q150",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de φεύγω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "φεύγομεν",
+  "wrong": [
+   "φεύγω",
+   "φεύγεις",
+   "φεύγει",
+   "φεύγετε",
+   "φεύγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "φεύγομεν = φεύγ- + -ομεν (1ª pessoa do plural (nós))."
+ },
+ {
+  "id": "q151",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de φεύγω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "φεύγετε",
+  "wrong": [
+   "φεύγω",
+   "φεύγεις",
+   "φεύγει",
+   "φεύγομεν",
+   "φεύγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "φεύγετε = φεύγ- + -ετε (2ª pessoa do plural (vós, vocês))."
+ },
+ {
+  "id": "q152",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de φεύγω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "φεύγουσι(ν)",
+  "wrong": [
+   "φεύγω",
+   "φεύγεις",
+   "φεύγει",
+   "φεύγομεν",
+   "φεύγετε"
+  ],
+  "greekOpts": true,
+  "explain": "φεύγουσι(ν) = φεύγ- + -ουσι(ν) (3ª pessoa do plural (eles))."
+ },
+ {
+  "id": "q153",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βαίνω: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "βαίνω",
+  "wrong": [
+   "βαίνεις",
+   "βαίνει",
+   "βαίνομεν",
+   "βαίνετε",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνω = βαίν- + -ω (1ª pessoa do singular (eu))."
+ },
+ {
+  "id": "q154",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βαίνω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "βαίνεις",
+  "wrong": [
+   "βαίνω",
+   "βαίνει",
+   "βαίνομεν",
+   "βαίνετε",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνεις = βαίν- + -εις (2ª pessoa do singular (tu, você))."
+ },
+ {
+  "id": "q155",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βαίνω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "βαίνει",
+  "wrong": [
+   "βαίνω",
+   "βαίνεις",
+   "βαίνομεν",
+   "βαίνετε",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνει = βαίν- + -ει (3ª pessoa do singular (ele, ela))."
+ },
+ {
+  "id": "q156",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βαίνω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "βαίνομεν",
+  "wrong": [
+   "βαίνω",
+   "βαίνεις",
+   "βαίνει",
+   "βαίνετε",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνομεν = βαίν- + -ομεν (1ª pessoa do plural (nós))."
+ },
+ {
+  "id": "q157",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βαίνω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "βαίνετε",
+  "wrong": [
+   "βαίνω",
+   "βαίνεις",
+   "βαίνει",
+   "βαίνομεν",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνετε = βαίν- + -ετε (2ª pessoa do plural (vós, vocês))."
+ },
+ {
+  "id": "q158",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de βαίνω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "βαίνουσι(ν)",
+  "wrong": [
+   "βαίνω",
+   "βαίνεις",
+   "βαίνει",
+   "βαίνομεν",
+   "βαίνετε"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνουσι(ν) = βαίν- + -ουσι(ν) (3ª pessoa do plural (eles))."
+ },
+ {
+  "id": "q159",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἀκούεις",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ἀκούεις = 2ª pessoa do singular (tu, você)."
+ },
+ {
+  "id": "q160",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βλέπομεν",
+  "correct": "1ª pessoa do plural (nós)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "βλέπομεν = 1ª pessoa do plural (nós)."
+ },
+ {
+  "id": "q161",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "μένουσιν",
+  "correct": "3ª pessoa do plural (eles)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "μένουσιν = 3ª pessoa do plural (eles)."
+ },
+ {
+  "id": "q162",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "φεύγει",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "φεύγει = 3ª pessoa do singular (ele, ela)."
+ },
+ {
+  "id": "q163",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βαίνω",
+  "correct": "1ª pessoa do singular (eu)",
+  "wrong": [
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "βαίνω = 1ª pessoa do singular (eu)."
+ },
+ {
+  "id": "q164",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "διώκετε",
+  "correct": "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "διώκετε = 2ª pessoa do plural (vós, vocês) ou imperativo plural."
+ },
+ {
+  "id": "q165",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βλέπε",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "βλέπε = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q166",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἄκουε",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "ἄκουε = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q167",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "φεύγετε",
+  "correct": "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "φεύγετε = 2ª pessoa do plural (vós, vocês) ou imperativo plural."
+ },
+ {
+  "id": "q168",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "μένει",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "μένει = 3ª pessoa do singular (ele, ela)."
+ },
+ {
+  "id": "q169",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βαῖνε",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "βαῖνε = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q170",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "διώκεις",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "διώκεις = 2ª pessoa do singular (tu, você)."
+ },
+ {
+  "id": "q171",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἀκούουσι(ν)",
+  "correct": "3ª pessoa do plural (eles)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ἀκούουσι(ν) = 3ª pessoa do plural (eles)."
+ },
+ {
+  "id": "q172",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "μένομεν",
+  "correct": "1ª pessoa do plural (nós)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "μένομεν = 1ª pessoa do plural (nós)."
+ },
+ {
+  "id": "q173",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βλέπω",
+  "correct": "1ª pessoa do singular (eu)",
+  "wrong": [
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "βλέπω = 1ª pessoa do singular (eu)."
+ },
+ {
+  "id": "q174",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de βαίνω?",
+  "correct": "βαῖνε",
+  "wrong": [
+   "βαίνεις",
+   "βαίνετε",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαῖν-ε = “vai!”, ordem a uma pessoa."
+ },
+ {
+  "id": "q175",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual forma de βαίνω ordena a mais de uma pessoa “vão!”?",
+  "correct": "βαίνετε",
+  "wrong": [
+   "βαῖνε",
+   "βαίνουσι(ν)",
+   "βαίνομεν"
+  ],
+  "greekOpts": true,
+  "explain": "βαίν-ετε = “vão!” (plural)."
+ },
+ {
+  "id": "q176",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "οὐκ ἀκούεις",
+  "correct": "Tu não ouves",
+  "wrong": [
+   "Eles não ouvem",
+   "Ele não ouve",
+   "Não ouçam!"
+  ],
+  "explain": "οὐκ ἀκούεις = Tu não ouves."
+ },
+ {
+  "id": "q177",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βλέπομεν",
+  "correct": "Nós olhamos",
+  "wrong": [
+   "Eles olham",
+   "Vocês olham",
+   "Eu olho"
+  ],
+  "explain": "βλέπομεν = Nós olhamos."
+ },
+ {
+  "id": "q178",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μένουσιν",
+  "correct": "Eles ficam",
+  "wrong": [
+   "Nós ficamos",
+   "Ele fica",
+   "Tu ficas"
+  ],
+  "explain": "μένουσιν = Eles ficam."
+ },
+ {
+  "id": "q179",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "οὐ φεύγει",
+  "correct": "Ele não foge",
+  "wrong": [
+   "Ele foge",
+   "Eles não fogem",
+   "Não fuja!"
+  ],
+  "explain": "οὐ φεύγει = Ele não foge."
+ },
+ {
+  "id": "q180",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "διώκεις",
+  "correct": "Tu persegues",
+  "wrong": [
+   "Ele persegue",
+   "Eles perseguem",
+   "Nós perseguimos"
+  ],
+  "explain": "διώκεις = Tu persegues."
+ },
+ {
+  "id": "q181",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βαίνουσι",
+  "correct": "Eles vão",
+  "wrong": [
+   "Nós vamos",
+   "Ele vai",
+   "Tu vais"
+  ],
+  "explain": "βαίνουσι = Eles vão."
+ },
+ {
+  "id": "q182",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "οὐ βλέπετε",
+  "correct": "Vocês não olham",
+  "wrong": [
+   "Não olhem! (pl.)",
+   "Eles não olham",
+   "Tu não olhas"
+  ],
+  "explain": "οὐ nega o indicativo: “vocês não olham”. A ordem negativa seria μὴ βλέπετε."
+ },
+ {
+  "id": "q183",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἀκούει",
+  "correct": "Ele/ela ouve",
+  "wrong": [
+   "Eles ouvem",
+   "Tu ouves",
+   "Nós ouvimos"
+  ],
+  "explain": "ἀκούει = Ele/ela ouve."
+ },
+ {
+  "id": "q184",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "φεύγεις",
+  "correct": "Tu foges",
+  "wrong": [
+   "Ele foge",
+   "Nós fugimos",
+   "Eles fogem"
+  ],
+  "explain": "φεύγεις = Tu foges."
+ },
+ {
+  "id": "q185",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μένει",
+  "correct": "Ele/ela fica",
+  "wrong": [
+   "Eles ficam",
+   "Tu ficas",
+   "Nós ficamos"
+  ],
+  "explain": "μένει = Ele/ela fica."
+ },
+ {
+  "id": "q186",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βαῖνε",
+  "correct": "Vai! (singular)",
+  "wrong": [
+   "Ele vai",
+   "Vão! (plural)",
+   "Não vá!"
+  ],
+  "explain": "βαῖνε = Vai! (singular)."
+ },
+ {
+  "id": "q187",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βλέπε",
+  "correct": "Olha! (singular)",
+  "wrong": [
+   "Ele olha",
+   "Olhem! (plural)",
+   "Tu olhas"
+  ],
+  "explain": "βλέπε = Olha! (singular)."
+ },
+ {
+  "id": "q188",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ὦ ναῦται, διώκετε",
+  "correct": "Marinheiros, persigam! (plural)",
+  "wrong": [
+   "Marinheiro, persegue! (singular)",
+   "Os marinheiros perseguem",
+   "Marinheiros, não persigam!"
+  ],
+  "explain": "O vocativo ὦ ναῦται e o imperativo διώκετε: uma ordem a mais de uma pessoa."
+ },
+ {
+  "id": "q189",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἄκουε",
+  "correct": "Escuta! (singular)",
+  "wrong": [
+   "Ele escuta",
+   "Escutem! (plural)",
+   "Tu escutas"
+  ],
+  "explain": "ἄκουε = Escuta! (singular)."
+ },
+ {
+  "id": "q190",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μὴ βλέπετε",
+  "correct": "Não olhem! (plural)",
+  "wrong": [
+   "Vocês não olham",
+   "Não olhe! (singular)",
+   "Olhem! (plural)"
+  ],
+  "explain": "μή + imperativo forma a ordem negativa."
+ },
+ {
+  "id": "q191",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ὦ Ἡγέστρατε, μὴ μένε",
+  "correct": "Hegéstrato, não espere! (singular)",
+  "wrong": [
+   "Hegéstrato, espere! (singular)",
+   "Hegéstrato não espera",
+   "Hegéstrato, não esperem! (plural)"
+  ],
+  "explain": "ὦ Ἡγέστρατε, μὴ μένε = Hegéstrato, não espere! (singular)."
+ },
+ {
+  "id": "q192",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μὴ εἰσβαίνετε",
+  "correct": "Não embarquem! (plural)",
+  "wrong": [
+   "Não embarque! (singular)",
+   "Vocês não embarcam",
+   "Embarquem! (plural)"
+  ],
+  "explain": "μὴ εἰσβαίνετε = Não embarquem! (plural)."
+ },
+ {
+  "id": "q193",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "καταβαίνετε",
+  "correct": "Vocês descem, ou: desçam!",
+  "wrong": [
+   "Desce! (singular)",
+   "Ele desce",
+   "Eles descem"
+  ],
+  "explain": "A forma é a mesma na 2ª pessoa do plural do indicativo e no imperativo plural; só o contexto decide."
+ },
+ {
+  "id": "q194",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "φεύγετε",
+  "correct": "Vocês fogem, ou: fujam!",
+  "wrong": [
+   "Foge! (singular)",
+   "Ele foge",
+   "Eles fogem"
+  ],
+  "explain": "A forma é a mesma na 2ª pessoa do plural do indicativo e no imperativo plural; só o contexto decide."
+ },
+ {
+  "id": "q195",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles ouvem” em grego?",
+  "correct": "ἀκούουσι(ν)",
+  "wrong": [
+   "ἀκούει",
+   "ἀκούομεν",
+   "ἀκούετε"
+  ],
+  "greekOpts": true,
+  "explain": "ἀκούουσι(ν) = eles ouvem."
+ },
+ {
+  "id": "q196",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “ela olha para” em grego?",
+  "correct": "βλέπει",
+  "wrong": [
+   "βλέπουσι(ν)",
+   "βλέπεις",
+   "βλέπε"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπει = ela olha para."
+ },
+ {
+  "id": "q197",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “vocês perseguem” em grego?",
+  "correct": "διώκετε",
+  "wrong": [
+   "διώκουσι(ν)",
+   "διώκεις",
+   "διώκομεν"
+  ],
+  "greekOpts": true,
+  "explain": "διώκετε = vocês perseguem."
+ },
+ {
+  "id": "q198",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eu vou” em grego?",
+  "correct": "βαίνω",
+  "wrong": [
+   "βαίνεις",
+   "βαίνομεν",
+   "βαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βαίνω = eu vou."
+ },
+ {
+  "id": "q199",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles não ficam” em grego?",
+  "correct": "οὐ μένουσι(ν)",
+  "wrong": [
+   "οὐ μένει",
+   "μὴ μένετε",
+   "οὐ μένομεν"
+  ],
+  "greekOpts": true,
+  "explain": "Negação do indicativo com οὐ: οὐ μένουσι(ν)."
+ },
+ {
+  "id": "q200",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “ele está fugindo” em grego?",
+  "correct": "φεύγει",
+  "wrong": [
+   "φεύγεις",
+   "φεύγουσι(ν)",
+   "φεύγομεν"
+  ],
+  "greekOpts": true,
+  "explain": "O presente grego cobre “foge”, “está fugindo” e “faz fugir”: φεύγει."
+ },
+ {
+  "id": "q201",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles perseguem” em grego?",
+  "correct": "διώκουσι(ν)",
+  "wrong": [
+   "διώκει",
+   "διώκετε",
+   "διώκομεν"
+  ],
+  "greekOpts": true,
+  "explain": "διώκουσι(ν) = eles perseguem."
+ },
+ {
+  "id": "q202",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “tu olhas” em grego?",
+  "correct": "βλέπεις",
+  "wrong": [
+   "βλέπει",
+   "βλέπετε",
+   "βλέπομεν"
+  ],
+  "greekOpts": true,
+  "explain": "βλέπεις = tu olhas."
+ },
+ {
+  "id": "q203",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “nós esperamos” em grego?",
+  "correct": "μένομεν",
+  "wrong": [
+   "μένετε",
+   "μένουσι(ν)",
+   "μένω"
+  ],
+  "greekOpts": true,
+  "explain": "μένομεν = nós esperamos."
+ },
+ {
+  "id": "q204",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “ele não ouve” em grego?",
+  "correct": "οὐκ ἀκούει",
+  "wrong": [
+   "οὐκ ἀκούεις",
+   "οὐκ ἀκούουσι(ν)",
+   "μὴ ἄκουε"
+  ],
+  "greekOpts": true,
+  "explain": "οὐκ aparece antes de vogal com espírito brando."
+ },
+ {
+  "id": "q205",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “não vá! (singular)” em grego?",
+  "correct": "μὴ βαῖνε",
+  "wrong": [
+   "μὴ βαίνετε",
+   "οὐ βαίνει",
+   "βαῖνε"
+  ],
+  "greekOpts": true,
+  "explain": "Ordem negativa: μή + imperativo."
+ },
+ {
+  "id": "q206",
+  "secao": "1C-D",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “não vão! (plural, ordem)” em grego?",
+  "correct": "μὴ βαίνετε",
+  "wrong": [
+   "μὴ βαῖνε",
+   "οὐ βαίνουσι(ν)",
+   "βαίνετε"
+  ],
+  "greekOpts": true,
+  "explain": "Ordem negativa: μή + imperativo plural."
+ },
+ {
+  "id": "q207",
+  "secao": "1C-D",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "διὰ τί, literalmente “por causa de quê?”, tem o sentido de…",
+  "correct": "“por quê?”",
+  "wrong": [
+   "“por isso”",
+   "“quando?”",
+   "“onde?”"
+  ],
+  "explain": "Veja a diferença entre τί (“o quê?”) e τι (“algo”)."
+ },
+ {
+  "id": "q208",
+  "secao": "1C-D",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "πόθεν e ποῖ significam, respectivamente…",
+  "correct": "“de onde?” e “para onde?”",
+  "wrong": [
+   "“para onde?” e “de onde?”",
+   "“quando?” e “por quê?”",
+   "“onde?” e “quem?”"
+  ],
+  "explain": "O sufixo -θεν indica “de” (κάτωθεν = “de baixo”). ποῦ é “onde?”."
+ },
+ {
+  "id": "q209",
+  "secao": "1C-D",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "No texto, ἀληθῆ (como em “não diz ἀληθῆ”) significa…",
+  "correct": "a verdade",
+  "wrong": [
+   "a mentira",
+   "o machado",
+   "o navio"
+  ],
+  "explain": "ἀληθῆ é neutro plural de ἀληθής usado como substantivo."
+ },
+ {
+  "id": "q210",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Formação de advérbios",
+  "prompt": "Qual é o advérbio de καλός (“belo”)?",
+  "correct": "καλῶς",
+  "wrong": [
+   "καλόν",
+   "καλά",
+   "καλοῦ"
+  ],
+  "greekOpts": true,
+  "explain": "Gen. pl. m. καλῶν → καλῶς (o ν final vira ς)."
+ },
+ {
+  "id": "q211",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Formação de advérbios",
+  "prompt": "Qual é o advérbio de κακός (“mau”)?",
+  "correct": "κακῶς",
+  "wrong": [
+   "κακόν",
+   "κακά",
+   "κακοῦ"
+  ],
+  "greekOpts": true,
+  "explain": "Gen. pl. m. κακῶν → κακῶς."
+ },
+ {
+  "id": "q212",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Formação de advérbios",
+  "prompt": "Qual é o advérbio de σαφής (“claro”)?",
+  "correct": "σαφῶς",
+  "wrong": [
+   "σαφές",
+   "σαφέως",
+   "σαφοῦς"
+  ],
+  "greekOpts": true,
+  "explain": "Gen. pl. σαφῶν → σαφῶς."
+ },
+ {
+  "id": "q213",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Formação de advérbios",
+  "prompt": "Qual é o advérbio de βαθύς (“fundo”, gen. pl. βαθέων)?",
+  "correct": "βαθέως",
+  "wrong": [
+   "βαθύς",
+   "βαθῶς",
+   "βαθέος"
+  ],
+  "greekOpts": true,
+  "explain": "Gen. pl. βαθέων → βαθέως."
+ },
+ {
+  "id": "q214",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Formação de advérbios",
+  "prompt": "Qual é o advérbio de ἀκριβής (“preciso”)?",
+  "correct": "ἀκριβῶς",
+  "wrong": [
+   "ἀκριβές",
+   "ἀκριβέως",
+   "ἀκριβοῦς"
+  ],
+  "greekOpts": true,
+  "explain": "Gen. pl. ἀκριβῶν → ἀκριβῶς."
+ },
+ {
+  "id": "q215",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Advérbios",
+  "prompt": "Como se formam, em geral, os advérbios gregos?",
+  "correct": "Troca-se o ν final do genitivo plural masculino do adjetivo por ς",
+  "wrong": [
+   "Acrescenta-se -ως ao nominativo",
+   "Troca-se o ς do nominativo por ν",
+   "Usa-se o dativo singular"
+  ],
+  "explain": "καλῶν → καλῶς; βαθέων → βαθέως."
+ },
+ {
+  "id": "q216",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "advérbio",
+  "tag": "Advérbios",
+  "prompt": "Os advérbios gregos mudam de forma?",
+  "correct": "Não: são invariáveis",
+  "wrong": [
+   "Sim, concordam em gênero",
+   "Sim, concordam em caso",
+   "Sim, têm plural"
+  ],
+  "explain": "Adjetivos concordam; advérbios não."
+ },
+ {
+  "id": "q217",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "Partículas",
+  "prompt": "Em ὁ μὲν Ἡγέστρατος … οἱ δὲ ναῦται …, o que fazem μέν e δέ?",
+  "correct": "Marcam contraste e nunca abrem a frase",
+  "wrong": [
+   "Marcam pergunta",
+   "Marcam negação",
+   "Marcam o vocativo"
+  ],
+  "explain": "“Por um lado … por outro”."
+ },
+ {
+  "id": "q218",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "verbo contrato",
+  "tag": "Verbos contratos",
+  "prompt": "O que são verbos contratos?",
+  "correct": "Verbos cujo radical termina em α, ε ou ο, que se fundem com as terminações",
+  "wrong": [
+   "Verbos que só existem no imperativo",
+   "Verbos sem terminações de pessoa",
+   "Verbos que não têm plural"
+  ],
+  "explain": "ὁράω, ποιέω e δηλόω são os modelos."
+ },
+ {
+  "id": "q219",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "verbo contrato",
+  "tag": "Verbos contratos",
+  "prompt": "Quais são os três tipos de verbos contratos?",
+  "correct": "α-contratos, ε-contratos e ο-contratos",
+  "wrong": [
+   "α-, η- e ω-contratos",
+   "ο-, ι- e υ-contratos",
+   "Só α- e ε-contratos"
+  ],
+  "explain": "Exemplos: ὁράω (α), ποιέω (ε), δηλόω (ο)."
+ },
+ {
+  "id": "q220",
+  "secao": "1E-F",
+  "area": "gramática",
+  "topico": "verbo contrato",
+  "tag": "Verbos contratos",
+  "prompt": "Como o acento distingue ποίει de ποιεῖ?",
+  "correct": "ποίει é o imperativo singular (“faze!”); ποιεῖ é o indicativo (“ele faz”)",
+  "wrong": [
+   "ποίει é plural e ποιεῖ é singular",
+   "ποίει é passado e ποιεῖ é presente",
+   "Não há diferença de sentido"
+  ],
+  "explain": "Preste atenção ao acento dos ε-contratos."
+ },
+ {
+  "id": "q221",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ὁράω (ὁρῶ): qual é a 1ª pessoa do singular (eu)?",
+  "correct": "ὁρῶ",
+  "wrong": [
+   "ὁρᾷς",
+   "ὁρᾷ",
+   "ὁρῶμεν",
+   "ὁρᾶτε",
+   "ὁρῶσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρῶ = 1ª pessoa do singular (eu) de ὁράω."
+ },
+ {
+  "id": "q222",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ὁράω (ὁρῶ): qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "ὁρᾷς",
+  "wrong": [
+   "ὁρῶ",
+   "ὁρᾷ",
+   "ὁρῶμεν",
+   "ὁρᾶτε",
+   "ὁρῶσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρᾷς = 2ª pessoa do singular (tu, você) de ὁράω."
+ },
+ {
+  "id": "q223",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ὁράω (ὁρῶ): qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "ὁρᾷ",
+  "wrong": [
+   "ὁρῶ",
+   "ὁρᾷς",
+   "ὁρῶμεν",
+   "ὁρᾶτε",
+   "ὁρῶσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρᾷ = 3ª pessoa do singular (ele, ela) de ὁράω."
+ },
+ {
+  "id": "q224",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ὁράω (ὁρῶ): qual é a 1ª pessoa do plural (nós)?",
+  "correct": "ὁρῶμεν",
+  "wrong": [
+   "ὁρῶ",
+   "ὁρᾷς",
+   "ὁρᾷ",
+   "ὁρᾶτε",
+   "ὁρῶσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρῶμεν = 1ª pessoa do plural (nós) de ὁράω."
+ },
+ {
+  "id": "q225",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ὁράω (ὁρῶ): qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "ὁρᾶτε",
+  "wrong": [
+   "ὁρῶ",
+   "ὁρᾷς",
+   "ὁρᾷ",
+   "ὁρῶμεν",
+   "ὁρῶσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρᾶτε = 2ª pessoa do plural (vós, vocês) de ὁράω."
+ },
+ {
+  "id": "q226",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ὁράω (ὁρῶ): qual é a 3ª pessoa do plural (eles)?",
+  "correct": "ὁρῶσι(ν)",
+  "wrong": [
+   "ὁρῶ",
+   "ὁρᾷς",
+   "ὁρᾷ",
+   "ὁρῶμεν",
+   "ὁρᾶτε"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρῶσι(ν) = 3ª pessoa do plural (eles) de ὁράω."
+ },
+ {
+  "id": "q227",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ποιέω (ποιῶ): qual é a 1ª pessoa do singular (eu)?",
+  "correct": "ποιῶ",
+  "wrong": [
+   "ποιεῖς",
+   "ποιεῖ",
+   "ποιοῦμεν",
+   "ποιεῖτε",
+   "ποιοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ποιῶ = 1ª pessoa do singular (eu) de ποιέω."
+ },
+ {
+  "id": "q228",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ποιέω (ποιῶ): qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "ποιεῖς",
+  "wrong": [
+   "ποιῶ",
+   "ποιεῖ",
+   "ποιοῦμεν",
+   "ποιεῖτε",
+   "ποιοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ποιεῖς = 2ª pessoa do singular (tu, você) de ποιέω."
+ },
+ {
+  "id": "q229",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ποιέω (ποιῶ): qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "ποιεῖ",
+  "wrong": [
+   "ποιῶ",
+   "ποιεῖς",
+   "ποιοῦμεν",
+   "ποιεῖτε",
+   "ποιοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ποιεῖ = 3ª pessoa do singular (ele, ela) de ποιέω."
+ },
+ {
+  "id": "q230",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ποιέω (ποιῶ): qual é a 1ª pessoa do plural (nós)?",
+  "correct": "ποιοῦμεν",
+  "wrong": [
+   "ποιῶ",
+   "ποιεῖς",
+   "ποιεῖ",
+   "ποιεῖτε",
+   "ποιοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ποιοῦμεν = 1ª pessoa do plural (nós) de ποιέω."
+ },
+ {
+  "id": "q231",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ποιέω (ποιῶ): qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "ποιεῖτε",
+  "wrong": [
+   "ποιῶ",
+   "ποιεῖς",
+   "ποιεῖ",
+   "ποιοῦμεν",
+   "ποιοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ποιεῖτε = 2ª pessoa do plural (vós, vocês) de ποιέω."
+ },
+ {
+  "id": "q232",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de ποιέω (ποιῶ): qual é a 3ª pessoa do plural (eles)?",
+  "correct": "ποιοῦσι(ν)",
+  "wrong": [
+   "ποιῶ",
+   "ποιεῖς",
+   "ποιεῖ",
+   "ποιοῦμεν",
+   "ποιεῖτε"
+  ],
+  "greekOpts": true,
+  "explain": "ποιοῦσι(ν) = 3ª pessoa do plural (eles) de ποιέω."
+ },
+ {
+  "id": "q233",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de δηλόω (δηλῶ): qual é a 1ª pessoa do singular (eu)?",
+  "correct": "δηλῶ",
+  "wrong": [
+   "δηλοῖς",
+   "δηλοῖ",
+   "δηλοῦμεν",
+   "δηλοῦτε",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δηλῶ = 1ª pessoa do singular (eu) de δηλόω."
+ },
+ {
+  "id": "q234",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de δηλόω (δηλῶ): qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "δηλοῖς",
+  "wrong": [
+   "δηλῶ",
+   "δηλοῖ",
+   "δηλοῦμεν",
+   "δηλοῦτε",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῖς = 2ª pessoa do singular (tu, você) de δηλόω."
+ },
+ {
+  "id": "q235",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de δηλόω (δηλῶ): qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "δηλοῖ",
+  "wrong": [
+   "δηλῶ",
+   "δηλοῖς",
+   "δηλοῦμεν",
+   "δηλοῦτε",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῖ = 3ª pessoa do singular (ele, ela) de δηλόω."
+ },
+ {
+  "id": "q236",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de δηλόω (δηλῶ): qual é a 1ª pessoa do plural (nós)?",
+  "correct": "δηλοῦμεν",
+  "wrong": [
+   "δηλῶ",
+   "δηλοῖς",
+   "δηλοῖ",
+   "δηλοῦτε",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῦμεν = 1ª pessoa do plural (nós) de δηλόω."
+ },
+ {
+  "id": "q237",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de δηλόω (δηλῶ): qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "δηλοῦτε",
+  "wrong": [
+   "δηλῶ",
+   "δηλοῖς",
+   "δηλοῖ",
+   "δηλοῦμεν",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῦτε = 2ª pessoa do plural (vós, vocês) de δηλόω."
+ },
+ {
+  "id": "q238",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de δηλόω (δηλῶ): qual é a 3ª pessoa do plural (eles)?",
+  "correct": "δηλοῦσι(ν)",
+  "wrong": [
+   "δηλῶ",
+   "δηλοῖς",
+   "δηλοῖ",
+   "δηλοῦμεν",
+   "δηλοῦτε"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῦσι(ν) = 3ª pessoa do plural (eles) de δηλόω."
+ },
+ {
+  "id": "q239",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de βοηθέω (βοηθῶ): qual é a 1ª pessoa do singular (eu)?",
+  "correct": "βοηθῶ",
+  "wrong": [
+   "βοηθεῖς",
+   "βοηθεῖ",
+   "βοηθοῦμεν",
+   "βοηθεῖτε",
+   "βοηθοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθῶ = 1ª pessoa do singular (eu) de βοηθέω."
+ },
+ {
+  "id": "q240",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de βοηθέω (βοηθῶ): qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "βοηθεῖς",
+  "wrong": [
+   "βοηθῶ",
+   "βοηθεῖ",
+   "βοηθοῦμεν",
+   "βοηθεῖτε",
+   "βοηθοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθεῖς = 2ª pessoa do singular (tu, você) de βοηθέω."
+ },
+ {
+  "id": "q241",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de βοηθέω (βοηθῶ): qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "βοηθεῖ",
+  "wrong": [
+   "βοηθῶ",
+   "βοηθεῖς",
+   "βοηθοῦμεν",
+   "βοηθεῖτε",
+   "βοηθοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθεῖ = 3ª pessoa do singular (ele, ela) de βοηθέω."
+ },
+ {
+  "id": "q242",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de βοηθέω (βοηθῶ): qual é a 1ª pessoa do plural (nós)?",
+  "correct": "βοηθοῦμεν",
+  "wrong": [
+   "βοηθῶ",
+   "βοηθεῖς",
+   "βοηθεῖ",
+   "βοηθεῖτε",
+   "βοηθοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθοῦμεν = 1ª pessoa do plural (nós) de βοηθέω."
+ },
+ {
+  "id": "q243",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de βοηθέω (βοηθῶ): qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "βοηθεῖτε",
+  "wrong": [
+   "βοηθῶ",
+   "βοηθεῖς",
+   "βοηθεῖ",
+   "βοηθοῦμεν",
+   "βοηθοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθεῖτε = 2ª pessoa do plural (vós, vocês) de βοηθέω."
+ },
+ {
+  "id": "q244",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação contrata",
+  "prompt": "Presente do indicativo de βοηθέω (βοηθῶ): qual é a 3ª pessoa do plural (eles)?",
+  "correct": "βοηθοῦσι(ν)",
+  "wrong": [
+   "βοηθῶ",
+   "βοηθεῖς",
+   "βοηθεῖ",
+   "βοηθοῦμεν",
+   "βοηθεῖτε"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθοῦσι(ν) = 3ª pessoa do plural (eles) de βοηθέω."
+ },
+ {
+  "id": "q245",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de τιμά-ω (não precisa saber o significado).",
+  "correct": "τιμῶ",
+  "wrong": [
+   "τιμᾷ",
+   "τιμεῖ",
+   "τιμοῦ"
+  ],
+  "greekOpts": true,
+  "explain": "τιμά-ω: α + ω = ω. Resultado: τιμῶ."
+ },
+ {
+  "id": "q246",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de γαμέ-εις (não precisa saber o significado).",
+  "correct": "γαμεῖς",
+  "wrong": [
+   "γαμοῖς",
+   "γαμᾷς",
+   "γαμῆς"
+  ],
+  "greekOpts": true,
+  "explain": "γαμέ-εις: ε + ει = ει. Resultado: γαμεῖς."
+ },
+ {
+  "id": "q247",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de οἰκέ-ουσι (não precisa saber o significado).",
+  "correct": "οἰκοῦσι(ν)",
+  "wrong": [
+   "οἰκεῦσι(ν)",
+   "οἰκῶσι(ν)",
+   "οἰκοῖσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "οἰκέ-ουσι: ε + ου = ου. Resultado: οἰκοῦσι(ν)."
+ },
+ {
+  "id": "q248",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de σιγά-ομεν (não precisa saber o significado).",
+  "correct": "σιγῶμεν",
+  "wrong": [
+   "σιγοῦμεν",
+   "σιγᾶμεν",
+   "σιγεῖμεν"
+  ],
+  "greekOpts": true,
+  "explain": "σιγά-ομεν: α + ο = ω. Resultado: σιγῶμεν."
+ },
+ {
+  "id": "q249",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de ἀσεβέ-ετε (não precisa saber o significado).",
+  "correct": "ἀσεβεῖτε",
+  "wrong": [
+   "ἀσεβοῦτε",
+   "ἀσεβᾶτε",
+   "ἀσεβῆτε"
+  ],
+  "greekOpts": true,
+  "explain": "ἀσεβέ-ετε: ε + ε = ει. Resultado: ἀσεβεῖτε."
+ },
+ {
+  "id": "q250",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de ἀσθενέ-ει (não precisa saber o significado).",
+  "correct": "ἀσθενεῖ",
+  "wrong": [
+   "ἀσθενοῖ",
+   "ἀσθενᾷ",
+   "ἀσθενῇ"
+  ],
+  "greekOpts": true,
+  "explain": "ἀσθενέ-ει: ε + ει = ει. Resultado: ἀσθενεῖ."
+ },
+ {
+  "id": "q251",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de ἐλευθερό-ομεν (não precisa saber o significado).",
+  "correct": "ἐλευθεροῦμεν",
+  "wrong": [
+   "ἐλευθερῶμεν",
+   "ἐλευθεροῖμεν",
+   "ἐλευθερεῖμεν"
+  ],
+  "greekOpts": true,
+  "explain": "ἐλευθερό-ομεν: ο + ο = ου. Resultado: ἐλευθεροῦμεν."
+ },
+ {
+  "id": "q252",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de ἐξαπατά-ει (não precisa saber o significado).",
+  "correct": "ἐξαπατᾷ",
+  "wrong": [
+   "ἐξαπατεῖ",
+   "ἐξαπατοῖ",
+   "ἐξαπατῇ"
+  ],
+  "greekOpts": true,
+  "explain": "ἐξαπατά-ει: α + ει = ᾳ (o ι fica subscrito). Resultado: ἐξαπατᾷ."
+ },
+ {
+  "id": "q253",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de νοσέ-ω (não precisa saber o significado).",
+  "correct": "νοσῶ",
+  "wrong": [
+   "νοσοῦ",
+   "νοσεῖ",
+   "νοσᾷ"
+  ],
+  "greekOpts": true,
+  "explain": "νοσέ-ω: ε + ω = ω. Resultado: νοσῶ."
+ },
+ {
+  "id": "q254",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Regras de contração",
+  "prompt": "Escreva a forma contraída de τιμά-ετε (não precisa saber o significado).",
+  "correct": "τιμᾶτε",
+  "wrong": [
+   "τιμεῖτε",
+   "τιμοῦτε",
+   "τιμᾶται"
+  ],
+  "greekOpts": true,
+  "explain": "τιμά-ετε: α + ε = α. Resultado: τιμᾶτε."
+ },
+ {
+  "id": "q255",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Verbos contratos",
+  "prompt": "Qual é o resultado de α + ε?",
+  "correct": "α",
+  "wrong": [
+   "η",
+   "ει",
+   "ω"
+  ],
+  "greekOpts": true,
+  "explain": "Pela tabela: α + ε = α, mas ε + α = η."
+ },
+ {
+  "id": "q256",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Verbos contratos",
+  "prompt": "Qual é o resultado de ε + α?",
+  "correct": "η",
+  "wrong": [
+   "α",
+   "ει",
+   "ω"
+  ],
+  "greekOpts": true,
+  "explain": "A ordem importa: ε + α = η, enquanto α + ε = α."
+ },
+ {
+  "id": "q257",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Verbos contratos",
+  "prompt": "Qual é o resultado de ε + ε?",
+  "correct": "ει",
+  "wrong": [
+   "η",
+   "ου",
+   "ω"
+  ],
+  "greekOpts": true,
+  "explain": "ποιέ-ετε → ποιεῖτε."
+ },
+ {
+  "id": "q258",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Verbos contratos",
+  "prompt": "Qual é o resultado de ο + ε?",
+  "correct": "ου",
+  "wrong": [
+   "ει",
+   "ω",
+   "οι"
+  ],
+  "greekOpts": true,
+  "explain": "ο + ε/ο/ου = ου: δηλό-ετε → δηλοῦτε."
+ },
+ {
+  "id": "q259",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "contração",
+  "tag": "Verbos contratos",
+  "prompt": "Em ο-contratos, o que dá qualquer contração com ι?",
+  "correct": "οι",
+  "wrong": [
+   "ου",
+   "ω",
+   "ει"
+  ],
+  "greekOpts": true,
+  "explain": "δηλό-εις → δηλοῖς; δηλό-ει → δηλοῖ."
+ },
+ {
+  "id": "q260",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ὁρᾷς",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ὁρᾷς = 2ª pessoa do singular (tu, você)."
+ },
+ {
+  "id": "q261",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ὁρᾷ",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ὁρᾷ = 3ª pessoa do singular (ele, ela)."
+ },
+ {
+  "id": "q262",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ὁρῶσιν",
+  "correct": "3ª pessoa do plural (eles)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ὁρῶσιν = 3ª pessoa do plural (eles)."
+ },
+ {
+  "id": "q263",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ποιοῦμεν",
+  "correct": "1ª pessoa do plural (nós)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ποιοῦμεν = 1ª pessoa do plural (nós)."
+ },
+ {
+  "id": "q264",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "δηλοῦσιν",
+  "correct": "3ª pessoa do plural (eles)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "δηλοῦσιν = 3ª pessoa do plural (eles)."
+ },
+ {
+  "id": "q265",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βοηθεῖς",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "βοηθεῖς = 2ª pessoa do singular (tu, você)."
+ },
+ {
+  "id": "q266",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "δηλοῖς",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "δηλοῖς = 2ª pessoa do singular (tu, você)."
+ },
+ {
+  "id": "q267",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ποιεῖς",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ποιεῖς = 2ª pessoa do singular (tu, você)."
+ },
+ {
+  "id": "q268",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "δηλοῦτε",
+  "correct": "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "δηλοῦτε = 2ª pessoa do plural (vós, vocês) ou imperativo plural."
+ },
+ {
+  "id": "q269",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βοηθεῖ",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "βοηθεῖ = 3ª pessoa do singular (ele, ela)."
+ },
+ {
+  "id": "q270",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ὅρα",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "ὅρα = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q271",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ποίει",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "ποίει = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q272",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ποιεῖ",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ποιεῖ = 3ª pessoa do singular (ele, ela)."
+ },
+ {
+  "id": "q273",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "δήλου",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "δήλου = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q274",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "βοήθει",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "βοήθει = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q275",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "δίωκε",
+  "correct": "imperativo singular (ordem a uma pessoa)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês) ou imperativo plural",
+   "3ª pessoa do plural (eles)"
+  ],
+  "explain": "δίωκε = imperativo singular (ordem a uma pessoa)."
+ },
+ {
+  "id": "q276",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de ὁράω?",
+  "correct": "ὅρα",
+  "wrong": [
+   "ὁρᾷ",
+   "ὁρᾶτε",
+   "ὁρῶ"
+  ],
+  "greekOpts": true,
+  "explain": "ὅρα (s.) e ὁρᾶτε (pl.) = “vê!”."
+ },
+ {
+  "id": "q277",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo plural de δηλόω?",
+  "correct": "δηλοῦτε",
+  "wrong": [
+   "δήλου",
+   "δηλοῖτε",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δήλου (s.) e δηλοῦτε (pl.) = “mostra!”."
+ },
+ {
+  "id": "q278",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ὁρᾷς",
+  "correct": "Tu vês",
+  "wrong": [
+   "Ele vê",
+   "Eles veem",
+   "Vê! (singular)"
+  ],
+  "explain": "ὁρᾷς = Tu vês."
+ },
+ {
+  "id": "q279",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ὁρᾷ",
+  "correct": "Ele/ela vê",
+  "wrong": [
+   "Tu vês",
+   "Eles veem",
+   "Nós vemos"
+  ],
+  "explain": "ὁρᾷ = Ele/ela vê."
+ },
+ {
+  "id": "q280",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ὁρῶσιν",
+  "correct": "Eles veem",
+  "wrong": [
+   "Ele vê",
+   "Nós vemos",
+   "Tu vês"
+  ],
+  "explain": "ὁρῶσιν = Eles veem."
+ },
+ {
+  "id": "q281",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ποιοῦμεν",
+  "correct": "Nós fazemos",
+  "wrong": [
+   "Eles fazem",
+   "Vocês fazem",
+   "Eu faço"
+  ],
+  "explain": "ποιοῦμεν = Nós fazemos."
+ },
+ {
+  "id": "q282",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "δηλοῦσιν",
+  "correct": "Eles mostram",
+  "wrong": [
+   "Ele mostra",
+   "Nós mostramos",
+   "Mostrem! (plural)"
+  ],
+  "explain": "δηλοῦσιν = 3ª pessoa do plural; o ν é o ν móvel."
+ },
+ {
+  "id": "q283",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βοηθεῖς",
+  "correct": "Tu ajudas",
+  "wrong": [
+   "Ele ajuda",
+   "Ajuda! (singular)",
+   "Eles ajudam"
+  ],
+  "explain": "βοηθεῖς = Tu ajudas."
+ },
+ {
+  "id": "q284",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "δηλοῖς",
+  "correct": "Tu mostras",
+  "wrong": [
+   "Ele mostra",
+   "Eles mostram",
+   "Mostra! (singular)"
+  ],
+  "explain": "δηλοῖς = Tu mostras."
+ },
+ {
+  "id": "q285",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ποιεῖς",
+  "correct": "Tu fazes",
+  "wrong": [
+   "Ele faz",
+   "Faze! (singular)",
+   "Vocês fazem"
+  ],
+  "explain": "ποιεῖς = Tu fazes."
+ },
+ {
+  "id": "q286",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "δηλοῦτε",
+  "correct": "Vocês mostram, ou: mostrem!",
+  "wrong": [
+   "Tu mostras",
+   "Eles mostram",
+   "Mostra! (singular)"
+  ],
+  "explain": "A 2ª pessoa do plural do indicativo e o imperativo plural têm a mesma forma."
+ },
+ {
+  "id": "q287",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βοηθεῖ",
+  "correct": "Ele/ela ajuda",
+  "wrong": [
+   "Ajuda! (singular)",
+   "Tu ajudas",
+   "Eles ajudam"
+  ],
+  "explain": "βοηθεῖ (indicativo) difere de βοήθει (imperativo) só pelo acento."
+ },
+ {
+  "id": "q288",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ὅρα",
+  "correct": "Vê! (singular)",
+  "wrong": [
+   "Ele vê",
+   "Vejam! (plural)",
+   "Tu vês"
+  ],
+  "explain": "ὅρα = Vê! (singular)."
+ },
+ {
+  "id": "q289",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ποίει",
+  "correct": "Faze! (singular)",
+  "wrong": [
+   "Ele faz",
+   "Fazei! (plural)",
+   "Tu fazes"
+  ],
+  "explain": "ποίει (ordem) difere de ποιεῖ (ele faz) só pelo acento."
+ },
+ {
+  "id": "q290",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ποιεῖ",
+  "correct": "Ele/ela faz",
+  "wrong": [
+   "Faze! (singular)",
+   "Tu fazes",
+   "Eles fazem"
+  ],
+  "explain": "ποιεῖ (indicativo) difere de ποίει (imperativo) só pelo acento."
+ },
+ {
+  "id": "q291",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μὴ δηλοῦτε",
+  "correct": "Não mostrem! (plural)",
+  "wrong": [
+   "Vocês não mostram",
+   "Não mostre! (singular)",
+   "Mostrem! (plural)"
+  ],
+  "explain": "μὴ δηλοῦτε = Não mostrem! (plural)."
+ },
+ {
+  "id": "q292",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μένε",
+  "correct": "Fica! (singular)",
+  "wrong": [
+   "Ele fica",
+   "Ficai! (plural)",
+   "Tu ficas"
+  ],
+  "explain": "μένε = Fica! (singular)."
+ },
+ {
+  "id": "q293",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "μὴ δήλου",
+  "correct": "Não mostres! (singular)",
+  "wrong": [
+   "Não mostrem! (plural)",
+   "Ele não mostra",
+   "Mostra! (singular)"
+  ],
+  "explain": "μὴ δήλου = Não mostres! (singular)."
+ },
+ {
+  "id": "q294",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "δηλοῖ",
+  "correct": "Ele/ela mostra",
+  "wrong": [
+   "Tu mostras",
+   "Mostra! (singular)",
+   "Eles mostram"
+  ],
+  "explain": "δηλοῖ = Ele/ela mostra."
+ },
+ {
+  "id": "q295",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "βαίνετε",
+  "correct": "Vocês vão, ou: vão!",
+  "wrong": [
+   "Tu vais",
+   "Ele vai",
+   "Vai! (singular)"
+  ],
+  "explain": "O livro pede duas traduções: o indicativo e o imperativo plural coincidem."
+ },
+ {
+  "id": "q296",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles veem” em grego?",
+  "correct": "ὁρῶσι(ν)",
+  "wrong": [
+   "ὁρᾷ",
+   "ὁρῶμεν",
+   "ὁρᾶτε"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρῶσι(ν) = eles veem."
+ },
+ {
+  "id": "q297",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “ela faz” em grego?",
+  "correct": "ποιεῖ",
+  "wrong": [
+   "ποιεῖς",
+   "ποιοῦσι(ν)",
+   "ποίει"
+  ],
+  "greekOpts": true,
+  "explain": "ποιεῖ = ela faz."
+ },
+ {
+  "id": "q298",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “vocês fazem” em grego?",
+  "correct": "ποιεῖτε",
+  "wrong": [
+   "ποιοῦμεν",
+   "ποιεῖς",
+   "ποιῶ"
+  ],
+  "greekOpts": true,
+  "explain": "ποιεῖτε = vocês fazem."
+ },
+ {
+  "id": "q299",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eu mostro” em grego?",
+  "correct": "δηλῶ",
+  "wrong": [
+   "δηλοῖς",
+   "δηλοῖ",
+   "δηλοῦμεν"
+  ],
+  "greekOpts": true,
+  "explain": "δηλῶ = eu mostro."
+ },
+ {
+  "id": "q300",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles estão ajudando” em grego?",
+  "correct": "βοηθοῦσι(ν)",
+  "wrong": [
+   "βοηθεῖ",
+   "βοηθοῦμεν",
+   "βοηθεῖτε"
+  ],
+  "greekOpts": true,
+  "explain": "βοηθοῦσι(ν) = eles estão ajudando."
+ },
+ {
+  "id": "q301",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles fazem” em grego?",
+  "correct": "ποιοῦσι(ν)",
+  "wrong": [
+   "ποιεῖ",
+   "ποιεῖτε",
+   "ποιοῦμεν"
+  ],
+  "greekOpts": true,
+  "explain": "ποιοῦσι(ν) = eles fazem."
+ },
+ {
+  "id": "q302",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “tu mostras” em grego?",
+  "correct": "δηλοῖς",
+  "wrong": [
+   "δηλοῖ",
+   "δηλοῦτε",
+   "δηλῶ"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῖς = tu mostras."
+ },
+ {
+  "id": "q303",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “nós vemos” em grego?",
+  "correct": "ὁρῶμεν",
+  "wrong": [
+   "ὁρῶσι(ν)",
+   "ὁρᾶτε",
+   "ὁρῶ"
+  ],
+  "greekOpts": true,
+  "explain": "ὁρῶμεν = nós vemos."
+ },
+ {
+  "id": "q304",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “não esperem! (plural)” em grego?",
+  "correct": "μὴ μένετε",
+  "wrong": [
+   "μὴ μένε",
+   "οὐ μένουσι(ν)",
+   "μένετε"
+  ],
+  "greekOpts": true,
+  "explain": "μὴ μένετε = não esperem! (plural)."
+ },
+ {
+  "id": "q305",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “persegue! (singular)” em grego?",
+  "correct": "δίωκε",
+  "wrong": [
+   "διώκεις",
+   "διώκετε",
+   "διώκει"
+  ],
+  "greekOpts": true,
+  "explain": "δίωκε = persegue! (singular)."
+ },
+ {
+  "id": "q306",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “mostrem! (plural)” em grego?",
+  "correct": "δηλοῦτε",
+  "wrong": [
+   "δήλου",
+   "δηλοῖτε",
+   "δηλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δηλοῦτε é a 2ª pessoa do plural e também o imperativo plural."
+ },
+ {
+  "id": "q307",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “não ouças! (singular)” em grego?",
+  "correct": "μὴ ἄκουε",
+  "wrong": [
+   "μὴ ἀκούετε",
+   "οὐκ ἀκούεις",
+   "ἄκουε"
+  ],
+  "greekOpts": true,
+  "explain": "μὴ ἄκουε = não ouças! (singular)."
+ },
+ {
+  "id": "q308",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “ajuda! (singular)” em grego?",
+  "correct": "βοήθει",
+  "wrong": [
+   "βοηθεῖ",
+   "βοηθεῖτε",
+   "βοήθου"
+  ],
+  "greekOpts": true,
+  "explain": "βοήθει = ajuda! (singular)."
+ },
+ {
+  "id": "q309",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “não faças! (singular)” em grego?",
+  "correct": "μὴ ποίει",
+  "wrong": [
+   "μὴ ποιεῖ",
+   "μὴ ποιεῖτε",
+   "οὐ ποιεῖς"
+  ],
+  "greekOpts": true,
+  "explain": "μὴ ποίει = não faças! (singular)."
+ },
+ {
+  "id": "q310",
+  "secao": "1E-F",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “vê! (singular)” em grego?",
+  "correct": "ὅρα",
+  "wrong": [
+   "ὁρᾷ",
+   "ὁρᾶτε",
+   "ὁρᾷς"
+  ],
+  "greekOpts": true,
+  "explain": "ὅρα = vê! (singular)."
+ },
+ {
+  "id": "q311",
+  "secao": "1E-F",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "ποῦ e ποῖ significam, respectivamente…",
+  "correct": "“onde?” e “para onde?”",
+  "wrong": [
+   "“para onde?” e “onde?”",
+   "“de onde?” e “onde?”",
+   "“quem?” e “o quê?”"
+  ],
+  "explain": "πόθεν é “de onde?”."
+ },
+ {
+  "id": "q312",
+  "secao": "1E-F",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "οἴμοι é…",
+  "correct": "uma interjeição: “ai de mim!”",
+  "wrong": [
+   "uma pergunta: “para onde?”",
+   "uma negação: “nada”",
+   "um advérbio: “claramente”"
+  ],
+  "explain": "Expressa lamento ou susto."
+ },
+ {
+  "id": "q313",
+  "secao": "1E-F",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "O que significa σεαυτόν?",
+  "correct": "“você mesmo” (reflexivo da 2ª pessoa do singular)",
+  "wrong": [
+   "“nós mesmos”",
+   "“ele mesmo”",
+   "“ninguém”"
+  ],
+  "explain": "σεαυτόν é acusativo masculino singular."
+ }
+]
