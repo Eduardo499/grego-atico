@@ -45,7 +45,28 @@ Código sob licença MIT (veja `LICENSE`).
 `dados/perguntas.json` guarda todas as perguntas (seção, área, tópico, enunciado, alternativas e explicação). Para alterar uma pergunta, edite o JSON e rode:
 
 ```
-python3 tools/embutir_perguntas.py dados/perguntas.json index.html
+python3 tools/embutir_perguntas.py
 ```
 
 O quiz de vocabulário por palavra continua gerado a partir da lista da aba Vocabulário.
+
+## Estrutura do código
+
+```
+index.html            marcação e ligação dos arquivos
+css/estilo.css        estilos
+js/utilidades.js      funções básicas e armazenamento local
+js/dados/             dados: artigo, vocabulário (palavras.js), perguntas (gerado), leituras
+js/quizzes.js         lista de quizzes e seleção de perguntas
+js/rodada.js          montagem de uma rodada
+js/telas/             telas: quiz, vocabulário, pronúncia, leitura, referência, palavra
+js/analises/          análises das palavras, por seção
+js/app.js             rotas, teclado e marcação do grego
+dados/                banco de perguntas (JSON) e resumo
+tools/                scripts de manutenção
+sw.js                 uso offline
+```
+
+Os arquivos JS são scripts comuns carregados em ordem (a ordem está em `index.html`), então o app continua abrindo direto do arquivo, sem servidor nem instalação.
+
+`python3 tools/montar_artefato.py saida.html` junta tudo em um arquivo único (usado no artefato do Claude).
