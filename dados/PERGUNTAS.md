@@ -1,6 +1,6 @@
 # Banco de perguntas dos quizzes
 
-Arquivo de dados: `perguntas.json` (313 perguntas). Cada pergunta tem `secao`, `area` (gramática, conjugação, tradução, vocabulário) e `topico`.
+Arquivo de dados: `perguntas.json` (454 perguntas). Cada pergunta tem `secao`, `area` (gramática, conjugação, tradução, vocabulário) e `topico`.
 
 Áreas: **gramática** (casos, concordância, artigo, preposições, partículas, vocativo, advérbios, conceitos), **conjugação** (formar, identificar e contrair formas verbais, imperativo), **tradução** (frases e formas, grego ↔ português), **vocabulário** (sentido e uso de palavras; os quizzes de vocabulário por palavra são gerados a partir da lista da aba Vocabulário).
 
@@ -64,3 +64,29 @@ Arquivo de dados: `perguntas.json` (313 perguntas). Cada pergunta tem `secao`, `
 
 ## 1E-F · vocabulário (3)
 - uso e sentido: 3
+
+## 1G · gramática (62)
+- adjetivo ἡμέτερος: 15
+- caso: 8
+- declinação 2a: 8
+- declinação 2b: 5
+- neutro: 6
+- partícula: 5
+- preposição: 7
+- preposição e artigo: 8
+
+## 1G · conjugação (43)
+- completar a frase: 5
+- conjugar: 24
+- identificar a forma verbal: 9
+- imperativo (formas): 5
+
+## 1G · tradução (32)
+- expressão (grego → português): 6
+- expressão (português → grego): 7
+- forma verbal (grego → português): 8
+- forma verbal (português → grego): 4
+- frase: 7
+
+## 1G · vocabulário (4)
+- uso e sentido: 4

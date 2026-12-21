@@ -6041,5 +6041,2690 @@
    "“ninguém”"
   ],
   "explain": "σεαυτόν é acusativo masculino singular."
+ },
+ {
+  "id": "q314",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o acusativo singular de ἄνθρωπος?",
+  "correct": "ἄνθρωπον",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἀνθρώπου",
+   "ἀνθρώπῳ",
+   "ἄνθρωπε",
+   "ἄνθρωποι",
+   "ἀνθρώπους",
+   "ἀνθρώπων",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἄνθρωπον = acusativo singular de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q315",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o genitivo singular de ἄνθρωπος?",
+  "correct": "ἀνθρώπου",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπῳ",
+   "ἄνθρωπε",
+   "ἄνθρωποι",
+   "ἀνθρώπους",
+   "ἀνθρώπων",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνθρώπου = genitivo singular de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q316",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o dativo singular de ἄνθρωπος?",
+  "correct": "ἀνθρώπῳ",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπου",
+   "ἄνθρωπε",
+   "ἄνθρωποι",
+   "ἀνθρώπους",
+   "ἀνθρώπων",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνθρώπῳ = dativo singular de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q317",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o vocativo singular de ἄνθρωπος?",
+  "correct": "ἄνθρωπε",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπου",
+   "ἀνθρώπῳ",
+   "ἄνθρωποι",
+   "ἀνθρώπους",
+   "ἀνθρώπων",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἄνθρωπε = vocativo singular de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q318",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o nominativo plural de ἄνθρωπος?",
+  "correct": "ἄνθρωποι",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπου",
+   "ἀνθρώπῳ",
+   "ἄνθρωπε",
+   "ἀνθρώπους",
+   "ἀνθρώπων",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἄνθρωποι = nominativo plural de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q319",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o acusativo plural de ἄνθρωπος?",
+  "correct": "ἀνθρώπους",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπου",
+   "ἀνθρώπῳ",
+   "ἄνθρωπε",
+   "ἄνθρωποι",
+   "ἀνθρώπων",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνθρώπους = acusativo plural de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q320",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o genitivo plural de ἄνθρωπος?",
+  "correct": "ἀνθρώπων",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπου",
+   "ἀνθρώπῳ",
+   "ἄνθρωπε",
+   "ἄνθρωποι",
+   "ἀνθρώπους",
+   "ἀνθρώποις"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνθρώπων = genitivo plural de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q321",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2a",
+  "tag": "Substantivos 2a",
+  "prompt": "Qual é o dativo plural de ἄνθρωπος?",
+  "correct": "ἀνθρώποις",
+  "wrong": [
+   "ἄνθρωπος",
+   "ἄνθρωπον",
+   "ἀνθρώπου",
+   "ἀνθρώπῳ",
+   "ἄνθρωπε",
+   "ἄνθρωποι",
+   "ἀνθρώπους",
+   "ἀνθρώπων"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνθρώποις = dativo plural de ἄνθρωπος (tipo 2a)."
+ },
+ {
+  "id": "q322",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2b",
+  "tag": "Substantivos 2b (neutros)",
+  "prompt": "Qual é o genitivo singular de ἔργον?",
+  "correct": "ἔργου",
+  "wrong": [
+   "ἔργον",
+   "ἔργῳ",
+   "ἔργα",
+   "ἔργων",
+   "ἔργοις"
+  ],
+  "greekOpts": true,
+  "explain": "ἔργου = genitivo singular de ἔργον (tipo 2b)."
+ },
+ {
+  "id": "q323",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2b",
+  "tag": "Substantivos 2b (neutros)",
+  "prompt": "Qual é o dativo singular de ἔργον?",
+  "correct": "ἔργῳ",
+  "wrong": [
+   "ἔργον",
+   "ἔργου",
+   "ἔργα",
+   "ἔργων",
+   "ἔργοις"
+  ],
+  "greekOpts": true,
+  "explain": "ἔργῳ = dativo singular de ἔργον (tipo 2b)."
+ },
+ {
+  "id": "q324",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2b",
+  "tag": "Substantivos 2b (neutros)",
+  "prompt": "Qual é o nominativo plural de ἔργον?",
+  "correct": "ἔργα",
+  "wrong": [
+   "ἔργον",
+   "ἔργου",
+   "ἔργῳ",
+   "ἔργων",
+   "ἔργοις"
+  ],
+  "greekOpts": true,
+  "explain": "ἔργα = nominativo plural de ἔργον (tipo 2b)."
+ },
+ {
+  "id": "q325",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2b",
+  "tag": "Substantivos 2b (neutros)",
+  "prompt": "Qual é o genitivo plural de ἔργον?",
+  "correct": "ἔργων",
+  "wrong": [
+   "ἔργον",
+   "ἔργου",
+   "ἔργῳ",
+   "ἔργα",
+   "ἔργοις"
+  ],
+  "greekOpts": true,
+  "explain": "ἔργων = genitivo plural de ἔργον (tipo 2b)."
+ },
+ {
+  "id": "q326",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "declinação 2b",
+  "tag": "Substantivos 2b (neutros)",
+  "prompt": "Qual é o dativo plural de ἔργον?",
+  "correct": "ἔργοις",
+  "wrong": [
+   "ἔργον",
+   "ἔργου",
+   "ἔργῳ",
+   "ἔργα",
+   "ἔργων"
+  ],
+  "greekOpts": true,
+  "explain": "ἔργοις = dativo plural de ἔργον (tipo 2b)."
+ },
+ {
+  "id": "q327",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "τοῦ ἐμπορίου",
+  "correct": "genitivo singular",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "dativo singular",
+   "vocativo singular",
+   "nominativo plural",
+   "acusativo plural",
+   "genitivo plural",
+   "dativo plural"
+  ],
+  "explain": "τοῦ e -ου marcam o genitivo singular."
+ },
+ {
+  "id": "q328",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "τοῖς λέμβοις",
+  "correct": "dativo plural",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "genitivo singular",
+   "dativo singular",
+   "vocativo singular",
+   "nominativo plural",
+   "acusativo plural",
+   "genitivo plural"
+  ],
+  "explain": "τοῖς e -οις marcam o dativo plural."
+ },
+ {
+  "id": "q329",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "τοὺς φίλους",
+  "correct": "acusativo plural",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "genitivo singular",
+   "dativo singular",
+   "vocativo singular",
+   "nominativo plural",
+   "genitivo plural",
+   "dativo plural"
+  ],
+  "explain": "τούς e -ους marcam o acusativo plural."
+ },
+ {
+  "id": "q330",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "τῷ ἔργῳ",
+  "correct": "dativo singular",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "genitivo singular",
+   "vocativo singular",
+   "nominativo plural",
+   "acusativo plural",
+   "genitivo plural",
+   "dativo plural"
+  ],
+  "explain": "τῷ e -ῳ marcam o dativo singular."
+ },
+ {
+  "id": "q331",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "τῶν ἀνθρώπων",
+  "correct": "genitivo plural",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "genitivo singular",
+   "dativo singular",
+   "vocativo singular",
+   "nominativo plural",
+   "acusativo plural",
+   "dativo plural"
+  ],
+  "explain": "τῶν e -ων marcam o genitivo plural."
+ },
+ {
+  "id": "q332",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "τὸν κίνδυνον",
+  "correct": "acusativo singular",
+  "wrong": [
+   "nominativo singular",
+   "genitivo singular",
+   "dativo singular",
+   "vocativo singular",
+   "nominativo plural",
+   "acusativo plural",
+   "genitivo plural",
+   "dativo plural"
+  ],
+  "explain": "τόν e -ον marcam o acusativo singular masculino."
+ },
+ {
+  "id": "q333",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "οἱ λέμβοι",
+  "correct": "nominativo plural",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "genitivo singular",
+   "dativo singular",
+   "vocativo singular",
+   "acusativo plural",
+   "genitivo plural",
+   "dativo plural"
+  ],
+  "explain": "οἱ e -οι marcam o nominativo plural."
+ },
+ {
+  "id": "q334",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "caso",
+  "tag": "Identificar o caso",
+  "prompt": "Que caso e número são estes?",
+  "greek": "ὦ ἄνθρωπε",
+  "correct": "vocativo singular",
+  "wrong": [
+   "nominativo singular",
+   "acusativo singular",
+   "genitivo singular",
+   "dativo singular",
+   "nominativo plural",
+   "acusativo plural",
+   "genitivo plural",
+   "dativo plural"
+  ],
+  "explain": "ὦ e a terminação -ε marcam o vocativo."
+ },
+ {
+  "id": "q335",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "neutro",
+  "tag": "Neutros",
+  "prompt": "Nos substantivos e adjetivos neutros, quais casos têm sempre a mesma forma?",
+  "correct": "Nominativo e acusativo",
+  "wrong": [
+   "Genitivo e dativo",
+   "Nominativo e genitivo",
+   "Acusativo e dativo"
+  ],
+  "explain": "τὸ πλοῖον e τὰ πλοῖα servem para o nominativo e o acusativo; só o contexto distingue sujeito de objeto."
+ },
+ {
+  "id": "q336",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "neutro",
+  "tag": "Sujeito ou objeto?",
+  "prompt": "Nesta frase, qual é a função de τὸ πλοῖον?",
+  "greek": "τὸ πλοῖον δύει ὁ Ἡγέστρατος.",
+  "correct": "Objeto",
+  "wrong": [
+   "Sujeito",
+   "Vocativo",
+   "Posse (genitivo)"
+  ],
+  "explain": "O sujeito é ὁ Ἡγέστρατος (nominativo). Como τὸ πλοῖον é neutro, a forma sozinha não decide."
+ },
+ {
+  "id": "q337",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "neutro",
+  "tag": "Sujeito ou objeto?",
+  "prompt": "Nesta frase, qual é a função de τὸ πλοῖον?",
+  "greek": "τὸ πλοῖόν ἐστιν ἐν Βυζαντίῳ.",
+  "correct": "Sujeito",
+  "wrong": [
+   "Objeto",
+   "Vocativo",
+   "Posse (genitivo)"
+  ],
+  "explain": "Com o verbo “estar” e sem outro nominativo, τὸ πλοῖον é o sujeito."
+ },
+ {
+  "id": "q338",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "neutro",
+  "tag": "Neutro plural",
+  "prompt": "Um sujeito neutro plural costuma levar o verbo em que número?",
+  "correct": "Singular",
+  "wrong": [
+   "Plural",
+   "Dual",
+   "Sempre no imperativo"
+  ],
+  "explain": "τὰ πλοῖα βαίνει: “os navios vão”. O verbo fica no singular."
+ },
+ {
+  "id": "q339",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "neutro",
+  "tag": "Neutro plural",
+  "prompt": "Complete com o verbo que concorda com o sujeito neutro plural.",
+  "greek": "τὰ ἐμπόρια ___ καλά.",
+  "greekBlank": true,
+  "correct": "ἐστι(ν)",
+  "wrong": [
+   "ἐσμέν",
+   "ἐστέ",
+   "εἰμί"
+  ],
+  "greekOpts": true,
+  "explain": "Sujeito neutro plural leva verbo na 3ª do singular: τὰ ἐμπόριά ἐστι καλά."
+ },
+ {
+  "id": "q340",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "neutro",
+  "tag": "Neutro plural",
+  "prompt": "Complete: “os navios vão”.",
+  "greek": "τὰ πλοῖα ___ .",
+  "greekBlank": true,
+  "correct": "βαίνει",
+  "wrong": [
+   "βαίνομεν",
+   "βαίνετε",
+   "βαίνεις"
+  ],
+  "greekOpts": true,
+  "explain": "Sujeito neutro plural leva verbo no singular."
+ },
+ {
+  "id": "q341",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "ἡμέτερος",
+  "prompt": "Em que ἡμέτερος se declina diferente de καλός?",
+  "correct": "No feminino singular, que tem α em vez de η",
+  "wrong": [
+   "No masculino, que segue a 1ª declinação",
+   "No neutro plural, que termina em -οι",
+   "Não tem plural"
+  ],
+  "explain": "ἡμετέρα, ἡμετέραν, ἡμετέρας, ἡμετέρᾳ; o resto é como καλός."
+ },
+ {
+  "id": "q342",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Regra do ι, ρ, ε",
+  "prompt": "Um adjetivo em -ος tem o feminino singular em -α quando o radical termina em…",
+  "correct": "ι, ρ ou ε",
+  "wrong": [
+   "κ, γ ou χ",
+   "λ, μ ou ν",
+   "π, β ou φ"
+  ],
+  "explain": "É a regra do ι, ρ, ε: ἡμετέρα, ἀλλοτρία, ἀνδρεία, ἰσχυρά."
+ },
+ {
+  "id": "q343",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Feminino do adjetivo",
+  "prompt": "Qual é o nominativo feminino singular de ἡμέτερος?",
+  "correct": "ἡμετέρα",
+  "wrong": [
+   "ἡμετέρη",
+   "ἡμέτερον",
+   "ἡμετέρους"
+  ],
+  "greekOpts": true,
+  "explain": "ἡμέτερος → ἡμετέρα (radical em ι, ρ ou ε, então leva α)."
+ },
+ {
+  "id": "q344",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Feminino do adjetivo",
+  "prompt": "Qual é o nominativo feminino singular de ἰσχυρός?",
+  "correct": "ἰσχυρά",
+  "wrong": [
+   "ἰσχυρή",
+   "ἰσχυρόν",
+   "ἰσχυροῦ"
+  ],
+  "greekOpts": true,
+  "explain": "ἰσχυρός → ἰσχυρά (radical em ι, ρ ou ε, então leva α)."
+ },
+ {
+  "id": "q345",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Feminino do adjetivo",
+  "prompt": "Qual é o nominativo feminino singular de ἀνδρεῖος?",
+  "correct": "ἀνδρεία",
+  "wrong": [
+   "ἀνδρείη",
+   "ἀνδρεῖον",
+   "ἀνδρείου"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνδρεῖος → ἀνδρεία (radical em ι, ρ ou ε, então leva α)."
+ },
+ {
+  "id": "q346",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Feminino do adjetivo",
+  "prompt": "Qual é o nominativo feminino singular de ἀλλότριος?",
+  "correct": "ἀλλοτρία",
+  "wrong": [
+   "ἀλλοτρίη",
+   "ἀλλότριον",
+   "ἀλλοτρίου"
+  ],
+  "greekOpts": true,
+  "explain": "ἀλλότριος → ἀλλοτρία (radical em ι, ρ ou ε, então leva α)."
+ },
+ {
+  "id": "q347",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Feminino do adjetivo",
+  "prompt": "Qual é o nominativo feminino singular de κακός?",
+  "correct": "κακή",
+  "wrong": [
+   "κακά",
+   "κακόν",
+   "κακοῦ"
+  ],
+  "greekOpts": true,
+  "explain": "κακός → κακή (o radical termina em consoante que não é ρ, então leva η)."
+ },
+ {
+  "id": "q348",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "ὁ ___ λέμβος.",
+  "greekBlank": true,
+  "correct": "ἡμέτερος",
+  "wrong": [
+   "ἡμέτερον",
+   "ἡμετέρα",
+   "ἡμετέρους",
+   "ἡμετέροις",
+   "ἡμετέρας",
+   "ἡμέτεροι",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "λέμβος: masculino, nominativo, singular."
+ },
+ {
+  "id": "q349",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "τὸ ___ πλοῖον.",
+  "greekBlank": true,
+  "correct": "ἡμέτερον",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμετέρα",
+   "ἡμετέρους",
+   "ἡμετέροις",
+   "ἡμετέρας",
+   "ἡμέτεροι",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "πλοῖον: neutro, nominativo ou acusativo, singular."
+ },
+ {
+  "id": "q350",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "ἡ ___ σωτηρία.",
+  "greekBlank": true,
+  "correct": "ἡμετέρα",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμέτερον",
+   "ἡμετέρους",
+   "ἡμετέροις",
+   "ἡμετέρας",
+   "ἡμέτεροι",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "σωτηρία: feminino, nominativo, singular."
+ },
+ {
+  "id": "q351",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "τοὺς ___ ἀνθρώπους.",
+  "greekBlank": true,
+  "correct": "ἡμετέρους",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμέτερον",
+   "ἡμετέρα",
+   "ἡμετέροις",
+   "ἡμετέρας",
+   "ἡμέτεροι",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "τοὺς ἀνθρώπους: masculino, acusativo, plural."
+ },
+ {
+  "id": "q352",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "τοῖς ___ φίλοις.",
+  "greekBlank": true,
+  "correct": "ἡμετέροις",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμέτερον",
+   "ἡμετέρα",
+   "ἡμετέρους",
+   "ἡμετέρας",
+   "ἡμέτεροι",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "τοῖς φίλοις: masculino, dativo, plural."
+ },
+ {
+  "id": "q353",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "τῆς ___ γῆς.",
+  "greekBlank": true,
+  "correct": "ἡμετέρας",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμέτερον",
+   "ἡμετέρα",
+   "ἡμετέρους",
+   "ἡμετέροις",
+   "ἡμέτεροι",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "τῆς γῆς: feminino, genitivo, singular."
+ },
+ {
+  "id": "q354",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "οἱ ___ ναῦται.",
+  "greekBlank": true,
+  "correct": "ἡμέτεροι",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμέτερον",
+   "ἡμετέρα",
+   "ἡμετέρους",
+   "ἡμετέροις",
+   "ἡμετέρας",
+   "ἡμετέρων",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "οἱ ναῦται: masculino, nominativo, plural (o adjetivo segue a 2ª declinação)."
+ },
+ {
+  "id": "q355",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "adjetivo ἡμέτερος",
+  "tag": "Concordância",
+  "prompt": "Complete com a forma de “nosso” que concorda.",
+  "greek": "τῶν ___ ἔργων.",
+  "greekBlank": true,
+  "correct": "ἡμετέρων",
+  "wrong": [
+   "ἡμέτερος",
+   "ἡμέτερον",
+   "ἡμετέρα",
+   "ἡμετέρους",
+   "ἡμετέροις",
+   "ἡμετέρας",
+   "ἡμέτεροι",
+   "ἡμετέρῳ"
+  ],
+  "greekOpts": true,
+  "explain": "τῶν ἔργων: genitivo plural."
+ },
+ {
+  "id": "q356",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição ἀπό (“para longe de”) rege qual caso?",
+  "correct": "Genitivo",
+  "wrong": [
+   "Nominativo",
+   "Acusativo",
+   "Dativo"
+  ],
+  "explain": "ἀπό + genitivo."
+ },
+ {
+  "id": "q357",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição ἐκ (“para fora de”) rege qual caso?",
+  "correct": "Genitivo",
+  "wrong": [
+   "Nominativo",
+   "Acusativo",
+   "Dativo"
+  ],
+  "explain": "ἐκ + genitivo."
+ },
+ {
+  "id": "q358",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição ἐν (“em”) rege qual caso?",
+  "correct": "Dativo",
+  "wrong": [
+   "Nominativo",
+   "Acusativo",
+   "Genitivo"
+  ],
+  "explain": "ἐν + dativo."
+ },
+ {
+  "id": "q359",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição εἰς (“para dentro de”) rege qual caso?",
+  "correct": "Acusativo",
+  "wrong": [
+   "Nominativo",
+   "Genitivo",
+   "Dativo"
+  ],
+  "explain": "εἰς + acusativo."
+ },
+ {
+  "id": "q360",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "A preposição πρός (“em direção a”) rege qual caso?",
+  "correct": "Acusativo",
+  "wrong": [
+   "Nominativo",
+   "Genitivo",
+   "Dativo"
+  ],
+  "explain": "πρός + acusativo."
+ },
+ {
+  "id": "q361",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "εἰς ___ θάλατταν",
+  "greekBlank": true,
+  "correct": "τήν",
+  "wrong": [
+   "τόν",
+   "τό",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "τούς",
+   "τάς",
+   "τά",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "εἰς + acusativo; θάλαττα é feminino."
+ },
+ {
+  "id": "q362",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "ἐν ___ θαλάττῃ",
+  "greekBlank": true,
+  "correct": "τῇ",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τούς",
+   "τάς",
+   "τά",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἐν + dativo; θάλαττα é feminino."
+ },
+ {
+  "id": "q363",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "ἀπὸ ___ πλοίου",
+  "greekBlank": true,
+  "correct": "τοῦ",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "τούς",
+   "τάς",
+   "τά",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἀπό + genitivo; πλοῖον é neutro."
+ },
+ {
+  "id": "q364",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "πρὸς ___ ἀνθρώπους",
+  "greekBlank": true,
+  "correct": "τούς",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "τάς",
+   "τά",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "πρός + acusativo plural masculino."
+ },
+ {
+  "id": "q365",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "ἐν ___ λέμβοις",
+  "greekBlank": true,
+  "correct": "τοῖς",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "τούς",
+   "τάς",
+   "τά",
+   "τῶν",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἐν + dativo plural."
+ },
+ {
+  "id": "q366",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "ἀπὸ ___ ἀνθρώπων",
+  "greekBlank": true,
+  "correct": "τῶν",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "τούς",
+   "τάς",
+   "τά",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἀπό + genitivo plural."
+ },
+ {
+  "id": "q367",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "εἰς ___ πλοῖα",
+  "greekBlank": true,
+  "correct": "τά",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τοῦ",
+   "τῆς",
+   "τῷ",
+   "τῇ",
+   "τούς",
+   "τάς",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "εἰς + acusativo plural neutro."
+ },
+ {
+  "id": "q368",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição e artigo",
+  "tag": "Preposição + artigo",
+  "prompt": "Complete com o artigo no caso pedido pela preposição.",
+  "greek": "ἐκ ___ γῆς",
+  "greekBlank": true,
+  "correct": "τῆς",
+  "wrong": [
+   "τόν",
+   "τήν",
+   "τό",
+   "τοῦ",
+   "τῷ",
+   "τῇ",
+   "τούς",
+   "τάς",
+   "τά",
+   "τῶν",
+   "τοῖς",
+   "ταῖς"
+  ],
+  "greekOpts": true,
+  "explain": "ἐκ + genitivo feminino singular."
+ },
+ {
+  "id": "q369",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "Antes de vogal, a preposição ἐκ toma a forma…",
+  "correct": "ἐξ",
+  "wrong": [
+   "ἐγ",
+   "ἐν",
+   "εἰς"
+  ],
+  "greekOpts": true,
+  "explain": "ἐκ antes de consoante, ἐξ antes de vogal."
+ },
+ {
+  "id": "q370",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "preposição",
+  "tag": "Preposições",
+  "prompt": "Qual é a diferença entre εἰς e ἐν?",
+  "correct": "εἰς indica movimento para dentro (+ acusativo); ἐν indica o lugar onde algo está (+ dativo)",
+  "wrong": [
+   "εἰς rege o dativo e ἐν o acusativo",
+   "εἰς indica afastamento e ἐν indica aproximação",
+   "Não há diferença; são duas grafias"
+  ],
+  "explain": "εἰς τὸ πλοῖον, “para dentro do navio”; ἐν τῷ πλοίῳ, “no navio”."
+ },
+ {
+  "id": "q371",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "Posição das partículas",
+  "prompt": "Qual destas partículas costuma abrir a frase?",
+  "correct": "ἆρα",
+  "wrong": [
+   "γάρ",
+   "δέ",
+   "οὖν"
+  ],
+  "greekOpts": true,
+  "explain": "ἆρα, ἀλλά e καί vêm em primeiro lugar."
+ },
+ {
+  "id": "q372",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "Posição das partículas",
+  "prompt": "Qual destas partículas é pós-positiva (vem, em geral, em segundo lugar)?",
+  "correct": "γάρ",
+  "wrong": [
+   "ἆρα",
+   "ἀλλά",
+   "καί"
+  ],
+  "greekOpts": true,
+  "explain": "γάρ, γε, δέ, μέν, οὖν e τε são pós-positivas."
+ },
+ {
+  "id": "q373",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "Enclíticas",
+  "prompt": "Quais destas partículas são também enclíticas?",
+  "correct": "γε e τε",
+  "wrong": [
+   "γάρ e δέ",
+   "μέν e οὖν",
+   "ἆρα e ἀλλά"
+  ],
+  "greekOpts": true,
+  "explain": "γε e τε passam o acento, quando possível, para a palavra anterior."
+ },
+ {
+  "id": "q374",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "Enclíticas",
+  "prompt": "O que é uma palavra enclítica?",
+  "correct": "Uma palavra que se apoia na anterior e, se possível, passa o acento para ela",
+  "wrong": [
+   "Uma palavra que sempre abre a frase",
+   "Uma palavra que muda de caso conforme a preposição",
+   "Uma palavra que só existe no plural"
+  ],
+  "explain": "Por isso a enclítica nunca abre a frase. Ex.: γε, τε, με."
+ },
+ {
+  "id": "q375",
+  "secao": "1G",
+  "area": "gramática",
+  "topico": "partícula",
+  "tag": "μέν … δέ",
+  "prompt": "Nesta frase, o que fazem μέν e δέ?",
+  "greek": "ὁ μὲν Δικαιόπολις φεύγει, οἱ δὲ ναῦται διώκουσιν.",
+  "correct": "Contrastam as duas orações (“enquanto…, os…”)",
+  "wrong": [
+   "Fazem uma pergunta",
+   "Negam as duas orações",
+   "Indicam o vocativo"
+  ],
+  "explain": "“Enquanto Diceópolis foge, os marinheiros perseguem.”"
+ },
+ {
+  "id": "q376",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἔχω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "ἔχεις",
+  "wrong": [
+   "ἔχω",
+   "ἔχει",
+   "ἔχομεν",
+   "ἔχετε",
+   "ἔχουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἔχεις = 2ª pessoa do singular (tu, você) de ἔχω."
+ },
+ {
+  "id": "q377",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἔχω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "ἔχει",
+  "wrong": [
+   "ἔχω",
+   "ἔχεις",
+   "ἔχομεν",
+   "ἔχετε",
+   "ἔχουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἔχει = 3ª pessoa do singular (ele, ela) de ἔχω."
+ },
+ {
+  "id": "q378",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἔχω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "ἔχομεν",
+  "wrong": [
+   "ἔχω",
+   "ἔχεις",
+   "ἔχει",
+   "ἔχετε",
+   "ἔχουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἔχομεν = 1ª pessoa do plural (nós) de ἔχω."
+ },
+ {
+  "id": "q379",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἔχω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "ἔχουσι(ν)",
+  "wrong": [
+   "ἔχω",
+   "ἔχεις",
+   "ἔχει",
+   "ἔχομεν",
+   "ἔχετε"
+  ],
+  "greekOpts": true,
+  "explain": "ἔχουσι(ν) = 3ª pessoa do plural (eles) de ἔχω."
+ },
+ {
+  "id": "q380",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de λέγω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "λέγεις",
+  "wrong": [
+   "λέγω",
+   "λέγει",
+   "λέγομεν",
+   "λέγετε",
+   "λέγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "λέγεις = 2ª pessoa do singular (tu, você) de λέγω."
+ },
+ {
+  "id": "q381",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de λέγω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "λέγομεν",
+  "wrong": [
+   "λέγω",
+   "λέγεις",
+   "λέγει",
+   "λέγετε",
+   "λέγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "λέγομεν = 1ª pessoa do plural (nós) de λέγω."
+ },
+ {
+  "id": "q382",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de λέγω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "λέγουσι(ν)",
+  "wrong": [
+   "λέγω",
+   "λέγεις",
+   "λέγει",
+   "λέγομεν",
+   "λέγετε"
+  ],
+  "greekOpts": true,
+  "explain": "λέγουσι(ν) = 3ª pessoa do plural (eles) de λέγω."
+ },
+ {
+  "id": "q383",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de σῴζω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "σῴζει",
+  "wrong": [
+   "σῴζω",
+   "σῴζεις",
+   "σῴζομεν",
+   "σῴζετε",
+   "σῴζουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "σῴζει = 3ª pessoa do singular (ele, ela) de σῴζω."
+ },
+ {
+  "id": "q384",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de σῴζω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "σῴζομεν",
+  "wrong": [
+   "σῴζω",
+   "σῴζεις",
+   "σῴζει",
+   "σῴζετε",
+   "σῴζουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "σῴζομεν = 1ª pessoa do plural (nós) de σῴζω."
+ },
+ {
+  "id": "q385",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de σῴζω: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "σῴζετε",
+  "wrong": [
+   "σῴζω",
+   "σῴζεις",
+   "σῴζει",
+   "σῴζομεν",
+   "σῴζουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "σῴζετε = 2ª pessoa do plural (vós, vocês) de σῴζω."
+ },
+ {
+  "id": "q386",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ῥίπτω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "ῥίπτεις",
+  "wrong": [
+   "ῥίπτω",
+   "ῥίπτει",
+   "ῥίπτομεν",
+   "ῥίπτετε",
+   "ῥίπτουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ῥίπτεις = 2ª pessoa do singular (tu, você) de ῥίπτω."
+ },
+ {
+  "id": "q387",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ῥίπτω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "ῥίπτουσι(ν)",
+  "wrong": [
+   "ῥίπτω",
+   "ῥίπτεις",
+   "ῥίπτει",
+   "ῥίπτομεν",
+   "ῥίπτετε"
+  ],
+  "greekOpts": true,
+  "explain": "ῥίπτουσι(ν) = 3ª pessoa do plural (eles) de ῥίπτω."
+ },
+ {
+  "id": "q388",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de δύω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "δύει",
+  "wrong": [
+   "δύω",
+   "δύεις",
+   "δύομεν",
+   "δύετε",
+   "δύουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "δύει = 3ª pessoa do singular (ele, ela) de δύω."
+ },
+ {
+  "id": "q389",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de δύω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "δύουσι(ν)",
+  "wrong": [
+   "δύω",
+   "δύεις",
+   "δύει",
+   "δύομεν",
+   "δύετε"
+  ],
+  "greekOpts": true,
+  "explain": "δύουσι(ν) = 3ª pessoa do plural (eles) de δύω."
+ },
+ {
+  "id": "q390",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de θύω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "θύομεν",
+  "wrong": [
+   "θύω",
+   "θύεις",
+   "θύει",
+   "θύετε",
+   "θύουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "θύομεν = 1ª pessoa do plural (nós) de θύω."
+ },
+ {
+  "id": "q391",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de εἰμί: qual é a 1ª pessoa do singular (eu)?",
+  "correct": "εἰμί",
+  "wrong": [
+   "εἶ",
+   "ἐστί(ν)",
+   "ἐσμέν",
+   "ἐστέ",
+   "εἰσί(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "εἰμί = 1ª pessoa do singular (eu) de εἰμί."
+ },
+ {
+  "id": "q392",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de εἰμί: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "εἶ",
+  "wrong": [
+   "εἰμί",
+   "ἐστί(ν)",
+   "ἐσμέν",
+   "ἐστέ",
+   "εἰσί(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "εἶ = 2ª pessoa do singular (tu, você) de εἰμί."
+ },
+ {
+  "id": "q393",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de εἰμί: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "ἐστί(ν)",
+  "wrong": [
+   "εἰμί",
+   "εἶ",
+   "ἐσμέν",
+   "ἐστέ",
+   "εἰσί(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἐστί(ν) = 3ª pessoa do singular (ele, ela) de εἰμί."
+ },
+ {
+  "id": "q394",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de εἰμί: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "ἐσμέν",
+  "wrong": [
+   "εἰμί",
+   "εἶ",
+   "ἐστί(ν)",
+   "ἐστέ",
+   "εἰσί(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἐσμέν = 1ª pessoa do plural (nós) de εἰμί."
+ },
+ {
+  "id": "q395",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de εἰμί: qual é a 2ª pessoa do plural (vós, vocês)?",
+  "correct": "ἐστέ",
+  "wrong": [
+   "εἰμί",
+   "εἶ",
+   "ἐστί(ν)",
+   "ἐσμέν",
+   "εἰσί(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἐστέ = 2ª pessoa do plural (vós, vocês) de εἰμί."
+ },
+ {
+  "id": "q396",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de εἰμί: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "εἰσί(ν)",
+  "wrong": [
+   "εἰμί",
+   "εἶ",
+   "ἐστί(ν)",
+   "ἐσμέν",
+   "ἐστέ"
+  ],
+  "greekOpts": true,
+  "explain": "εἰσί(ν) = 3ª pessoa do plural (eles) de εἰμί."
+ },
+ {
+  "id": "q397",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀποχωρέω: qual é a 3ª pessoa do singular (ele, ela)?",
+  "correct": "ἀποχωρεῖ",
+  "wrong": [
+   "ἀποχωρῶ",
+   "ἀποχωρεῖς",
+   "ἀποχωροῦμεν",
+   "ἀποχωρεῖτε",
+   "ἀποχωροῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀποχωρεῖ = 3ª pessoa do singular (ele, ela) de ἀποχωρέω."
+ },
+ {
+  "id": "q398",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀποχωρέω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "ἀποχωροῦμεν",
+  "wrong": [
+   "ἀποχωρῶ",
+   "ἀποχωρεῖς",
+   "ἀποχωρεῖ",
+   "ἀποχωρεῖτε",
+   "ἀποχωροῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀποχωροῦμεν = 1ª pessoa do plural (nós) de ἀποχωρέω."
+ },
+ {
+  "id": "q399",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de ἀποχωρέω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "ἀποχωροῦσι(ν)",
+  "wrong": [
+   "ἀποχωρῶ",
+   "ἀποχωρεῖς",
+   "ἀποχωρεῖ",
+   "ἀποχωροῦμεν",
+   "ἀποχωρεῖτε"
+  ],
+  "greekOpts": true,
+  "explain": "ἀποχωροῦσι(ν) = 3ª pessoa do plural (eles) de ἀποχωρέω."
+ },
+ {
+  "id": "q400",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἔχεις",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ἔχεις: 2ª pessoa do singular (tu, você) de ἔχω."
+ },
+ {
+  "id": "q401",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "λέγομεν",
+  "correct": "1ª pessoa do plural (nós)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "λέγομεν: 1ª pessoa do plural (nós) de λέγω."
+ },
+ {
+  "id": "q402",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "σῴζουσι(ν)",
+  "correct": "3ª pessoa do plural (eles)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "σῴζουσι(ν): 3ª pessoa do plural (eles) de σῴζω."
+ },
+ {
+  "id": "q403",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ῥίπτει",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ῥίπτει: 3ª pessoa do singular (ele, ela) de ῥίπτω."
+ },
+ {
+  "id": "q404",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἐσμέν",
+  "correct": "1ª pessoa do plural (nós)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ἐσμέν: 1ª pessoa do plural (nós) de εἰμί."
+ },
+ {
+  "id": "q405",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "εἰσί(ν)",
+  "correct": "3ª pessoa do plural (eles)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "εἰσί(ν): 3ª pessoa do plural (eles) de εἰμί."
+ },
+ {
+  "id": "q406",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "εἶ",
+  "correct": "2ª pessoa do singular (tu, você)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "3ª pessoa do singular (ele, ela)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "εἶ: 2ª pessoa do singular (tu, você) de εἰμί."
+ },
+ {
+  "id": "q407",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἀποθνῄσκομεν",
+  "correct": "1ª pessoa do plural (nós)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "3ª pessoa do singular (ele, ela)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ἀποθνῄσκομεν: 1ª pessoa do plural (nós) de ἀποθνῄσκω."
+ },
+ {
+  "id": "q408",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
+  "tag": "Identificar a forma",
+  "prompt": "Que forma verbal é esta?",
+  "greek": "ἀναβαίνει",
+  "correct": "3ª pessoa do singular (ele, ela)",
+  "wrong": [
+   "1ª pessoa do singular (eu)",
+   "2ª pessoa do singular (tu, você)",
+   "1ª pessoa do plural (nós)",
+   "2ª pessoa do plural (vós, vocês)",
+   "3ª pessoa do plural (eles)",
+   "imperativo singular (ordem a uma pessoa)"
+  ],
+  "explain": "ἀναβαίνει: 3ª pessoa do singular (ele, ela) de ἀναβαίνω."
+ },
+ {
+  "id": "q409",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de ἔχω?",
+  "correct": "ἔχε",
+  "wrong": [
+   "ἔχεις",
+   "ἔχει",
+   "ἔχετε",
+   "ἔχουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἔχε: ordem a uma pessoa; o plural é ἔχετε."
+ },
+ {
+  "id": "q410",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de λέγω?",
+  "correct": "λέγε",
+  "wrong": [
+   "λέγεις",
+   "λέγει",
+   "λέγετε",
+   "λέγουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "λέγε: ordem a uma pessoa; o plural é λέγετε."
+ },
+ {
+  "id": "q411",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de σῴζω?",
+  "correct": "σῷζε",
+  "wrong": [
+   "σῴζεις",
+   "σῴζει",
+   "σῴζετε",
+   "σῴζουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "σῷζε: ordem a uma pessoa; o plural é σῴζετε."
+ },
+ {
+  "id": "q412",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de ῥίπτω?",
+  "correct": "ῥῖπτε",
+  "wrong": [
+   "ῥίπτεις",
+   "ῥίπτει",
+   "ῥίπτετε",
+   "ῥίπτουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ῥῖπτε: ordem a uma pessoa; o plural é ῥίπτετε."
+ },
+ {
+  "id": "q413",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "imperativo (formas)",
+  "tag": "Imperativo",
+  "prompt": "Qual é o imperativo singular de ἀναβαίνω?",
+  "correct": "ἀνάβαινε",
+  "wrong": [
+   "ἀναβαίνεις",
+   "ἀναβαίνει",
+   "ἀναβαίνετε",
+   "ἀναβαίνουσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "ἀνάβαινε: ordem a uma pessoa; o plural é ἀναβαίνετε."
+ },
+ {
+  "id": "q414",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "completar a frase",
+  "tag": "Completar a frase",
+  "prompt": "Complete com a forma verbal correta.",
+  "greek": "οἱ ναῦται ___ τὸν ἄνθρωπον. (perseguem)",
+  "greekBlank": true,
+  "correct": "διώκουσι(ν)",
+  "wrong": [
+   "διώκει",
+   "διώκομεν",
+   "διώκετε"
+  ],
+  "greekOpts": true,
+  "explain": "Sujeito plural (οἱ ναῦται): 3ª do plural."
+ },
+ {
+  "id": "q415",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "completar a frase",
+  "tag": "Completar a frase",
+  "prompt": "Complete com a forma verbal correta.",
+  "greek": "ὁ φίλος ___ τὸν λέμβον. (vê)",
+  "greekBlank": true,
+  "correct": "ὁρᾷ",
+  "wrong": [
+   "ὁρῶσι(ν)",
+   "ὁρᾷς",
+   "ὁρῶ"
+  ],
+  "greekOpts": true,
+  "explain": "Sujeito singular: 3ª do singular de ὁράω."
+ },
+ {
+  "id": "q416",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "completar a frase",
+  "tag": "Completar a frase",
+  "prompt": "Complete com a forma verbal correta.",
+  "greek": "ἡμεῖς ___ τὸ πλοῖον. (salvamos)",
+  "greekBlank": true,
+  "correct": "σῴζομεν",
+  "wrong": [
+   "σῴζετε",
+   "σῴζουσι(ν)",
+   "σῴζει"
+  ],
+  "greekOpts": true,
+  "explain": "ἡμεῖς: 1ª do plural."
+ },
+ {
+  "id": "q417",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "completar a frase",
+  "tag": "Completar a frase",
+  "prompt": "Complete com a forma verbal correta.",
+  "greek": "σὺ τί ___; (dizes)",
+  "greekBlank": true,
+  "correct": "λέγεις",
+  "wrong": [
+   "λέγει",
+   "λέγω",
+   "λέγετε"
+  ],
+  "greekOpts": true,
+  "explain": "σύ: 2ª do singular."
+ },
+ {
+  "id": "q418",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "completar a frase",
+  "tag": "Completar a frase",
+  "prompt": "Complete com a forma verbal correta.",
+  "greek": "ὑμεῖς πέλεκυν ___. (tendes)",
+  "greekBlank": true,
+  "correct": "ἔχετε",
+  "wrong": [
+   "ἔχομεν",
+   "ἔχουσι(ν)",
+   "ἔχεις"
+  ],
+  "greekOpts": true,
+  "explain": "ὑμεῖς: 2ª do plural."
+ },
+ {
+  "id": "q419",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἐν τοῖς ἐμπορίοις",
+  "correct": "nos mercados",
+  "wrong": [
+   "para dentro dos navios",
+   "para longe dos homens",
+   "para fora do mercado",
+   "em direção aos homens",
+   "no mar",
+   "para dentro do barco salva-vidas",
+   "para longe do homem",
+   "para fora do navio",
+   "em direção à terra"
+  ],
+  "explain": "ἐν τοῖς ἐμπορίοις = nos mercados."
+ },
+ {
+  "id": "q420",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "εἰς τὰ πλοῖα",
+  "correct": "para dentro dos navios",
+  "wrong": [
+   "nos mercados",
+   "para longe dos homens",
+   "para fora do mercado",
+   "em direção aos homens",
+   "no mar",
+   "para dentro do barco salva-vidas",
+   "para longe do homem",
+   "para fora do navio",
+   "em direção à terra"
+  ],
+  "explain": "εἰς τὰ πλοῖα = para dentro dos navios."
+ },
+ {
+  "id": "q421",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἀπὸ τῶν ἀνθρώπων",
+  "correct": "para longe dos homens",
+  "wrong": [
+   "nos mercados",
+   "para dentro dos navios",
+   "para fora do mercado",
+   "em direção aos homens",
+   "no mar",
+   "para dentro do barco salva-vidas",
+   "para longe do homem",
+   "para fora do navio",
+   "em direção à terra"
+  ],
+  "explain": "ἀπὸ τῶν ἀνθρώπων = para longe dos homens."
+ },
+ {
+  "id": "q422",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἐκ τοῦ ἐμπορίου",
+  "correct": "para fora do mercado",
+  "wrong": [
+   "nos mercados",
+   "para dentro dos navios",
+   "para longe dos homens",
+   "em direção aos homens",
+   "no mar",
+   "para dentro do barco salva-vidas",
+   "para longe do homem",
+   "para fora do navio",
+   "em direção à terra"
+  ],
+  "explain": "ἐκ τοῦ ἐμπορίου = para fora do mercado."
+ },
+ {
+  "id": "q423",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "πρὸς τοὺς ἀνθρώπους",
+  "correct": "em direção aos homens",
+  "wrong": [
+   "nos mercados",
+   "para dentro dos navios",
+   "para longe dos homens",
+   "para fora do mercado",
+   "no mar",
+   "para dentro do barco salva-vidas",
+   "para longe do homem",
+   "para fora do navio",
+   "em direção à terra"
+  ],
+  "explain": "πρὸς τοὺς ἀνθρώπους = em direção aos homens."
+ },
+ {
+  "id": "q424",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἐν τῇ θαλάττῃ",
+  "correct": "no mar",
+  "wrong": [
+   "nos mercados",
+   "para dentro dos navios",
+   "para longe dos homens",
+   "para fora do mercado",
+   "em direção aos homens",
+   "para dentro do barco salva-vidas",
+   "para longe do homem",
+   "para fora do navio",
+   "em direção à terra"
+  ],
+  "explain": "ἐν τῇ θαλάττῃ = no mar."
+ },
+ {
+  "id": "q425",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “para dentro do barco salva-vidas” em grego?",
+  "correct": "εἰς τὸν λέμβον",
+  "wrong": [
+   "ἐν τοῖς ἐμπορίοις",
+   "εἰς τὰ πλοῖα",
+   "ἀπὸ τῶν ἀνθρώπων",
+   "ἐκ τοῦ ἐμπορίου",
+   "πρὸς τοὺς ἀνθρώπους",
+   "ἐν τῇ θαλάττῃ",
+   "ἀπὸ τοῦ ἀνθρώπου",
+   "ἐκ τοῦ πλοίου",
+   "πρὸς τὴν γῆν"
+  ],
+  "greekOpts": true,
+  "explain": "εἰς τὸν λέμβον = para dentro do barco salva-vidas."
+ },
+ {
+  "id": "q426",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “para longe do homem” em grego?",
+  "correct": "ἀπὸ τοῦ ἀνθρώπου",
+  "wrong": [
+   "ἐν τοῖς ἐμπορίοις",
+   "εἰς τὰ πλοῖα",
+   "ἀπὸ τῶν ἀνθρώπων",
+   "ἐκ τοῦ ἐμπορίου",
+   "πρὸς τοὺς ἀνθρώπους",
+   "ἐν τῇ θαλάττῃ",
+   "εἰς τὸν λέμβον",
+   "ἐκ τοῦ πλοίου",
+   "πρὸς τὴν γῆν"
+  ],
+  "greekOpts": true,
+  "explain": "ἀπὸ τοῦ ἀνθρώπου = para longe do homem."
+ },
+ {
+  "id": "q427",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “para fora do navio” em grego?",
+  "correct": "ἐκ τοῦ πλοίου",
+  "wrong": [
+   "ἐν τοῖς ἐμπορίοις",
+   "εἰς τὰ πλοῖα",
+   "ἀπὸ τῶν ἀνθρώπων",
+   "ἐκ τοῦ ἐμπορίου",
+   "πρὸς τοὺς ἀνθρώπους",
+   "ἐν τῇ θαλάττῃ",
+   "εἰς τὸν λέμβον",
+   "ἀπὸ τοῦ ἀνθρώπου",
+   "πρὸς τὴν γῆν"
+  ],
+  "greekOpts": true,
+  "explain": "ἐκ τοῦ πλοίου = para fora do navio."
+ },
+ {
+  "id": "q428",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “em direção à terra” em grego?",
+  "correct": "πρὸς τὴν γῆν",
+  "wrong": [
+   "ἐν τοῖς ἐμπορίοις",
+   "εἰς τὰ πλοῖα",
+   "ἀπὸ τῶν ἀνθρώπων",
+   "ἐκ τοῦ ἐμπορίου",
+   "πρὸς τοὺς ἀνθρώπους",
+   "ἐν τῇ θαλάττῃ",
+   "εἰς τὸν λέμβον",
+   "ἀπὸ τοῦ ἀνθρώπου",
+   "ἐκ τοῦ πλοίου"
+  ],
+  "greekOpts": true,
+  "explain": "πρὸς τὴν γῆν = em direção à terra."
+ },
+ {
+  "id": "q429",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “o nosso homem” em grego (sem preposição)?",
+  "correct": "ὁ ἡμέτερος ἄνθρωπος",
+  "wrong": [
+   "ὁ ὑμέτερος ἄνθρωπος",
+   "τὸν ἡμέτερον ἄνθρωπον",
+   "ὁ καλὸς ἄνθρωπος"
+  ],
+  "greekOpts": true,
+  "explain": "ὁ ἡμέτερος ἄνθρωπος = o nosso homem."
+ },
+ {
+  "id": "q430",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “as nossas tarefas” em grego (sem preposição)?",
+  "correct": "τὰ ἡμέτερα ἔργα",
+  "wrong": [
+   "τὸ ἡμέτερον ἔργον",
+   "τῶν ἡμετέρων ἔργων",
+   "τὰ καλὰ ἔργα"
+  ],
+  "greekOpts": true,
+  "explain": "τὰ ἡμέτερα ἔργα = as nossas tarefas."
+ },
+ {
+  "id": "q431",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "expressão (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “dos homens maus” em grego (sem preposição)?",
+  "correct": "τῶν κακῶν ἀνθρώπων",
+  "wrong": [
+   "τοὺς κακοὺς ἀνθρώπους",
+   "τοῖς κακοῖς ἀνθρώποις",
+   "τοῦ κακοῦ ἀνθρώπου"
+  ],
+  "greekOpts": true,
+  "explain": "τῶν κακῶν ἀνθρώπων = dos homens maus."
+ },
+ {
+  "id": "q432",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἔχομεν",
+  "correct": "nós temos",
+  "wrong": [
+   "tu salvas",
+   "eles dizem",
+   "nós somos / estamos",
+   "eles lançam",
+   "nós morremos",
+   "ele/ela afunda",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "ἔχομεν = nós temos."
+ },
+ {
+  "id": "q433",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "σῴζεις",
+  "correct": "tu salvas",
+  "wrong": [
+   "nós temos",
+   "eles dizem",
+   "nós somos / estamos",
+   "eles lançam",
+   "nós morremos",
+   "ele/ela afunda",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "σῴζεις = tu salvas."
+ },
+ {
+  "id": "q434",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "λέγουσι(ν)",
+  "correct": "eles dizem",
+  "wrong": [
+   "nós temos",
+   "tu salvas",
+   "nós somos / estamos",
+   "eles lançam",
+   "nós morremos",
+   "ele/ela afunda",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "λέγουσι(ν) = eles dizem."
+ },
+ {
+  "id": "q435",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἐσμέν",
+  "correct": "nós somos / estamos",
+  "wrong": [
+   "nós temos",
+   "tu salvas",
+   "eles dizem",
+   "eles lançam",
+   "nós morremos",
+   "ele/ela afunda",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "ἐσμέν = nós somos / estamos."
+ },
+ {
+  "id": "q436",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ῥίπτουσι(ν)",
+  "correct": "eles lançam",
+  "wrong": [
+   "nós temos",
+   "tu salvas",
+   "eles dizem",
+   "nós somos / estamos",
+   "nós morremos",
+   "ele/ela afunda",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "ῥίπτουσι(ν) = eles lançam."
+ },
+ {
+  "id": "q437",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἀποθνῄσκομεν",
+  "correct": "nós morremos",
+  "wrong": [
+   "nós temos",
+   "tu salvas",
+   "eles dizem",
+   "nós somos / estamos",
+   "eles lançam",
+   "ele/ela afunda",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "ἀποθνῄσκομεν = nós morremos."
+ },
+ {
+  "id": "q438",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "δύει",
+  "correct": "ele/ela afunda",
+  "wrong": [
+   "nós temos",
+   "tu salvas",
+   "eles dizem",
+   "nós somos / estamos",
+   "eles lançam",
+   "nós morremos",
+   "eu subo",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "δύει = ele/ela afunda."
+ },
+ {
+  "id": "q439",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (grego → português)",
+  "tag": "Grego → português",
+  "prompt": "Como se traduz?",
+  "greek": "ἀναβαίνω",
+  "correct": "eu subo",
+  "wrong": [
+   "nós temos",
+   "tu salvas",
+   "eles dizem",
+   "nós somos / estamos",
+   "eles lançam",
+   "nós morremos",
+   "ele/ela afunda",
+   "vós tendes",
+   "ele/ela salva",
+   "eu digo"
+  ],
+  "explain": "ἀναβαίνω = eu subo."
+ },
+ {
+  "id": "q440",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eu salvo” em grego?",
+  "correct": "σῴζω",
+  "wrong": [
+   "σῴζεις",
+   "σῴζει",
+   "σῴζομεν"
+  ],
+  "greekOpts": true,
+  "explain": "σῴζω = eu salvo."
+ },
+ {
+  "id": "q441",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “eles têm” em grego?",
+  "correct": "ἔχουσι(ν)",
+  "wrong": [
+   "ἔχει",
+   "ἔχομεν",
+   "ἔχετε"
+  ],
+  "greekOpts": true,
+  "explain": "ἔχουσι(ν) = eles têm."
+ },
+ {
+  "id": "q442",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “nós sacrificamos” em grego?",
+  "correct": "θύομεν",
+  "wrong": [
+   "θύετε",
+   "θύουσι(ν)",
+   "θύει"
+  ],
+  "greekOpts": true,
+  "explain": "θύομεν = nós sacrificamos."
+ },
+ {
+  "id": "q443",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "forma verbal (português → grego)",
+  "tag": "Português → grego",
+  "prompt": "Como se diz “tu és” em grego?",
+  "correct": "εἶ",
+  "wrong": [
+   "εἰμί",
+   "ἐστί(ν)",
+   "ἐστέ"
+  ],
+  "greekOpts": true,
+  "explain": "εἶ = tu és."
+ },
+ {
+  "id": "q444",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "σῶον τὸ ἡμέτερον πλοῖον.",
+  "correct": "O nosso navio está a salvo.",
+  "wrong": [
+   "O vosso navio está a salvo.",
+   "O nosso navio está afundando.",
+   "Os nossos navios são belos."
+  ],
+  "explain": "O verbo “estar” fica subentendido; σῶον concorda com πλοῖον."
+ },
+ {
+  "id": "q445",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "οἱ μὲν ναῦται ἀναβαίνουσιν, ὁ δὲ κυβερνήτης καταβαίνει.",
+  "correct": "Os marinheiros sobem, mas o capitão desce.",
+  "wrong": [
+   "O capitão sobe e os marinheiros descem.",
+   "Os marinheiros descem com o capitão.",
+   "O marinheiro sobe, mas os capitães descem."
+  ],
+  "explain": "μέν … δέ contrasta as duas orações."
+ },
+ {
+  "id": "q446",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "σῷζε τὸν φίλον.",
+  "correct": "Salve o amigo!",
+  "wrong": [
+   "O amigo salva.",
+   "Salvem os amigos!",
+   "O amigo está a salvo."
+  ],
+  "explain": "σῷζε é imperativo singular; τὸν φίλον é o objeto."
+ },
+ {
+  "id": "q447",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "διὰ τί οὐ λέγεις;",
+  "correct": "Por que você não fala?",
+  "wrong": [
+   "O que você não diz?",
+   "Por que vocês não falam?",
+   "Você não fala."
+  ],
+  "explain": "διὰ τί = por quê; λέγεις é 2ª do singular."
+ },
+ {
+  "id": "q448",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ἐν κινδύνῳ οὔκ ἐσμεν.",
+  "correct": "Não estamos em perigo.",
+  "wrong": [
+   "Vocês não estão em perigo.",
+   "Estamos em perigo?",
+   "Não vamos em direção ao perigo."
+  ],
+  "explain": "ἐν + dativo; ἐσμεν é 1ª do plural."
+ },
+ {
+  "id": "q449",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "ἐγγύς ἐστιν ὁ λιμήν.",
+  "correct": "O porto está perto.",
+  "wrong": [
+   "O porto é nosso.",
+   "O capitão está no porto.",
+   "O porto está longe."
+  ],
+  "explain": "ἐγγύς = perto."
+ },
+ {
+  "id": "q450",
+  "secao": "1G",
+  "area": "tradução",
+  "topico": "frase",
+  "tag": "Tradução",
+  "prompt": "Como se traduz esta frase?",
+  "greek": "τὸ πλοῖον δύει ὁ ἄνθρωπος.",
+  "correct": "O homem está afundando o navio.",
+  "wrong": [
+   "O navio está afundando o homem.",
+   "O homem está no navio.",
+   "Os homens afundam os navios."
+  ],
+  "explain": "ὁ ἄνθρωπος é o sujeito (nominativo); τὸ πλοῖον é o objeto."
+ },
+ {
+  "id": "q451",
+  "secao": "1G",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "Como adjetivo, φίλος (-η -ον) significa…",
+  "correct": "querido, amigável, próprio",
+  "wrong": [
+   "inimigo, hostil",
+   "forte, poderoso",
+   "novo, recente"
+  ],
+  "explain": "Como substantivo, ὁ φίλος é “o amigo”."
+ },
+ {
+  "id": "q452",
+  "secao": "1G",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "A partícula γε acrescenta a ideia de…",
+  "correct": "“pelo menos, ao menos”",
+  "wrong": [
+   "“porque, pois”",
+   "“mas, porém”",
+   "“se, por acaso”"
+  ],
+  "explain": "γε destaca a palavra anterior: ἔγωγε, “eu, pelo menos”."
+ },
+ {
+  "id": "q453",
+  "secao": "1G",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "Além de “mau”, κακός pode significar…",
+  "correct": "covarde, vil, de baixa condição",
+  "wrong": [
+   "estrangeiro, de fora",
+   "próximo, vizinho",
+   "velho, antigo"
+  ],
+  "explain": "κακός: mau, covarde, vil."
+ },
+ {
+  "id": "q454",
+  "secao": "1G",
+  "area": "vocabulário",
+  "topico": "uso e sentido",
+  "tag": "Vocabulário",
+  "prompt": "καὶ δὴ καί significa…",
+  "correct": "“e além disso”",
+  "wrong": [
+   "“mas não”",
+   "“ou então”",
+   "“porque de fato não”"
+  ],
+  "explain": "Acrescenta um dado importante ao que se disse."
  }
 ]

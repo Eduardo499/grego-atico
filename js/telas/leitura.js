@@ -37,7 +37,7 @@ function renderReadList() {
         '<div class="meta"><span><b>' + esc(r.ref) + '</b></span><span><b>' + r.lines.length + '</b> ' + (r.lines.length === 1 ? 'linha' : 'linhas') + '</span><span>' + esc(r.dialect) + '</span></div></div></a>';
     }).join('') + '</div>';
   });
-  html += '<p class="note">Os textos de leitura do próprio <i>Reading Greek</i> não estão aqui, porque o livro tem direitos autorais. As seções 1A–F estão nos quizzes de texto.</p>';
+  html += '<p class="note">Os textos de leitura do próprio <i>Reading Greek</i> não estão aqui, porque o livro tem direitos autorais. As seções 1A–G são treinadas nos quizzes.</p>';
   app.innerHTML = html;
 }
 

@@ -2,31 +2,28 @@
 
 Quizzes interativos para estudar grego ático, baseados no livro *Reading Greek* (JACT).
 
-Por enquanto cobre as **seções 1A–B**, **1C–D** e **1E–F** ("A fraude do seguro"):
+Por enquanto cobre as **seções 1A–B**, **1C–D**, **1E–F** e **1G** ("A fraude do seguro"):
 
 - **Artigos definidos**: formas, casos e concordância de ὁ ἡ τό.
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos).
 - **Seção 1C–D**: conjugação de verbos em -ω, imperativo, vocativo, partículas.
 - **Seção 1E–F**: verbos contratos (ὁράω, ποιέω, δηλόω, βοηθέω), regras de contração, imperativo e advérbios.
-- **Quizzes por seção**: cada seção tem um quiz de **gramática** (sem tradução), um de **conjugação** (1C–D e 1E–F) e um de **tradução**, e há revisões acumuladas de cada área. As perguntas vêm de um banco classificado (`dados/perguntas.json`, resumo em `dados/PERGUNTAS.md`) por seção, área e tópico; cada rodada sorteia perguntas revezando os tópicos.
+- **Seção 1G**: substantivos 2a (ἄνθρωπος) e 2b (ἔργον), neutros, adjetivos como ἡμέτερος, preposições, partículas e enclíticas.
+- **Quizzes por seção**: cada seção tem um quiz de **gramática** (sem tradução), um de **conjugação** (1C–D em diante) e um de **tradução**, e há revisões acumuladas de cada área. As perguntas vêm de um banco classificado (`dados/perguntas.json`, resumo em `dados/PERGUNTAS.md`) por seção, área e tópico; cada rodada sorteia perguntas revezando os tópicos.
 - **Revisão de vocabulário** (na aba Vocabulário): um quiz por seção, um com todas as seções e um com as palavras extras.
 
 Além dos quizzes, o app tem:
 
 - **Explicação dos erros**: ao errar, o quiz mostra o que a sua resposta significa (pessoa, caso, número) e a análise da resposta certa.
 - **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
-- **Referência**: tabelas de artigo, καλός, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
-- **Vocabulário**: lista acumulada por seção do livro, com pronúncia e busca. Além das listas oficiais, traz palavras extras dos exercícios, exemplos, notas e do vocabulário corrente do volume de texto, de 1A–F (marcadas "texto ou exercício"). Cada palavra tem uma página de análise (declinação, conjugação ou classe, exemplos e links para dicionários).
+- **Referência**: tabelas de artigo, καλός, ἄνθρωπος, ἔργον, ἡμέτερος, preposições, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
+- **Vocabulário**: lista acumulada por seção do livro, com pronúncia e busca. Além das listas oficiais, traz palavras extras dos exercícios, exemplos, notas e do vocabulário corrente do volume de texto, de 1A–G (marcadas "texto ou exercício"). Cada palavra tem uma página de análise (declinação, conjugação ou classe, exemplos e links para dicionários).
 - **Uso offline**: depois da primeira visita, o app abre sem internet (service worker em `sw.js`); a fonte Gentium só aparece offline se já tiver sido carregada uma vez.
 - **Outros recursos**: busca do vocabulário também por transliteração (ex.: `anthropos`), trechos gregos marcados com `lang="grc"` e botão para apagar os resultados salvos.
 - **Pronúncia**: guia do alfabeto, ditongos, espíritos e acentos (pronúncia reconstruída do grego ático, como no livro).
-- **Explicação dos erros**: ao errar, o quiz mostra o que a sua resposta significa (pessoa, caso, número) e a análise da resposta certa.
-- **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
-- **Referência**: tabelas do artigo e de καλός.
-
 ## Como acrescentar uma seção
 
-No `index.html`, adicione um objeto à lista `SECTIONS` com `id`, `title` e `words` (cada palavra com `g`, `pr`, `pt`, `cls`; use `extra: true` para palavras fora do vocabulário de resumo). Para a análise individual, associe a palavra a um id em `IDS` e descreva-a em `AN` (substantivos precisam de `gender`, `sg` e `pl`; verbos, de `head` e `rows`). A aba Vocabulário e a revisão acumulada passam a incluí-la automaticamente; para um quiz só dessa seção, acrescente uma entrada em `QUIZZES` usando `bankVocab(secWords('ID-DA-SECAO'))`.
+Em `js/dados/palavras.js`, adicione um objeto à lista `SECTIONS` com `id`, `title` e `words` (cada palavra com `g`, `pr`, `pt`, `cls`; use `extra: true` para palavras fora do vocabulário de resumo). Se a lista de resumo do livro repete palavras já cadastradas em seções anteriores, liste todas em `learn` (pelo campo `g`), sem duplicar a palavra. Para a análise individual, associe a palavra a um id em `IDS` e descreva-a em `AN` (substantivos precisam de `gender`, `sg` e `pl`; verbos, de `head` e `rows`). A aba Vocabulário e a revisão acumulada passam a incluí-la automaticamente; para um quiz só dessa seção, acrescente uma entrada em `QUIZZES` usando `bankVocab(secWords('ID-DA-SECAO'))`.
 
 ## Como usar
 

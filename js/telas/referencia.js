@@ -29,8 +29,8 @@ function renderRef() {
   var pron = [];
   AN.ego.tables[0].rows.forEach(function (r, i) { var t = AN.sy.tables[0].rows[i]; pron.push([r[0], r[1], r[2], t[1], t[2]]); });
   var advs = [['καλός', 'καλῶν', 'καλῶς', 'bem'], ['κακός', 'κακῶν', 'κακῶς', 'mal'], ['σαφής', 'σαφῶν', 'σαφῶς', 'claramente'], ['ἀκριβής', 'ἀκριβῶν', 'ἀκριβῶς', 'com exatidão'], ['βαθύς', 'βαθέων', 'βαθέως', 'profundamente']];
-  app.innerHTML = '<div class="ref"><h2 class="section">Referência</h2><p class="lede">Tabelas de gramática das seções 1A–B, 1C–D e 1E–F para consultar antes ou depois dos quizzes.</p>' +
-    '<p class="note">Ir para: <a href="#referencia" data-go="ref-nomes">artigo e adjetivo</a> · <a href="#referencia" data-go="ref-verbos">verbos em -ω</a> · <a href="#referencia" data-go="ref-contratos">verbos contratos</a> · <a href="#referencia" data-go="ref-pronomes">pronomes</a> · <a href="#referencia" data-go="ref-adverbios">advérbios</a></p>' +
+  app.innerHTML = '<div class="ref"><h2 class="section">Referência</h2><p class="lede">Tabelas de gramática das seções 1A–B, 1C–D, 1E–F e 1G para consultar antes ou depois dos quizzes.</p>' +
+    '<p class="note">Ir para: <a href="#referencia" data-go="ref-nomes">artigo e adjetivo</a> · <a href="#referencia" data-go="ref-verbos">verbos em -ω</a> · <a href="#referencia" data-go="ref-contratos">verbos contratos</a> · <a href="#referencia" data-go="ref-1g">nomes 2a/2b e preposições</a> · <a href="#referencia" data-go="ref-pronomes">pronomes</a> · <a href="#referencia" data-go="ref-adverbios">advérbios</a></p>' +
     '<h2 class="section" id="ref-nomes">Artigo e adjetivo (1A–B)</h2>' +
     artTable('sg', 'Artigo definido · singular') + artTable('pl', 'Artigo definido · plural') +
     '<p class="note">O vocativo de καλός é καλέ (masculino singular). Nos demais casos o vocativo coincide com o nominativo.</p>' +
@@ -50,6 +50,14 @@ function renderRef() {
     sub('βοηθέω · ajudar (ε-contrato)') + tbl(H3, cut3(AN.boetheo)) +
     sub('Regras de contração') + tbl(['Vogais', 'Resultado', 'Exemplos'], ctr) +
     '<p class="note">Ordem importa: α + ε = α, mas ε + α = η. Nos ε-contratos, só o acento separa o imperativo singular (ποίει, βοήθει) do indicativo (ποιεῖ, βοηθεῖ).</p>' +
+    '<h2 class="section" id="ref-1g">Nomes 2a/2b, ἡμέτερος e preposições (1G)</h2>' +
+    sub('ἄνθρωπος · tipo 2a (masculino)') + nounTables(AN.anthropos) +
+    sub('ἔργον · tipo 2b (neutro)') + nounTables(AN.ergon) +
+    '<p class="note">Nos neutros, nominativo e acusativo são iguais. Sujeito neutro plural costuma levar o verbo no singular: τὰ πλοῖα βαίνει.</p>' +
+    AN.hemeteros.tables.map(function (t) { return sub('ἡμέτερος · ' + t.title.toLowerCase()) + tbl(t.head, t.rows); }).join('') +
+    '<p class="note">Radical terminado em ι, ρ ou ε: o feminino singular tem α (ἡμετέρα, ἀλλοτρία). Nos outros, η (κακή).</p>' +
+    sub('Preposições') + tbl(['Preposição', 'Caso', 'Sentido', 'Exemplo'], [['εἰς', 'acusativo', 'para dentro de, para', 'εἰς τὴν θάλατταν'], ['πρός', 'acusativo', 'em direção a', 'πρὸς τὴν γῆν'], ['ἀπό', 'genitivo', 'para longe de', 'ἀπὸ τοῦ πλοίου'], ['ἐκ, ἐξ', 'genitivo', 'para fora de', 'ἐκ τοῦ πλοίου'], ['ἐν', 'dativo', 'em', 'ἐν τῇ θαλάττῃ']]) +
+    '<p class="note">ἆρα, ἀλλά e καί abrem a frase. γάρ, γε, δέ, μέν, οὖν e τε vêm depois da primeira palavra; γε e τε são também enclíticas.</p>' +
     '<h2 class="section" id="ref-pronomes">Pronomes pessoais</h2>' +
     tbl(['', 'ἐγώ · singular', 'plural', 'σύ · singular', 'plural'], pron) +
     '<p class="note">As formas entre parênteses são enclíticas (curtas). Análises: <a href="#p-ego">ἐγώ</a> · <a href="#p-sy">σύ</a> · <a href="#p-tis">τίς</a> · <a href="#p-seauton">σεαυτόν</a>.</p>' +

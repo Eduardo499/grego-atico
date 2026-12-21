@@ -26,7 +26,7 @@ var SECTIONS = [
       { g: 'τε … καί …', pr: 'te … KAI', pt: 'e … e; tanto … quanto', cls: 'conjunção', grp: 'conj' },
       { g: 'τίς;', pr: 'TIS', pt: 'o quê? quem?', cls: 'pronome', grp: 'q' },
       { g: 'ὦ', pr: 'Ó', pt: 'ó (ao dirigir-se a alguém)', cls: 'interjeição' },
-      { g: 'ὁ κυβερνήτης', pr: 'ho kü-ber-NÉ-tés', pt: 'o capitão, o timoneiro', cls: 'subst. m.', extra: true },
+      { g: 'ὁ κυβερνήτης', pr: 'ho kü-ber-NÉ-tés', pt: 'o capitão, o timoneiro', cls: 'subst. m.', extra: true, w: 'κυβερνήτης', art: 'ὁ' },
       { g: 'ὁ ψόφος', pr: 'ho PSO-phos', pt: 'o ruído', cls: 'subst. m.', extra: true },
       { g: 'ἐστί(ν)', pr: 'es-TI(n)', pt: 'é, está', cls: 'verbo', extra: true },
       { g: 'βαίνει', pr: 'BAI-nê', pt: 'ele/ela vai', cls: 'verbo', extra: true },
@@ -43,9 +43,9 @@ var SECTIONS = [
       { g: 'ἡ Εὔβοια', pr: 'hé EU-boi-a', pt: 'Eubeia (ilha)', cls: 'nome próprio f.', extra: true },
       { g: 'ὁ Ζεύς', pr: 'ho ZDEUS', pt: 'Zeus', cls: 'nome próprio m.', extra: true },
       { g: 'φροντίζω', pr: 'phron-TI-zdó', pt: 'preocupar-se', cls: 'verbo', extra: true },
-      { g: 'τὸ ἔργον', pr: 'to ER-gon', pt: 'a obra, o trabalho', cls: 'subst. n.', extra: true },
+      { g: 'τὸ ἔργον', pr: 'to ER-gon', pt: 'a obra, o trabalho', cls: 'subst. n.', extra: true, w: 'ἔργον', art: 'τό' },
       { g: 'ἡ βοή', pr: 'hé bo-É', pt: 'o grito', cls: 'subst. f.', extra: true },
-      { g: 'ὁ ἄνθρωπος', pr: 'ho AN-thró-pos', pt: 'o ser humano, o homem', cls: 'subst. m.', extra: true, grp: 'man' },
+      { g: 'ὁ ἄνθρωπος', pr: 'ho AN-thró-pos', pt: 'o ser humano, o homem', cls: 'subst. m.', extra: true, grp: 'man', w: 'ἄνθρωπος', art: 'ὁ' },
       { g: 'ἡ πόλις', pr: 'hé PO-lis', pt: 'a cidade', cls: 'subst. f.', extra: true },
       { g: 'ὁ βασιλεύς', pr: 'ho ba-si-LEUS', pt: 'o rei', cls: 'subst. m.', extra: true },
       { g: 'ὁ γέρων', pr: 'ho GE-rón', pt: 'o velho', cls: 'subst. m.', extra: true },
@@ -98,17 +98,17 @@ var SECTIONS = [
       { g: 'ὑμεῖς', pr: 'hü-MÊS', pt: 'vós, vocês (plural)', cls: 'pronome' },
       { g: 'φεύγω', pr: 'PHEU-gó', pt: 'fugir', cls: 'verbo' },
       { g: 'ὡς', pr: 'HÓS', pt: 'como! (exclamação)', cls: 'advérbio' },
-      { g: 'τὸ ἐμπόριον', pr: 'to em-PO-ri-on', pt: 'o mercado, o entreposto comercial', cls: 'subst. n.', extra: true },
+      { g: 'τὸ ἐμπόριον', pr: 'to em-PO-ri-on', pt: 'o mercado, o entreposto comercial', cls: 'subst. n.', extra: true, w: 'ἐμπόριον', art: 'τό' },
       { g: 'ἔχω', pr: 'E-khó', pt: 'ter', cls: 'verbo', extra: true },
       { g: 'πόθεν', pr: 'PO-then', pt: 'de onde?', cls: 'advérbio', extra: true },
       { g: 'κάτωθεν', pr: 'KA-tó-then', pt: 'de baixo', cls: 'advérbio', extra: true },
       { g: 'διὰ τί;', pr: 'di-a TI', pt: 'por quê?', cls: 'locução', extra: true },
       { g: 'τι', pr: 'ti', pt: 'algo, alguma coisa (sem acento)', cls: 'pronome indefinido', extra: true },
       { g: 'ἡ ὁλκάς', pr: 'hé hol-KAS', pt: 'o navio mercante', cls: 'subst. f.', extra: true },
-      { g: 'ὁ φίλος', pr: 'ho PHI-los', pt: 'o amigo', cls: 'subst. m.', extra: true },
+      { g: 'ὁ φίλος', pr: 'ho PHI-los', pt: 'o amigo', cls: 'subst. m.', extra: true, grp: 'friend', w: 'φίλος', art: 'ὁ' },
       { g: 'ὁ Ποσειδῶν', pr: 'ho po-sê-DÓN', pt: 'Posídon', cls: 'nome próprio m.', extra: true },
       { g: 'τί μήν;', pr: 'ti MÉN', pt: 'e daí?', cls: 'locução', extra: true },
-      { g: 'καταδύω', pr: 'ka-ta-DÜ-ó', pt: 'afundar', cls: 'verbo', extra: true },
+      { g: 'καταδύω', pr: 'ka-ta-DÜ-ó', pt: 'afundar', cls: 'verbo', extra: true, grp: 'sink' },
       { g: 'ἐκ / ἐξ', pr: 'ek / eks', pt: 'de, proveniente de (+ genitivo)', cls: 'preposição', extra: true, grp: 'from' },
       { g: 'ἐμαυτόν', pr: 'e-mau-TON', pt: 'eu mesmo, me', cls: 'pronome reflexivo', extra: true, grp: 'me' },
       { g: 'κάτω', pr: 'KA-tó', pt: 'embaixo', cls: 'advérbio', extra: true },
@@ -155,8 +155,8 @@ var SECTIONS = [
       { g: 'ἤδη', pr: 'É-dé', pt: 'já, agora', cls: 'advérbio', extra: true, grp: 'now' },
       { g: 'με', pr: 'me', pt: 'me', cls: 'pronome enclítico', extra: true, grp: 'me' },
       { g: 'ὁ ἀνήρ', pr: 'ho a-NÉR', pt: 'o homem (varão)', cls: 'subst. m.', extra: true, grp: 'man' },
-      { g: 'ὁ λέμβος', pr: 'ho LEM-bos', pt: 'o barco salva-vidas', cls: 'subst. m.', extra: true },
-      { g: 'ἡ θάλαττα', pr: 'hé THA-lat-ta', pt: 'o mar', cls: 'subst. f.', extra: true },
+      { g: 'ὁ λέμβος', pr: 'ho LEM-bos', pt: 'o barco salva-vidas', cls: 'subst. m.', extra: true, w: 'λέμβος', art: 'ὁ' },
+      { g: 'ἡ θάλαττα', pr: 'hé THA-lat-ta', pt: 'o mar', cls: 'subst. f.', extra: true, w: 'θάλαττα', art: 'ἡ' },
       { g: 'σῴζω', pr: 'SÓ-zdó', pt: 'salvar', cls: 'verbo', extra: true },
       { g: 'ἀπό', pr: 'a-PO', pt: 'de, longe de (+ genitivo)', cls: 'preposição', extra: true, grp: 'from' },
       { g: 'ἀποθνῄσκω', pr: 'a-po-THNÉ-skó', pt: 'morrer', cls: 'verbo', extra: true },
@@ -167,8 +167,54 @@ var SECTIONS = [
       { g: 'κακός -ή -όν', pr: 'ka-KOS', pt: 'mau', cls: 'adjetivo', extra: true },
       { g: 'ἡ φυγή', pr: 'hé phü-GÉ', pt: 'a fuga', cls: 'subst. f.', extra: true }
     ]
+  },
+  {
+    id: '1G', title: 'Seção 1G · A prece a Posídon',
+    /* lista de resumo do livro de gramática, na ordem do livro; as palavras já vistas nos textos de 1A–F ficam onde estão e são só listadas aqui */
+    learn: ['ἀναβαίνω', 'ὁ ἄνθρωπος', 'ἀπό', 'ἀποθνῄσκω', 'ἀποχωρέω', 'γε', 'διὰ τί;', 'δύω', 'εἰς', 'ἐκ / ἐξ', 'ἐλθέ / ἔλθετε', 'τὸ ἐμπόριον', 'ἐν', 'τὸ ἔργον', 'ἔχω', 'ἡμέτερος -α -ον', 'ἡ θάλαττα', 'κακός -ή -όν', 'ὁ κυβερνήτης', 'λέγω', 'ὁ λέμβος', 'νῦν', 'πλέω', 'πρός', 'ῥίπτω', 'σῴζω', 'σῶος -α -ον', 'ἡ σωτηρία', 'ὁ φίλος', 'φίλος -η -ον', 'φροντίζω'],
+    words: [
+      { g: 'γε', pr: 'ge', pt: 'pelo menos, ao menos (dá ênfase)', cls: 'partícula (enclítica)' },
+      { g: 'δύω', pr: 'DÜ-ó', pt: 'afundar', cls: 'verbo', grp: 'sink' },
+      { g: 'ἡμέτερος -α -ον', pr: 'hé-ME-te-ros', pt: 'nosso, nossa', cls: 'adjetivo' },
+      { g: 'σῶος -α -ον', pr: 'SÓ-os', pt: 'são e salvo, seguro', cls: 'adjetivo' },
+      { g: 'ἡ σωτηρία', pr: 'hé só-té-RI-a', pt: 'a salvação, a segurança', cls: 'subst. f.', w: 'σωτηρία', art: 'ἡ' },
+      { g: 'φίλος -η -ον', pr: 'PHI-los', pt: 'querido, amigo, próprio', cls: 'adjetivo', grp: 'friend' },
+      { g: 'ἀεί', pr: 'a-EI', pt: 'sempre', cls: 'advérbio', extra: true },
+      { g: 'ἐγγύς', pr: 'eng-GÜS', pt: 'perto, próximo', cls: 'advérbio', extra: true },
+      { g: 'βέβαιος -α -ον', pr: 'BE-bai-os', pt: 'firme, garantido', cls: 'adjetivo', extra: true },
+      { g: 'ἐμός -ή -όν', pr: 'e-MOS', pt: 'meu, minha', cls: 'adjetivo possessivo', extra: true },
+      { g: 'ὁ κίνδυνος', pr: 'ho KIN-dü-nos', pt: 'o perigo', cls: 'subst. m.', extra: true },
+      { g: 'ἡμᾶς', pr: 'hé-MAS', pt: 'nos (acusativo)', cls: 'pronome pessoal', extra: true },
+      { g: 'θύω', pr: 'THÜ-ó', pt: 'sacrificar', cls: 'verbo', extra: true },
+      { g: 'ἡ θυσία', pr: 'hé thü-SI-a', pt: 'o sacrifício', cls: 'subst. f.', extra: true },
+      { g: 'καὶ δὴ καί', pr: 'kai de KAI', pt: 'e além disso, e ainda por cima', cls: 'locução', extra: true },
+      { g: 'ὁ λιμήν', pr: 'ho li-MÉN', pt: 'o porto', cls: 'subst. m.', extra: true },
+      { g: 'περισκοπέω', pr: 'pe-ri-sko-PE-ó', pt: 'examinar em volta, inspecionar', cls: 'verbo (ε-contrato)', extra: true },
+      { g: 'σιωπάω', pr: 'si-ó-PA-ó', pt: 'calar-se', cls: 'verbo (α-contrato)', extra: true },
+      { g: 'σκοπέω', pr: 'sko-PE-ó', pt: 'examinar, olhar com atenção', cls: 'verbo (ε-contrato)', extra: true },
+      { g: 'σοί', pr: 'SOI', pt: 'a ti, para ti (dativo)', cls: 'pronome pessoal', extra: true },
+      { g: 'ἐσμέν', pr: 'es-MEN', pt: 'somos, estamos', cls: 'verbo', extra: true },
+      { g: 'τὸ παιδίον', pr: 'to pai-DI-on', pt: 'a criança (o escravinho)', cls: 'subst. n.', extra: true },
+      { g: 'ὑμέτερος -α -ον', pr: 'hü-ME-te-ros', pt: 'vosso, vossa', cls: 'adjetivo', extra: true },
+      { g: 'ἀλλότριος -α -ον', pr: 'al-LO-tri-os', pt: 'de outro, alheio', cls: 'adjetivo', extra: true },
+      { g: 'ἀνδρεῖος -α -ον', pr: 'an-DRÊ-os', pt: 'viril, corajoso', cls: 'adjetivo', extra: true },
+      { g: 'ἰσχυρός -ά -όν', pr: 'is-khü-ROS', pt: 'forte, poderoso', cls: 'adjetivo', extra: true }
+    ]
   }
 ];
+/* palavras por g, seção de origem (home) e lista de resumo de cada seção (list) */
+var WORD_BY_G = {};
+SECTIONS.forEach(function (s) { s.words.forEach(function (w) { w.home = s.id; WORD_BY_G[w.g] = w; }); });
+SECTIONS.forEach(function (s) {
+  if (!s.learn) { s.list = s.words.filter(function (w) { return !w.extra; }); return; }
+  s.list = s.learn.map(function (g) {
+    var w = WORD_BY_G[g];
+    if (!w) throw new Error('palavra não encontrada em ' + s.id + ': ' + g);
+    if (w.home !== s.id) w.core = s.id;
+    return w;
+  });
+});
+/* vocabulário de resumo de todas as seções (sem repetir palavras) */
 var VOC = [];
-SECTIONS.forEach(function (s) { s.words.forEach(function (w) { if (!w.extra) VOC.push(w); }); });
+SECTIONS.forEach(function (s) { s.list.forEach(function (w) { if (VOC.indexOf(w) < 0) VOC.push(w); }); });
 var ART_GENDER = { 'ὁ': 'masculino', 'ἡ': 'feminino', 'τό': 'neutro' };

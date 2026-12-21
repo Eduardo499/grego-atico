@@ -28,7 +28,7 @@ function renderHome() {
     return '<h3 class="grp">' + esc(g[1]) + '</h3><div class="qlist">' + list.map(card).join('') + '</div>';
   }).join('');
   app.innerHTML = '<h2 class="section">Seção 1 · A fraude do seguro</h2>' +
-    '<p class="lede">Quizzes de gramática, formas verbais, tradução das seções 1A–B, 1C–D e 1E–F do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas. Os quizzes de vocabulário estão na aba Vocabulário.</p>' + html;
+    '<p class="lede">Quizzes de gramática, formas verbais, tradução das seções 1A–B, 1C–D, 1E–F e 1G do <i>Reading Greek</i>. Cada rodada sorteia perguntas e embaralha as alternativas. Os quizzes de vocabulário estão na aba Vocabulário.</p>' + html;
 }
 
 function startQuiz(id) {
