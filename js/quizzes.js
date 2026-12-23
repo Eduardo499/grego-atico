@@ -11,10 +11,10 @@ function bankVocab(list) {
   var out = [];
   list.forEach(function (w) {
     var others = list.filter(function (x) { return x !== w && !sharesGrp(w, x); });
-    out.push({ kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
-    out.push({ kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
+    out.push({ key: 'v:' + w.id + ':gr2pt', word: w, kind: 'gr2pt', tag: 'Grego → português', prompt: 'O que significa esta palavra?', greek: w.g, correct: w.pt, wrong: others.map(function (x) { return x.pt; }), explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
+    out.push({ key: 'v:' + w.id + ':pt2gr', word: w, kind: 'pt2gr', tag: 'Português → grego', prompt: 'Qual palavra grega significa “' + w.pt + '”?', correct: w.g, wrong: others.map(function (x) { return x.g; }), greekOpts: true, explain: w.g + ' (' + w.pr + ') = ' + w.pt + '.' });
     if (w.w) {
-      out.push({ kind: 'article', tag: 'Gênero do substantivo', prompt: 'Qual artigo acompanha este substantivo no nominativo singular?', greek: w.w, correct: w.art, wrong: ['ὁ', 'ἡ', 'τό'].filter(function (a) { return a !== w.art; }), greekOpts: true, explain: w.g + ' (' + ART_GENDER[w.art] + ').' });
+      out.push({ key: 'v:' + w.id + ':article', word: w, kind: 'article', tag: 'Gênero do substantivo', prompt: 'Qual artigo acompanha este substantivo no nominativo singular?', greek: w.w, correct: w.art, wrong: ['ὁ', 'ἡ', 'τό'].filter(function (a) { return a !== w.art; }), greekOpts: true, explain: w.g + ' (' + ART_GENDER[w.art] + ').' });
     }
   });
   return out;

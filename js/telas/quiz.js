@@ -5,9 +5,9 @@
 var run = null;
 
 function setNav(h) {
-  var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref', leitura: 'nav-read' };
+  var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref', leitura: 'nav-read', perguntas: 'nav-perg' };
   var cur = map[h] || (BY_ID[h] && BY_ID[h].home === 'palavras' ? 'nav-voc' : h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 ? 'nav-read' : 'nav-quizzes');
-  ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-read', 'nav-ref'].forEach(function (id) {
+  ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-read', 'nav-ref', 'nav-perg'].forEach(function (id) {
     var a = document.getElementById(id);
     if (id === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
@@ -17,7 +17,7 @@ function renderHome() {
   function card(q) {
     var best = store.get('best:' + q.id);
     return '<a class="qcard" href="#' + q.id + '">' +
-      '<div class="mark">' + esc(q.mark) + '</div>' +
+      '<div class="mark' + (q.mark.indexOf(' ') < 0 && q.mark.length > 6 ? ' long' : '') + '">' + esc(q.mark) + '</div>' +
       '<div><h3>' + esc(q.title) + '</h3><p>' + esc(q.blurb) + '</p>' +
       '<div class="meta"><span><b>' + q.n + '</b> perguntas</span>' +
       (best ? '<span>Melhor resultado: <b>' + best.score + '/' + best.total + '</b></span>' : '<span>Ainda não feito</span>') +
@@ -116,6 +116,7 @@ function analysisHtml(q, chosen) {
 function answer(i) {
   var it = run.items[run.idx], q = it.q, ok = i === it.ci;
   run.answered = true;
+  recordAnswer(q, ok);
   it.chosen = it.options[i];
   var btns = app.querySelectorAll('.opt');
   for (var k = 0; k < btns.length; k++) {

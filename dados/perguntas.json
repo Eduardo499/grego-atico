@@ -1627,7 +1627,7 @@
   "area": "gramática",
   "topico": "artigo",
   "tag": "Artigo",
-  "prompt": "Como o grego expressa “um ruído”, com artigo indefinido?",
+  "prompt": "Como o grego expressa “um ruído” (com artigo indefinido em português)?",
   "correct": "Não há artigo indefinido: basta omitir o artigo (ψόφος)",
   "wrong": [
    "Com o artigo τό",
@@ -2324,9 +2324,9 @@
  },
  {
   "id": "q093",
-  "secao": "1A-B",
-  "area": "gramática",
-  "topico": "verbo",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
   "tag": "Verbos",
   "prompt": "Qual é a terminação regular da 3ª pessoa do plural no presente?",
   "correct": "-ουσι(ν)",
@@ -2340,9 +2340,9 @@
  },
  {
   "id": "q094",
-  "secao": "1A-B",
-  "area": "gramática",
-  "topico": "verbo",
+  "secao": "1C-D",
+  "area": "conjugação",
+  "topico": "conjugar",
   "tag": "Verbos",
   "prompt": "Qual é a terminação regular da 2ª pessoa do singular no presente?",
   "correct": "-εις",
@@ -2356,9 +2356,9 @@
  },
  {
   "id": "q095",
-  "secao": "1A-B",
-  "area": "gramática",
-  "topico": "verbo",
+  "secao": "1E-F",
+  "area": "conjugação",
+  "topico": "identificar a forma verbal",
   "tag": "Verbos",
   "prompt": "ὁρᾷς é uma forma variante (contrata). A que pessoa corresponde?",
   "correct": "2ª pessoa do singular (tu vês)",
@@ -2520,7 +2520,7 @@
   "topico": "uso e sentido",
   "tag": "Vocabulário",
   "prompt": "καί pode significar…",
-  "correct": "e, também, até (even)",
+  "correct": "e, também, até",
   "wrong": [
    "mas, porém",
    "onde",
@@ -2535,7 +2535,7 @@
   "topico": "uso e sentido",
   "tag": "Vocabulário",
   "prompt": "A construção τε … καί … significa literalmente…",
-  "correct": "“tanto … quanto” (both … and)",
+  "correct": "“tanto … quanto”",
   "wrong": [
    "“nem … nem”",
    "“ou … ou”",
@@ -4148,7 +4148,7 @@
    "φεύγομεν"
   ],
   "greekOpts": true,
-  "explain": "O presente grego cobre “foge”, “está fugindo” e “faz fugir”: φεύγει."
+  "explain": "O presente grego cobre “foge” e “está fugindo”: φεύγει."
  },
  {
   "id": "q201",
@@ -5420,7 +5420,7 @@
  },
  {
   "id": "q275",
-  "secao": "1E-F",
+  "secao": "1C-D",
   "area": "conjugação",
   "topico": "identificar a forma verbal",
   "tag": "Identificar a forma",
@@ -5695,7 +5695,7 @@
  },
  {
   "id": "q292",
-  "secao": "1E-F",
+  "secao": "1C-D",
   "area": "tradução",
   "topico": "forma verbal (grego → português)",
   "tag": "Grego → português",
@@ -5743,7 +5743,7 @@
  },
  {
   "id": "q295",
-  "secao": "1E-F",
+  "secao": "1C-D",
   "area": "tradução",
   "topico": "forma verbal (grego → português)",
   "tag": "Grego → português",
@@ -5887,7 +5887,7 @@
  },
  {
   "id": "q304",
-  "secao": "1E-F",
+  "secao": "1C-D",
   "area": "tradução",
   "topico": "forma verbal (português → grego)",
   "tag": "Português → grego",
@@ -5903,7 +5903,7 @@
  },
  {
   "id": "q305",
-  "secao": "1E-F",
+  "secao": "1C-D",
   "area": "tradução",
   "topico": "forma verbal (português → grego)",
   "tag": "Português → grego",
@@ -5935,7 +5935,7 @@
  },
  {
   "id": "q307",
-  "secao": "1E-F",
+  "secao": "1C-D",
   "area": "tradução",
   "topico": "forma verbal (português → grego)",
   "tag": "Português → grego",
@@ -8726,5 +8726,62 @@
    "“porque de fato não”"
   ],
   "explain": "Acrescenta um dado importante ao que se disse."
+ },
+ {
+  "id": "q455",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de πλέω: qual é a 2ª pessoa do singular (tu, você)?",
+  "correct": "πλεῖς",
+  "wrong": [
+   "πλέω",
+   "πλεῖ",
+   "πλέομεν",
+   "πλεῖτε",
+   "πλέουσι(ν)",
+   "πλέεις"
+  ],
+  "greekOpts": true,
+  "explain": "πλε- + εις contrai em πλεῖς."
+ },
+ {
+  "id": "q456",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de πλέω: qual é a 1ª pessoa do plural (nós)?",
+  "correct": "πλέομεν",
+  "wrong": [
+   "πλέω",
+   "πλεῖς",
+   "πλεῖ",
+   "πλεῖτε",
+   "πλέουσι(ν)",
+   "πλοῦμεν"
+  ],
+  "greekOpts": true,
+  "explain": "Antes de ο, o ε de πλέω não se contrai: πλέομεν."
+ },
+ {
+  "id": "q457",
+  "secao": "1G",
+  "area": "conjugação",
+  "topico": "conjugar",
+  "tag": "Conjugação",
+  "prompt": "Presente do indicativo de πλέω: qual é a 3ª pessoa do plural (eles)?",
+  "correct": "πλέουσι(ν)",
+  "wrong": [
+   "πλέω",
+   "πλεῖς",
+   "πλεῖ",
+   "πλέομεν",
+   "πλεῖτε",
+   "πλοῦσι(ν)"
+  ],
+  "greekOpts": true,
+  "explain": "Antes de ου, o ε de πλέω não se contrai: πλέουσι(ν)."
  }
 ]

@@ -12,6 +12,7 @@ function route() {
   else if (h === 'leitura') renderReadList();
   else if (h.indexOf('l-') === 0) renderRead(h.slice(2));
   else if (h === 'referencia') renderRef();
+  else if (h === 'perguntas') renderQuestions();
   else { renderHome(); addReset(); }
   var hd = app.querySelector('h2');
   var tt = BY_ID[h] ? BY_ID[h].title : (hd && hd.textContent ? hd.textContent.replace(/\s+/g, ' ').trim() : '');
@@ -19,7 +20,7 @@ function route() {
   if (!BY_ID[h]) window.scrollTo(0, 0);
 }
 function addReset() {
-  var any = QUIZZES.some(function (q) { return store.get('best:' + q.id); });
+  var any = QUIZZES.some(function (q) { return store.get('best:' + q.id); }) || !!store.get('stats');
   if (!any) return;
   var p = document.createElement('p'); p.className = 'reset';
   p.innerHTML = '<button type="button" class="btn" id="reset">Apagar resultados salvos</button>';
@@ -28,6 +29,7 @@ function addReset() {
   b.addEventListener('click', function () {
     if (!armed) { armed = true; b.textContent = 'Tem certeza? Toque de novo para apagar'; return; }
     QUIZZES.forEach(function (q) { try { localStorage.removeItem('grego:best:' + q.id); } catch (e) {} });
+    try { localStorage.removeItem('grego:stats'); } catch (e) {}
     route();
   });
 }
