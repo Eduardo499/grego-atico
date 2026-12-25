@@ -2,6 +2,8 @@
 
 Quizzes interativos para estudar grego ático, baseados no livro *Reading Greek* (JACT).
 
+**Acesse o app:** https://eduardo499.github.io/grego-atico/
+
 Por enquanto cobre as **seções 1A–B**, **1C–D**, **1E–F** e **1G** ("A fraude do seguro"):
 
 - **Artigos definidos**: formas, casos e concordância de ὁ ἡ τό.
@@ -28,7 +30,7 @@ Em `js/dados/palavras.js`, adicione um objeto à lista `SECTIONS` com `id`, `tit
 
 ## Como usar
 
-Abra o site publicado no GitHub Pages ou abra o arquivo `index.html` no navegador. Não precisa instalar nada. O melhor resultado de cada quiz fica salvo no próprio navegador.
+Abra o [site publicado no GitHub Pages](https://eduardo499.github.io/grego-atico/) ou abra o arquivo `index.html` no navegador. Não precisa instalar nada. O melhor resultado de cada quiz fica salvo no próprio navegador.
 
 ## Aviso
 
