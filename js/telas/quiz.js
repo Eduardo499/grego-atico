@@ -6,7 +6,7 @@ var run = null;
 
 function setNav(h) {
   var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref', leitura: 'nav-read', perguntas: 'nav-perg' };
-  var cur = map[h] || (BY_ID[h] && BY_ID[h].home === 'palavras' ? 'nav-voc' : h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 ? 'nav-read' : 'nav-quizzes');
+  var cur = map[h] || (BY_ID[h] && BY_ID[h].home === 'palavras' ? 'nav-voc' : h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 || h.indexOf('t-') === 0 || h === 'meu-texto' ? 'nav-read' : 'nav-quizzes');
   ['nav-quizzes', 'nav-voc', 'nav-pron', 'nav-read', 'nav-ref', 'nav-perg'].forEach(function (id) {
     var a = document.getElementById(id);
     if (id === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');

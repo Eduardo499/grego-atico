@@ -10,6 +10,8 @@ function route() {
   else if (h === 'palavras') renderVocab();
   else if (h === 'pronuncia') renderPron();
   else if (h === 'leitura') renderReadList();
+  else if (h === 'meu-texto') renderMyText();
+  else if (h.indexOf('t-') === 0) renderText(h.slice(2));
   else if (h.indexOf('l-') === 0) renderRead(h.slice(2));
   else if (h === 'referencia') renderRef();
   else if (h === 'perguntas') renderQuestions();

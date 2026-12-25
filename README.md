@@ -15,7 +15,7 @@ Por enquanto cobre as **seções 1A–B**, **1C–D**, **1E–F** e **1G** ("A f
 Além dos quizzes, o app tem:
 
 - **Explicação dos erros**: ao errar, o quiz mostra o que a sua resposta significa (pessoa, caso, número) e a análise da resposta certa.
-- **Leitura**: trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
+- **Leitura**: textos escritos para o app, um por seção (1A–G), com tradução frase a frase e o significado de cada palavra ao tocar; "Meu texto" para colar um trecho e consultar as palavras (fica salvo só no navegador); e trechos de Platão, Aristóteles, Tucídides, João, Gênesis (Septuaginta), Homero, Hesíodo e Heródoto, com transliteração automática e tradução. Textos do Perseus (CC BY-SA), SBLGNT (CC BY 4.0) e First1KGreek (CC BY-SA).
 - **Referência**: tabelas de artigo, καλός, ἄνθρωπος, ἔργον, ἡμέτερος, preposições, verbos em -ω, imperativo, εἰμί, verbos contratos, contrações, pronomes e advérbios.
 - **Perguntas**: lista todas as perguntas (do banco e geradas do vocabulário), com resposta, explicação, quantas vezes você acertou ou errou cada uma e em quais quizzes aparece; há busca e filtros por seção, área, quiz e resultado.
 - **Vocabulário**: lista acumulada por seção do livro, com pronúncia e busca. Além das listas oficiais, traz palavras extras dos exercícios, exemplos, notas e do vocabulário corrente do volume de texto, de 1A–G (marcadas "texto ou exercício"). Cada palavra tem uma página de análise (declinação, conjugação ou classe, exemplos e links para dicionários).
@@ -54,7 +54,7 @@ O quiz de vocabulário por palavra continua gerado a partir da lista da aba Voca
 index.html            marcação e ligação dos arquivos
 css/estilo.css        estilos
 js/utilidades.js      funções básicas e armazenamento local
-js/dados/             dados: artigo, vocabulário (palavras.js), perguntas (gerado), leituras
+js/dados/             dados: artigo, vocabulário (palavras.js), perguntas (gerado), leituras, textos
 js/quizzes.js         lista de quizzes e seleção de perguntas
 js/rodada.js          montagem de uma rodada
 js/telas/             telas: quiz, vocabulário, pronúncia, leitura, referência, palavra

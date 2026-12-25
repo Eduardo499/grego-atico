@@ -29,7 +29,11 @@ function translit(text) {
 }
 
 function renderReadList() {
-  var html = '<h2 class="section">Leitura</h2><p class="lede">Trechos de autores gregos, com transliteração e tradução em português. Os textos gregos vêm do Perseus e de edições abertas. As traduções são literais, feitas para estudo. Comece pelos de prosa ática, a mesma língua do livro.</p>';
+  var html = '<h2 class="section">Leitura</h2><p class="lede">Textos para cada seção, com tradução e o significado de cada palavra ao tocar. Mais abaixo, trechos de autores gregos.</p>';
+  html += '<h3 class="grp">Textos por seção</h3><div class="qlist">' + TEXTS.map(function (t) {
+    return '<a class="qcard" href="#t-' + t.id + '"><div class="mark">' + esc(t.sec.replace('-', '–')) + '</div><div><h3>' + esc(t.title) + '</h3><p>' + esc(t.intro) + '</p><div class="meta"><span><b>' + t.lines.length + '</b> frases</span></div></div></a>';
+  }).join('') + '<a class="qcard" href="#meu-texto"><div class="mark">+</div><div><h3>Meu texto</h3><p>Cole um trecho do seu exemplar e toque nas palavras para ver o que significam.</p><div class="meta"><span>salvo só neste navegador</span></div></div></a></div>';
+  html += '<h3 class="grp">Autores gregos</h3><p class="lede">Trechos de autores gregos, com transliteração e tradução em português. Os textos gregos vêm do Perseus e de edições abertas. As traduções são literais, feitas para estudo. Comece pelos de prosa ática, a mesma língua do livro.</p>';
   [1, 2, 3].forEach(function (lv) {
     var rs = READINGS.filter(function (r) { return r.level === lv; });
     html += '<h3 class="grp">' + RLEVEL[lv] + '</h3><div class="qlist">' + rs.map(function (r) {
