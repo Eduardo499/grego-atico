@@ -49,6 +49,8 @@ function renderRef() {
     sub('δηλόω · mostrar (ο-contrato)') + tbl(H3, cut3(AN.deloo)) +
     sub('βοηθέω · ajudar (ε-contrato)') + tbl(H3, cut3(AN.boetheo)) +
     sub('Regras de contração') + tbl(['Vogais', 'Resultado', 'Exemplos'], ctr) +
+    sub('Tabela completa de contração') + tbl(['+'].concat('α ε ει ι η ῃ ο ου οι ω ῳ'.split(' ')), ['α α α ᾳ αι α ᾳ ω ω ῳ ω ῳ', 'ε η ει ει ει η ῃ ου ου οι ω ῳ', 'ο ω ου οι οι ω οι ου ου οι ω ῳ'].map(function (l) { return l.split(' '); })) +
+    '<p class="note">A primeira vogal está à esquerda e a segunda no topo.</p>' +
     '<p class="note">Ordem importa: α + ε = α, mas ε + α = η. Nos ε-contratos, só o acento separa o imperativo singular (ποίει, βοήθει) do indicativo (ποιεῖ, βοηθεῖ).</p>' +
     '<h2 class="section" id="ref-1g">Nomes 2a/2b, ἡμέτερος e preposições (1G)</h2>' +
     sub('ἄνθρωπος · tipo 2a (masculino)') + nounTables(AN.anthropos) +

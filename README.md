@@ -9,7 +9,7 @@ Por enquanto cobre as **seções 1A–B**, **1C–D**, **1E–F** e **1G** ("A f
 - **Artigos definidos**: formas, casos e concordância de ὁ ἡ τό.
 - **Seção 1A–B**: gramática (casos, concordância, καλός, preposições, verbos).
 - **Seção 1C–D**: conjugação de verbos em -ω, imperativo, vocativo, partículas.
-- **Seção 1E–F**: verbos contratos (ὁράω, ποιέω, δηλόω, βοηθέω), regras de contração, imperativo e advérbios.
+- **Seção 1E–F**: verbos contratos (ὁράω, ποιέω, δηλόω, βοηθέω), regras de contração, imperativo e advérbios, com um quiz só de contração de vogais.
 - **Seção 1G**: substantivos 2a (ἄνθρωπος) e 2b (ἔργον), neutros, adjetivos como ἡμέτερος, preposições, partículas e enclíticas.
 - **Quizzes por seção**: cada seção tem um quiz de **gramática** (sem tradução), um de **conjugação** (1C–D em diante) e um de **tradução**, e há revisões acumuladas de cada área. As perguntas vêm de um banco classificado (`dados/perguntas.json`, resumo em `dados/PERGUNTAS.md`) por seção, área e tópico; cada rodada sorteia perguntas revezando os tópicos.
 - **Revisão de vocabulário** (na aba Vocabulário): um quiz por seção, um com todas as seções e um com as palavras extras.

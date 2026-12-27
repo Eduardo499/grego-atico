@@ -1,6 +1,6 @@
 # Banco de perguntas dos quizzes
 
-Arquivo de dados: `perguntas.json` (457 perguntas). Cada pergunta tem `secao`, `area` (gramática, conjugação, tradução, vocabulário) e `topico`.
+Arquivo de dados: `perguntas.json` (486 perguntas). Cada pergunta tem `secao`, `area` (gramática, conjugação, tradução, vocabulário) e `topico`.
 
 Áreas: **gramática** (casos, concordância, artigo, preposições, partículas, vocativo, advérbios, conceitos), **conjugação** (formar, identificar e contrair formas verbais, imperativo), **tradução** (frases e formas, grego ↔ português), **vocabulário** (sentido e uso de palavras; os quizzes de vocabulário por palavra são gerados a partir da lista da aba Vocabulário).
 
@@ -52,9 +52,9 @@ Arquivo de dados: `perguntas.json` (457 perguntas). Cada pergunta tem `secao`, `
 - partícula: 1
 - verbo contrato: 3
 
-## 1E-F · conjugação (57)
+## 1E-F · conjugação (86)
 - conjugar: 24
-- contração: 15
+- contração: 44
 - identificar a forma verbal: 16
 - imperativo (formas): 2
 
