@@ -7,7 +7,8 @@ function reviewLinks() {
   var items = [['vocab-1ab', 'Revisar vocabulário da seção 1A–B'], ['vocab-1cd', 'Revisar vocabulário da seção 1C–D'], ['vocab-1ef', 'Revisar vocabulário da seção 1E–F'], ['vocab-1g', 'Revisar vocabulário da seção 1G'], ['vocabulario', 'Revisar todas as seções'], ['vocab-extras', 'Revisar as palavras extras'], ['vocab-usos', 'Revisar usos e sentidos do texto']];
   return items.map(function (it) {
     var best = store.get('best:' + it[0]);
-    return '<a class="rvbtn" href="#' + it[0] + '"><span>' + esc(it[1]) + '</span><small>' + (best ? best.score + '/' + best.total : BY_ID[it[0]].n + ' perguntas') + '</small></a>';
+    var open = getRun(it[0]), doing = open && !open.done && (open.idx > 0 || open.answered);
+    return '<a class="rvbtn" href="#' + it[0] + '"><span>' + esc(it[1]) + '</span><small>' + (doing ? 'em andamento: ' + (open.idx + 1) + '/' + open.items.length : best ? best.score + '/' + best.total : BY_ID[it[0]].n + ' perguntas') + '</small></a>';
   }).join('');
 }
 

@@ -4,6 +4,42 @@
 /* ---------- telas ---------- */
 var run = null;
 
+/* ---------- rodada em andamento: guardada para você poder consultar outra aba e voltar ---------- */
+var RUNS = {};
+function saveRun() {
+  if (!run) return;
+  function slim(it) {
+    var q = {};
+    Object.keys(it.q).forEach(function (k) { if (k !== 'word') q[k] = it.q[k]; });
+    q.wrong = it.q.wrong.slice(0, 8);
+    return { q: q, options: it.options, ci: it.ci, chosen: it.chosen };
+  }
+  RUNS[run.quiz.id] = run;
+  store.set('run:' + run.quiz.id, { items: run.items.map(slim), idx: run.idx, score: run.score, answered: run.answered, done: !!run.done, review: !!run.review, scroll: run.scroll || 0, missed: run.missed.map(function (m) { return run.items.indexOf(m); }) });
+  store.set('lastQuiz', run.quiz.id);
+}
+function getRun(id) {
+  if (RUNS[id]) return RUNS[id];
+  var s = BY_ID[id] && store.get('run:' + id);
+  if (!s || !s.items || !s.items.length) return null;
+  RUNS[id] = { quiz: BY_ID[id], items: s.items, idx: s.idx, score: s.score, answered: s.answered, done: s.done, review: s.review, scroll: s.scroll, missed: s.missed.map(function (i) { return s.items[i]; }) };
+  return RUNS[id];
+}
+function dropRun(id) {
+  delete RUNS[id];
+  try { localStorage.removeItem('grego:run:' + id); } catch (e) {}
+  if (run && run.quiz.id === id) run = null;
+}
+/* abre o quiz: continua a rodada guardada, se houver */
+function openQuiz(id) {
+  var r = getRun(id);
+  if (!r) { startQuiz(id); return; }
+  var y = r.scroll || 0;
+  run = r;
+  if (run.done) renderResult(); else renderQuestion();
+  window.scrollTo(0, y);
+}
+
 function setNav(h) {
   var map = { palavras: 'nav-voc', pronuncia: 'nav-pron', referencia: 'nav-ref', leitura: 'nav-read', perguntas: 'nav-perg' };
   var cur = map[h] || (BY_ID[h] && BY_ID[h].home === 'palavras' ? 'nav-voc' : h.indexOf('p-') === 0 ? 'nav-voc' : h.indexOf('l-') === 0 || h.indexOf('t-') === 0 || h === 'meu-texto' ? 'nav-read' : 'nav-quizzes');
@@ -15,12 +51,13 @@ function setNav(h) {
 
 function renderHome() {
   function card(q) {
-    var best = store.get('best:' + q.id);
+    var best = store.get('best:' + q.id), open = getRun(q.id);
+    var doing = open && !open.done && (open.idx > 0 || open.answered) ? '<span class="doing">Em andamento: pergunta <b>' + (open.idx + 1) + '</b> de ' + open.items.length + '</span>' : '';
     return '<a class="qcard" href="#' + q.id + '">' +
       '<div class="mark' + (q.mark.indexOf(' ') < 0 && q.mark.length > 6 ? ' long' : '') + '">' + esc(q.mark) + '</div>' +
       '<div><h3>' + esc(q.title) + '</h3><p>' + esc(q.blurb) + '</p>' +
       '<div class="meta"><span><b>' + q.n + '</b> perguntas</span>' +
-      (best ? '<span>Melhor resultado: <b>' + best.score + '/' + best.total + '</b></span>' : '<span>Ainda não feito</span>') +
+      doing + (best ? '<span>Melhor resultado: <b>' + best.score + '/' + best.total + '</b></span>' : '<span>Ainda não feito</span>') +
       '</div></div></a>';
   }
   var html = GROUPS.map(function (g) {
@@ -35,11 +72,13 @@ function startQuiz(id) {
   var quiz = BY_ID[id];
   run = { quiz: quiz, items: buildRun(quiz), idx: 0, score: 0, answered: false, missed: [] };
   renderQuestion();
+  window.scrollTo(0, 0);
 }
 function startMissed() {
   var items = run.missed.map(function (m) { return buildOptions(m.q); });
   run = { quiz: run.quiz, items: shuffle(items), idx: 0, score: 0, answered: false, missed: [], review: true };
   renderQuestion();
+  window.scrollTo(0, 0);
 }
 
 function renderQuestion() {
@@ -56,13 +95,21 @@ function renderQuestion() {
     '<h2 class="prompt">' + esc(q.prompt) + '</h2>' + big +
     '<div class="opts" role="group" aria-label="Alternativas">' + opts + '</div>' +
     '<div id="fb" aria-live="polite"></div>' +
-    '<div class="actions"><button type="button" class="btn primary" id="next" hidden></button></div>' +
+    '<div class="actions"><button type="button" class="linklike" id="restart">Recomeçar</button><button type="button" class="btn primary" id="next" hidden></button></div>' +
     '</article>';
-  run.answered = false;
   var btns = app.querySelectorAll('.opt');
   for (var i = 0; i < btns.length; i++) btns[i].addEventListener('click', onPick);
   document.getElementById('next').addEventListener('click', onNext);
-  window.scrollTo(0, 0);
+  var restart = document.getElementById('restart'), armed = false;
+  restart.addEventListener('click', function () {
+    if (!armed && (run.idx > 0 || run.answered)) { armed = true; restart.textContent = 'Toque de novo para recomeçar'; return; }
+    var id = run.quiz.id;
+    dropRun(id);
+    startQuiz(id);
+    saveRun();
+  });
+  if (run.answered) showFeedback();
+  saveRun();
 }
 
 function onPick(e) {
@@ -118,6 +165,12 @@ function answer(i) {
   run.answered = true;
   recordAnswer(q, ok);
   it.chosen = it.options[i];
+  if (ok) run.score++; else run.missed.push(it);
+  showFeedback();
+  saveRun();
+}
+function showFeedback() {
+  var it = run.items[run.idx], q = it.q, i = it.options.indexOf(it.chosen), ok = i === it.ci;
   var btns = app.querySelectorAll('.opt');
   for (var k = 0; k < btns.length; k++) {
     btns[k].disabled = true;
@@ -125,7 +178,6 @@ function answer(i) {
     if (k === it.ci) { btns[k].classList.add('ok'); mk.textContent = '✓ Correta'; }
     else if (k === i) { btns[k].classList.add('no'); mk.textContent = '✗ Sua resposta'; }
   }
-  if (ok) run.score++; else run.missed.push(it);
   var fb = document.getElementById('fb');
   fb.innerHTML = '<div class="fb ' + (ok ? 'good' : 'bad') + '"><strong>' + (ok ? '✓ Correto.' : '✗ Resposta correta: <span class="' + (q.greekOpts ? 'greek' : '') + '">' + esc(q.correct) + '</span>') + '</strong>' + esc(q.explain) + analysisHtml(q, it.options[i]) + '</div>';
   var next = document.getElementById('next');
@@ -135,7 +187,9 @@ function answer(i) {
 }
 function onNext() {
   run.idx++;
+  run.answered = false;
   if (run.idx < run.items.length) renderQuestion(); else renderResult();
+  window.scrollTo(0, 0);
 }
 
 function renderResult() {
@@ -161,8 +215,40 @@ function renderResult() {
     (run.missed.length ? '<button type="button" class="btn" id="redo">Refazer só os erros</button>' : '') +
     '<a class="btn" href="#' + (run.quiz.home || 'quizzes') + '" style="text-decoration:none">' + (run.quiz.home ? 'Voltar ao vocabulário' : 'Voltar aos quizzes') + '</a></div>' + missedHtml + '</article>';
   var quiz = run.quiz;
-  document.getElementById('again').addEventListener('click', function () { startQuiz(quiz.id); });
+  document.getElementById('again').addEventListener('click', function () { dropRun(quiz.id); startQuiz(quiz.id); });
   var redo = document.getElementById('redo');
   if (redo) redo.addEventListener('click', startMissed);
-  window.scrollTo(0, 0);
+  run.done = true;
+  saveRun();
 }
+
+/* botão flutuante para voltar ao quiz depois de consultar outra aba */
+var backBar = document.createElement('div');
+backBar.className = 'backbar'; backBar.hidden = true;
+backBar.innerHTML = '<a id="backquiz" href="#quizzes"></a><button type="button" aria-label="Dispensar">×</button>';
+document.body.appendChild(backBar);
+backBar.querySelector('button').addEventListener('click', function () {
+  backBar.hidden = true; document.body.classList.remove('has-back');
+  try { localStorage.removeItem('grego:lastQuiz'); } catch (e) {}
+  lastQuizMem = null;
+});
+var lastQuizMem = null;
+function updateBack(h) {
+  if (BY_ID[h]) lastQuizMem = h;
+  var id = lastQuizMem || store.get('lastQuiz'), r = id && getRun(id);
+  var show = !!r && !BY_ID[h] && h !== 'quizzes';
+  if (show) {
+    var a = backBar.querySelector('a');
+    a.href = '#' + id;
+    a.textContent = r.done ? '↩ Voltar ao resultado do quiz' : '↩ Voltar ao quiz · pergunta ' + (r.idx + 1) + ' de ' + r.items.length;
+  }
+  backBar.hidden = !show;
+  document.body.classList.toggle('has-back', show);
+}
+/* tocar num quiz já terminado começa uma rodada nova (o botão de voltar mostra o resultado) */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a || a.id === 'backquiz') return;
+  var id = a.getAttribute('href').slice(1), r = BY_ID[id] && getRun(id);
+  if (r && r.done) dropRun(id);
+});

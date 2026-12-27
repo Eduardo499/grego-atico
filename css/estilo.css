@@ -257,3 +257,13 @@ body { margin: 0; }
 .reader textarea { width: 100%; box-sizing: border-box; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical; }
 .reader textarea.greek { font-family: var(--greek); font-size: 1.15rem; }
 .mytr { white-space: pre-wrap; color: var(--muted); }
+
+/* quiz em andamento */
+.doing { color: var(--accent); }
+.linklike { font: inherit; font-size: 0.9rem; color: var(--muted); background: none; border: 0; padding: 6px 0; margin-right: auto; text-decoration: underline; cursor: pointer; }
+.backbar { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; display: flex; align-items: center; width: max-content; max-width: calc(100% - 24px); background: var(--accent); color: var(--on-accent); border-radius: 999px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); }
+.backbar[hidden] { display: none; }
+.backbar a { color: inherit; text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 12px 6px 12px 18px; }
+.backbar button { font: inherit; font-size: 1.3rem; line-height: 1; color: inherit; background: none; border: 0; padding: 10px 16px 10px 10px; cursor: pointer; }
+body.has-back #app { padding-bottom: 72px; }
+body.has-back .gloss { bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }

@@ -2,10 +2,14 @@
 'use strict';
 
 /* ---------- rotas e teclado ---------- */
+var shownHash = null;
 function route() {
   var h = location.hash.replace('#', '') || 'quizzes';
+  /* guarda a posição da tela do quiz que está sendo deixada */
+  if (BY_ID[shownHash] && shownHash !== h && run && run.quiz.id === shownHash && app.querySelector('.meter')) { run.scroll = window.scrollY; saveRun(); }
+  shownHash = h;
   setNav(h);
-  if (BY_ID[h]) startQuiz(h);
+  if (BY_ID[h]) openQuiz(h);
   else if (h.indexOf('p-') === 0) renderWord(h.slice(2));
   else if (h === 'palavras') renderVocab();
   else if (h === 'pronuncia') renderPron();
@@ -20,6 +24,7 @@ function route() {
   var tt = BY_ID[h] ? BY_ID[h].title : (hd && hd.textContent ? hd.textContent.replace(/\s+/g, ' ').trim() : '');
   document.title = (tt ? tt + ' · ' : '') + 'Grego Ático';
   if (!BY_ID[h]) window.scrollTo(0, 0);
+  updateBack(h);
 }
 function addReset() {
   var any = QUIZZES.some(function (q) { return store.get('best:' + q.id); }) || !!store.get('stats');
@@ -32,6 +37,9 @@ function addReset() {
     if (!armed) { armed = true; b.textContent = 'Tem certeza? Toque de novo para apagar'; return; }
     QUIZZES.forEach(function (q) { try { localStorage.removeItem('grego:best:' + q.id); } catch (e) {} });
     try { localStorage.removeItem('grego:stats'); } catch (e) {}
+    QUIZZES.forEach(function (q) { dropRun(q.id); });
+    try { localStorage.removeItem('grego:lastQuiz'); } catch (e) {}
+    lastQuizMem = null;
     route();
   });
 }
